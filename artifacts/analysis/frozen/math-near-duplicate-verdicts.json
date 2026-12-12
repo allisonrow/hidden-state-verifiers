@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "excluded_from_training": [
+    "math:geometry:train:00485:a9cee46308b7"
+  ],
+  "nominations_sha256": "f873a1a1451859e76114817be37b88945de0f9f4b72b538b76d3fa897b386d8e",
+  "pairs": [
+    {
+      "cosine": 0.8149,
+      "test_id": "math:geometry:test:00260:2e7084e51a04",
+      "train_id": "math:geometry:train:00485:a9cee46308b7",
+      "verdict": "duplicate"
+    },
+    {
+      "cosine": 0.7305,
+      "test_id": "math:algebra:test:00892:cf11e692cdbf",
+      "train_id": "math:algebra:train:01276:efbc48c2bf54",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.6914,
+      "test_id": "math:prealgebra:test:00417:3d5df39b21a9",
+      "train_id": "math:prealgebra:train:00916:f434a1c8c77f",
+      "verdict": "distinct"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "configuration": "qwen3-1.7b-thinking",
+  "data": {
+    "control_columns": 4866,
+    "correct": 429,
+    "folds_file": "folds-math.json",
+    "fold_assignments_sha256": "49ced1a4cbff996d6b690bbaa4a77349cd325f3b265738cecfd3fb213de4a2ce",
+    "label_shards_sha256": "cb90ea5994a556c7047a1ead42e71157b6a4d86944d3acb9cf119c983e4db683",
+    "mixed_problems": 34,
+    "problem_ids_sha256": "b6b80bcddb80259fae66f3c6b7cf603667b6294039f47b7bbc02fe3eab8b1fe6",
+    "problems": 69,
+    "residual_columns": 229376,
+    "runs": [
+      "main-qwen3-1.7b-thinking-block-00-v1",
+      "main-qwen3-1.7b-thinking-block-01-v1",
+      "main-qwen3-1.7b-thinking-block-02-v1",
+      "main-qwen3-1.7b-thinking-block-03-v1",
+      "main-qwen3-1.7b-thinking-block-04-v1",
+      "main-qwen3-1.7b-thinking-block-05-v1",
+      "main-qwen3-1.7b-thinking-block-06-v1",
+      "main-qwen3-1.7b-thinking-block-07-v1",
+      "main-qwen3-1.7b-thinking-block-08-v1",
+      "main-qwen3-1.7b-thinking-block-09-v1"
+    ],
+    "solutions": 552
+  },
+  "pca_search": "full",
+  "seconds": 134.3,
+  "shuffled": {
+    "control": {
+      "c": 0.03162277660168379,
+      "k": null,
+      "score": 0.5935515873015873
+    },
+    "repeat": 0,
+    "residual": {
+      "c": 31.622776601683793,
+      "k": 128,
+      "score": 0.6351332199546486
+    },
+    "seconds": 134.3
+  }
+}

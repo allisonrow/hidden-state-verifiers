@@ -1,0 +1,38 @@
+{
+  "c": 0.03162277660168379,
+  "columns": 368640,
+  "cv": 0.7044211411631408,
+  "excluded_points": [],
+  "extensions": [],
+  "fold_rank_min": 5328,
+  "grid_scores": {
+    "None|0.0001": 0.6143076096541623,
+    "None|0.000316228": 0.6477066233130078,
+    "None|0.001": 0.6773197828534595,
+    "None|0.00316228": 0.6922527929523932,
+    "None|0.01": 0.702418797459302,
+    "None|0.0316228": 0.7044211411631408,
+    "None|0.1": 0.6916361922504413,
+    "None|0.316228": 0.6815363859651951,
+    "None|1": 0.6740112270565831,
+    "None|10": 0.6646933567967418,
+    "None|100": 0.6633376245613187,
+    "None|3.16228": 0.6662790292813633,
+    "None|31.6228": 0.6653509894978107
+  },
+  "k": 512,
+  "pca_seconds": 2.0,
+  "provenance": {
+    "code": "7605260999ca222b05d21acfc6ceec03162d32ac667e4fdb947c5901cfe35c90",
+    "configuration": "qwen3-4b-nonthinking-pooled",
+    "dry_run": false,
+    "fixed_pca_size_cap": 512,
+    "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+    "labels": "796721e049bea645de035bf5c2806e9c228cf37335067703ff0a6bd6b2eca5a3",
+    "solver": "batched"
+  },
+  "seconds": 603.5,
+  "solver": "batched",
+  "used_frozen_fold_caches": true,
+  "variant": "all"
+}

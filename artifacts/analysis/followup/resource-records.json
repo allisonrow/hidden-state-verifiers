@@ -1,0 +1,58 @@
+[
+  {
+    "compressed_archive_bytes_all_three_families": 9909627280,
+    "minilm_cpu_wall_seconds": 133.87598920801247,
+    "run": "main-qwen3-4b-nonthinking-math-test-v1",
+    "solutions": 2240,
+    "text_build_wall_seconds_including_io": 138.07446291600354,
+    "text_feature_rows": 2240
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 7432220460,
+    "minilm_cpu_wall_seconds": 69.9459505409468,
+    "run": "main-qwen3-4b-nonthinking-math-test-1-extension-v1",
+    "solutions": 1680,
+    "text_build_wall_seconds_including_io": 72.45200220798142,
+    "text_feature_rows": 1680
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 7432220460,
+    "minilm_cpu_wall_seconds": 83.27431283297483,
+    "run": "main-qwen3-4b-nonthinking-math-test-2-extension-v1",
+    "solutions": 1680,
+    "text_build_wall_seconds_including_io": 86.39532491698628,
+    "text_feature_rows": 1680
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 5698035686,
+    "minilm_cpu_wall_seconds": 62.7998769999831,
+    "run": "main-qwen3-4b-nonthinking-math-test-3-extension-v1",
+    "solutions": 1288,
+    "text_build_wall_seconds_including_io": 65.47181608300889,
+    "text_feature_rows": 1288
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 8493966240,
+    "minilm_cpu_wall_seconds": 80.86707174999174,
+    "run": "main-qwen3-4b-nonthinking-logic-v1",
+    "solutions": 1920,
+    "text_build_wall_seconds_including_io": 84.3213245000079,
+    "text_feature_rows": 1920
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 7078305200,
+    "minilm_cpu_wall_seconds": 63.664304042002186,
+    "run": "main-qwen3-4b-nonthinking-logic-extension-v1",
+    "solutions": 1600,
+    "text_build_wall_seconds_including_io": 66.62474333302816,
+    "text_feature_rows": 1600
+  },
+  {
+    "compressed_archive_bytes_all_three_families": 4954813640,
+    "minilm_cpu_wall_seconds": 69.17107845796272,
+    "run": "main-qwen3-4b-nonthinking-panel-extension-v1",
+    "solutions": 1120,
+    "text_build_wall_seconds_including_io": 72.63220816705143,
+    "text_feature_rows": 1120
+  }
+]

@@ -1,0 +1,2 @@
+# Keep the CSV outputs byte-identical to a rerun (they are written with CRLF line endings).
+*.csv -text

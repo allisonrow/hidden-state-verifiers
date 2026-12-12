@@ -1,0 +1,30 @@
+{
+  "config_sha256": "b9e6dd92f5363b14e52a78d6e9bc71be3ebf84959c6f13659183cb9475c65557",
+  "decisions": {
+    "format_violations": "score the recovered answer and record compliance separately",
+    "math_input": "dataset problem text as stored, including Asymptote source",
+    "zebra_correctness": "exact complete grid"
+  },
+  "diagnostic_subsets": {
+    "math_contains_asymptote": [
+      "math:counting_and_probability:train:00069:96f057d14006",
+      "math:geometry:train:00026:c0bfd3c69d19",
+      "math:geometry:train:00205:0fa623c1205c",
+      "math:geometry:train:00311:63bb3516978d",
+      "math:geometry:train:00605:3f49ec91d8c3"
+    ]
+  },
+  "files": {
+    "answer-key.jsonl": "0221bd600d383e7481285d4984faf826f41fbd76e36aa8eda6f23f5045b17210",
+    "problem-list.jsonl": "77ef6a6d94e59b3d9550e0d1cccf44fea1fdd4965371a5a3f0b2186a169100f3"
+  },
+  "problem_count": 100,
+  "problem_ids_sha256": "a4850a69f5217403e2da524d1843d5ac033925becebb27e52325a0342f2b7ef1",
+  "schema_version": 1,
+  "selection_summary_sha256": "020097c13e4c596357532528232d6723c3ebed32e46de6af125d08461651ea4e",
+  "source_candidate_files": {
+    "answer-key.candidate.jsonl": "0221bd600d383e7481285d4984faf826f41fbd76e36aa8eda6f23f5045b17210",
+    "problem-list.candidate.jsonl": "77ef6a6d94e59b3d9550e0d1cccf44fea1fdd4965371a5a3f0b2186a169100f3"
+  },
+  "status": "frozen"
+}

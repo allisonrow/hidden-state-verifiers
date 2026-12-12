@@ -1,0 +1,5 @@
+summary_index,summary,cv,c
+0,reasoning endpoint,0.6781213481358502,0.01
+1,answer endpoint,0.6767814212389199,0.01
+2,reasoning mean,0.6819951518129356,0.01
+3,prompt-to-reasoning delta,0.671207176203262,0.01

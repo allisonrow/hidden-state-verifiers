@@ -1,0 +1,50 @@
+schema_version: 1
+run_id: main-qwen3-4b-thinking-panel-v1
+purpose: main_study_verifier_data
+note: Single-response baseline on the 140 shared-panel problems. Generation only; no verifier features.
+frozen_inputs_dir: artifacts/main/frozen
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  max_new_tokens: 16384
+  samples_per_problem: 1
+  seed_base: 44000
+capture:
+  method: separate_pass
+  generator: vllm
+  vllm:
+    gpu_memory_utilization: 0.92
+    tensor_parallel_size: 1
+    first_chunk_problems: 2
+  signal_names:
+  - block_output
+  - attention_output
+  - mlp_output
+  summary_names:
+  - reasoning_endpoint
+  - answer_endpoint
+  - reasoning_mean
+  - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: false
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+  state_pass: false
+session_planning:
+  state_pass_seconds_per_solution: 0.0
+problem_ids: main_assignment
+assignment:
+  sets:
+  - qwen3-4b-thinking:panel-math
+  - qwen3-4b-thinking:panel-logic

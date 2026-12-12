@@ -1,0 +1,137 @@
+{
+  "amendments": [
+    {
+      "change": "Before any generation: added evaluation_only true to every assignment and corrected the source notes. Problem IDs, order, problem text, and answer keys are unchanged.",
+      "date": "2026-11-26"
+    }
+  ],
+  "analysis_selection": "Select MathArena data for analysis by its assignment (set qwen3-4b-nonthinking:matharena, evaluation_only true), never by problem-list fields. All 70 problems are test-only and have no difficulty level. The problem list's source_split 'train' is only the name of Hugging Face's single split, and its difficulty 5 is a placeholder the shared record schema requires.",
+  "eligible_by_competition": {
+    "aime_2026": 30,
+    "hmmt_feb_2026": 30,
+    "hmmt_nov_2025": 30
+  },
+  "excluded": [
+    {
+      "item": "hmmt_feb_2026:31",
+      "reason": "statement asks for a proof"
+    },
+    {
+      "item": "hmmt_feb_2026:32",
+      "reason": "statement asks for a proof"
+    },
+    {
+      "item": "hmmt_feb_2026:33",
+      "reason": "statement asks for a proof"
+    }
+  ],
+  "files": {
+    "answer-key.jsonl": "03263fc9ad73098d7cfebc7a7093707fbe78337ecad8f03a4628323f49a425f1",
+    "assignments.jsonl": "6432fc9afc8001f4d907e174f58c49297e48de219efe727848a7aaf17b22b70c",
+    "problem-list.jsonl": "d40178127b18c98c6918532d8ce319cbc6378026102f80411aee93b1771d0621"
+  },
+  "frozen_on": "2026-11-26",
+  "level_placeholder": "problem-list difficulty is 5 only because the record schema requires a level; MathArena has none",
+  "license": "MathArena datasets: CC BY-NC-SA 4.0 (dataset cards). The original problems belong to HMMT and the MAA. Use is private and non-commercial; attribute MathArena and the contests.",
+  "overlap_check": {
+    "against": "all 12,500 MATH problems (both official splits, all levels), the pilot list, and the main list",
+    "closest": [
+      {
+        "cosine": 0.401,
+        "item": "aime_2026:14",
+        "reference": "math:geometry:train:00548:ad13376b6795"
+      },
+      {
+        "cosine": 0.34,
+        "item": "hmmt_feb_2026:3",
+        "reference": "math:prealgebra:train:00246:428d6066bd98"
+      },
+      {
+        "cosine": 0.324,
+        "item": "aime_2026:8",
+        "reference": "math:counting_and_probability:train:00376:1a0a7523c866"
+      }
+    ],
+    "exact_matches": 0,
+    "near_duplicate_threshold": 0.9
+  },
+  "problem_ids_sha256": "55a278fca0e429da242231e9ff8d95959454901be3b9e48cba256538a1869423",
+  "purpose": "MathArena temporal-generalization check for Qwen3-4B non-thinking; no verifier is fitted or tuned on it",
+  "qwen3_cutoff": {
+    "date": "2025-04-28",
+    "evidence": "Qwen/Qwen3-4B weight files were first uploaded in commit 3101254bbe41 (2025-04-28T06:32:33Z); the pinned revision 1cfa9a720891 has byte-identical weight files (same LFS object IDs). The Qwen3 blog post is dated April 29, 2025."
+  },
+  "schema_version": 1,
+  "scoring_rules": "2026-11-24",
+  "selected_by_competition": {
+    "aime_2026": 23,
+    "hmmt_feb_2026": 23,
+    "hmmt_nov_2025": 24
+  },
+  "selection_rule": "- Pool: MathArena's final-answer competitions held after Qwen3's weights were\n  fixed (first upload of Qwen/Qwen3-4B, April 28, 2025): HMMT November 2025,\n  AIME 2026 (I and II), and HMMT February 2026, each at a pinned dataset\n  revision.\n- Exclusions, from statements and answer keys only: a statement that asks for\n  a proof; a figure that is not given in the text; an answer key that does not\n  parse or does not score correct against itself under scoring rules\n  2026-11-24; an exact duplicate within the pool or of a MATH, pilot, or main\n  problem.\n- Order: within each competition, by sha256 of \"20261124|matharena|<problem\n  ID>\"; then round-robin across the competitions in date order. The first 70\n  are selected (24, 23, 23). Every shorter list is a prefix of a longer one,\n  and the run generates problems in this order.",
+  "selection_seed": 20261124,
+  "set_counts": {
+    "qwen3-4b-nonthinking:matharena": 70
+  },
+  "source_review": {
+    "answer_keys": "All 60 HMMT keys in the pool match HMMT's official solution PDFs, including every non-integer key. For AIME, maa.org and the AoPS wiki refused automated fetches; 29 of 30 keys match LIVE by Po-Shen Loh's MAA-licensed solutions, and item 25 is the documented variant.",
+    "figures": {
+      "aime_2026:15": "ASCII partition of a 6 x 6 grid; same loops as the figure in LIVE's MAA-licensed copy",
+      "aime_2026:17": "Asymptote source; same row of ten squares and diagonals as LIVE's copy; the highlighted path is only an example",
+      "hmmt_feb_2026:25": "the official statement says 'In the diagram below'; the pinned revision replaces the diagram with a written rule (each chord's line separates O from its two circles), which matches HMMT's Geometry #5 figure",
+      "hmmt_nov_2025:14": "addition layout as a LaTeX array; matches HMMT's Theme #4 (HATER + HEART = EARTH)",
+      "hmmt_nov_2025:28": "3 x 10 grid as a LaTeX array; A and B in the same cells as HMMT's Team #8 figure",
+      "hmmt_nov_2025:3": "example grid as a LaTeX array; matches HMMT's General #3 figure; the example is not needed to solve"
+    },
+    "revision_notes": "The pinned AIME 2026 and HMMT February 2026 revisions are MathArena's October 19, 2026 data uploads. Against the February 2026 uploads, answers are unchanged; AIME item 10 now reads A'C' (was AC) and item 13 reads 502m+r (was 502n+r), both matching LIVE's copy; HMMT February 2026 item 25 now states which tangent chords are meant. The pinned HMMT November 2025 revision is a May 15, 2026 README commit; its data file is the January 30, 2026 upload, which corrected item 20's key from \\frac{sqrt{7} + 1}{2} to \\frac{\\sqrt{7} + 1}{2}, matching HMMT's answer.",
+    "variants": {
+      "aime_2026:13": "AIME I #13. MathArena says 'For each positive integer r less than 502'; LIVE's copy says 'nonnegative'. The question lists S_0 to S_501 explicitly and the statement's 'That is' sentence defines S_0, so the answer is 39 under either wording, and both keys are 39. Kept as distributed.",
+      "aime_2026:16": "AIME II #1. MathArena: 'Find the sum of the 10th terms ...', key 178, which matches LIVE's copy and its worked solution (differences 1, 2, 5, 10 give 13 + 22 + 49 + 94). The same discussion reports 196 for the AoPS wiki version; that wording was not reachable. 196 is what the 11th terms would give (an inference, not checked against the AoPS text). Kept with 178.",
+      "aime_2026:25": "AIME II #10. MathArena: 'Find the sum of all possible values of BC', key 850. The U.S. version (AoPS wiki, LIVE's copy) asks for the greatest possible BC, 340. The maintainer confirmed in huggingface.co/datasets/MathArena/aime_2026/discussions/2 that the key matches the version they collected; BC can be 85, 170, 255, or 340, which sum to 850. Kept with 850."
+    },
+    "variants_selected": [
+      "aime_2026:13",
+      "aime_2026:16",
+      "aime_2026:25"
+    ]
+  },
+  "sources": [
+    {
+      "competition": "hmmt_nov_2025",
+      "date_evidence": "HMMT's official problem PDFs print 'November 08, 2025'; HMMT's tournament history agrees.",
+      "held": "2025-11-08",
+      "name": "HMMT November 2025",
+      "parquet": "data/train-00000-of-00001.parquet",
+      "parquet_sha256": "87ef3faaae0367b51bfa966d948106a507f39058a197e311f74fa5a65c8fe552",
+      "repo_id": "MathArena/hmmt_nov_2025",
+      "revision": "118dbfb45c4c9467c672268ed55166642897aa46",
+      "revision_note": "README commit of 2026-05-15; the data file is from the 2026-01-30 upload (661a048094c6)",
+      "rows": 30
+    },
+    {
+      "competition": "aime_2026",
+      "date_evidence": "MAA's announcement (checked by hand; maa.org refused automated fetches).",
+      "held": "2026-02-05 (I) and 2026-02-11 (II)",
+      "name": "AIME 2026 I and II",
+      "parquet": "data/train-00000-of-00001.parquet",
+      "parquet_sha256": "ae72853349a46c5f08666feb42db2d09fb4ac4fd4768c726b29702df21c7768e",
+      "repo_id": "MathArena/aime_2026",
+      "revision": "d61f486805306e6e6b5913504c07763a99e1b112",
+      "revision_note": "data upload of 2026-10-19",
+      "rows": 30
+    },
+    {
+      "competition": "hmmt_feb_2026",
+      "date_evidence": "HMMT's official problem sheets print 'February 14, 2026'.",
+      "held": "2026-02-14",
+      "name": "HMMT February 2026",
+      "parquet": "data/train-00000-of-00001.parquet",
+      "parquet_sha256": "0b66a6f02933030bec1785e1e6284eeb633bb101267418b4bc12b5091ed829cb",
+      "repo_id": "MathArena/hmmt_feb_2026",
+      "revision": "589a53fe152febc0f4f99f3e561007bf8da8e664",
+      "revision_note": "data upload of 2026-10-19",
+      "rows": 33
+    }
+  ],
+  "status": "frozen"
+}

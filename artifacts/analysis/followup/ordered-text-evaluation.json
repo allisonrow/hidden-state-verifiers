@@ -1,0 +1,239 @@
+{
+  "inputs": {
+    "fit_hashes": {
+      "all-subjects": "8a3bcc6524562fbdaf9c6c4011d558d6cb9e8364cd57b87a3032fdf6c889a7bf",
+      "held-out-algebra": "ff5c37f7602eb04667a01da4efa420f1b06fc32eefdbd891a33affdfd9e3ea84",
+      "held-out-counting_and_probability": "41b0c679921f18dee8f528b9670f59e10ab690694c84d2b30c54fa6270309822",
+      "held-out-geometry": "4631dd012f115cc134f169bb4da6fb6a4d67f8b0c9d99c3398e9e729b497bb74",
+      "held-out-intermediate_algebra": "2c2d044a2b2568c5cb386c69eda7940e883e1173eb5fa813eb7d874f858de8b3",
+      "held-out-number_theory": "4984f44e5e1767d90167c2f6b8645bf954630d598be71b10dd0ccf2861a3d76b",
+      "held-out-prealgebra": "a3de70029b27c86cc96d31ed701375231b69589978e192256151b9cc2173f619",
+      "held-out-precalculus": "eba905970efd518b726b09a1d71bad1baaf7c29b4a65b540874a155e7960f6d7"
+    },
+    "frozen_predictions": "fe620c6a3437516120b5f1b0aa0443862248087c6f449067734ff63848341f18",
+    "label_free_scores": "165cdb07c298a787d2a28e8a1b2278bc7c947fe05fb99c7778a20123c5b4378e"
+  },
+  "math": {
+    "mixed": 367,
+    "problems": 861,
+    "ranking": {
+      "ordered": 0.5871210376127125,
+      "ordered_residual": 0.6441376684363587,
+      "pooled": 0.5969003951572477,
+      "pooled_residual": 0.6607411237662747
+    },
+    "ranking_differences": {
+      "ordered_minus_pooled": {
+        "estimate": -0.009779357544535183,
+        "high": 0.009215308649236349,
+        "low": -0.029701513859379677,
+        "practical_improvement": false,
+        "problems": 367,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_ordered": {
+        "estimate": 0.057016630823646254,
+        "high": 0.08301266111036691,
+        "low": 0.031020092191240703,
+        "practical_improvement": true,
+        "problems": 367,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      },
+      "ordered_residual_minus_pooled_residual": {
+        "estimate": -0.016603455329916066,
+        "high": -0.005139339170260003,
+        "low": -0.028975112274278517,
+        "practical_improvement": false,
+        "problems": 367,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "pooled_residual_minus_ordered": {
+        "estimate": 0.07362008615356232,
+        "high": 0.10288881868691134,
+        "low": 0.044733919152319356,
+        "practical_improvement": true,
+        "problems": 367,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      }
+    },
+    "selection": {
+      "majority": 0.7351916376306621,
+      "ordered": 0.6747967479674797,
+      "ordered_residual": 0.6887340301974447,
+      "pooled": 0.6794425087108014,
+      "pooled_residual": 0.6922183507549361
+    },
+    "selection_differences": {
+      "ordered_minus_pooled": {
+        "estimate": -0.004645760743321718,
+        "high": 0.008130081300813009,
+        "low": -0.01742160278745645,
+        "practical_improvement": false,
+        "problems": 861,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_majority": {
+        "estimate": -0.04645760743321719,
+        "high": -0.024390243902439025,
+        "low": -0.06968641114982578,
+        "practical_improvement": false,
+        "problems": 861,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_ordered": {
+        "estimate": 0.013937282229965157,
+        "high": 0.032520325203252036,
+        "low": -0.00464576074332172,
+        "practical_improvement": false,
+        "problems": 861,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_pooled_residual": {
+        "estimate": -0.003484320557491289,
+        "high": 0.0058072009291521495,
+        "low": -0.01277584204413473,
+        "practical_improvement": false,
+        "problems": 861,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "pooled_residual_minus_ordered": {
+        "estimate": 0.01742160278745645,
+        "high": 0.037166085946573744,
+        "low": -0.0023228803716608603,
+        "practical_improvement": false,
+        "problems": 861,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      }
+    }
+  },
+  "status": "Secondary comparison using fixed MATH training and evaluation splits.",
+  "zebra": {
+    "mixed": 214,
+    "problems": 440,
+    "ranking": {
+      "ordered": 0.555832777036048,
+      "ordered_residual": 0.6222741433021806,
+      "pooled": 0.556619937694704,
+      "pooled_residual": 0.6224688473520248
+    },
+    "ranking_differences": {
+      "ordered_minus_pooled": {
+        "estimate": -0.0007871606586559845,
+        "high": 0.008221614307422636,
+        "low": -0.009691229422248532,
+        "practical_improvement": false,
+        "problems": 214,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_ordered": {
+        "estimate": 0.06644136626613265,
+        "high": 0.10535390833372324,
+        "low": 0.02666908544179476,
+        "practical_improvement": true,
+        "problems": 214,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      },
+      "ordered_residual_minus_pooled_residual": {
+        "estimate": -0.00019470404984423632,
+        "high": 0.004628200196422979,
+        "low": -0.005062511331981738,
+        "practical_improvement": false,
+        "problems": 214,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "pooled_residual_minus_ordered": {
+        "estimate": 0.06663607031597686,
+        "high": 0.10582834994462902,
+        "low": 0.026680927579365087,
+        "practical_improvement": true,
+        "problems": 214,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      }
+    },
+    "selection": {
+      "majority": 0.5863636363636363,
+      "ordered": 0.46136363636363636,
+      "ordered_residual": 0.5045454545454545,
+      "pooled": 0.46136363636363636,
+      "pooled_residual": 0.5022727272727273
+    },
+    "selection_differences": {
+      "ordered_minus_pooled": {
+        "estimate": 0.0,
+        "high": 0.013303769401330377,
+        "low": -0.013245765691847856,
+        "practical_improvement": false,
+        "problems": 440,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_majority": {
+        "estimate": -0.08181818181818182,
+        "high": -0.047619047619047616,
+        "low": -0.11709654619490685,
+        "practical_improvement": false,
+        "problems": 440,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "ordered_residual_minus_ordered": {
+        "estimate": 0.04318181818181818,
+        "high": 0.07621298894976128,
+        "low": 0.009111099606543797,
+        "practical_improvement": false,
+        "problems": 440,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      },
+      "ordered_residual_minus_pooled_residual": {
+        "estimate": 0.0022727272727272726,
+        "high": 0.011086474501108648,
+        "low": -0.004651162790697674,
+        "practical_improvement": false,
+        "problems": 440,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": false
+      },
+      "pooled_residual_minus_ordered": {
+        "estimate": 0.04090909090909091,
+        "high": 0.07415730337078652,
+        "low": 0.006817795299938157,
+        "practical_improvement": false,
+        "problems": 440,
+        "resamples": 10000,
+        "seed": 20261129,
+        "statistical_improvement": true
+      }
+    }
+  }
+}

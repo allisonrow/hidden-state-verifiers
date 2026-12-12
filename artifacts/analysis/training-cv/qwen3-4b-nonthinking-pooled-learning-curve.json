@@ -1,0 +1,304 @@
+{
+  "configuration": "qwen3-4b-nonthinking-pooled",
+  "data": {
+    "control_columns": 5890,
+    "correct": 4242,
+    "folds_file": "folds-math-pooled.json",
+    "fold_assignments_sha256": "2ee5c010fa7bb96edd32e95083cb7f4d752c870f91e48b693a0e4fa89bd8568b",
+    "label_shards_sha256": "667e36caf49c967bbab1f0e415a62156ce6c4b833a8ef126db6571e86ca2dab8",
+    "mixed_problems": 364,
+    "problem_ids_sha256": "cc94569a53729f4ff874875a7a96c7298afc2e457696dae0c2dafe3debc5764f",
+    "problems": 839,
+    "residual_columns": 368640,
+    "runs": [
+      "main-qwen3-4b-nonthinking-math-train-1-extension-v1",
+      "main-qwen3-4b-nonthinking-math-train-2-extension-v1",
+      "main-qwen3-4b-nonthinking-math-train-3-extension-v1",
+      "main-qwen3-4b-nonthinking-math-train-v1"
+    ],
+    "solutions": 6712
+  },
+  "learning_curve": {
+    "fractions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "nested": false,
+    "points": [
+      {
+        "capped_pca": [],
+        "control": 0.6064340630621169,
+        "difference": 0.04033696508278395,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.6467710281449008,
+        "skipped": [],
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6073598021104993,
+        "difference": 0.03616911405919587,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.6435289161696952,
+        "skipped": [],
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.5991229412907957,
+        "difference": 0.01578365014772487,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.6149065914385206,
+        "skipped": [],
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.5859638316395304,
+        "difference": 0.052208848075591785,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.6381726797151221,
+        "skipped": [],
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.603478205122124,
+        "difference": 0.0473377263344551,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.6508159314565791,
+        "skipped": [],
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6100714561907876,
+        "difference": 0.06935963651596788,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.6794310927067555,
+        "skipped": [],
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.5885932094903611,
+        "difference": 0.0672421045258289,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.65583531401619,
+        "skipped": [],
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6124120277117256,
+        "difference": 0.0632392698044072,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.6756512975161328,
+        "skipped": [],
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.606274514077293,
+        "difference": 0.0421017585499055,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.6483762726271985,
+        "skipped": [],
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6009996904238044,
+        "difference": 0.05888000425634443,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.6598796946801488,
+        "skipped": [],
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6247376191690204,
+        "difference": 0.06197643708511269,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.6867140562541331,
+        "skipped": [],
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6119644561322539,
+        "difference": 0.08326536184489275,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.6952298179771467,
+        "skipped": [],
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6259811714556512,
+        "difference": 0.06047942079130508,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.6864605922469563,
+        "skipped": [],
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6076143542159348,
+        "difference": 0.07684834593651779,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.6844627001524526,
+        "skipped": [],
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6177764738521404,
+        "difference": 0.08179102239923364,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.699567496251374,
+        "skipped": [],
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.6235490455327799,
+        "difference": 0.0808720956303608,
+        "fraction": 1.0,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.7044211411631407,
+        "skipped": [],
+        "training_problems_per_fold": 671.2
+      }
+    ],
+    "repeats": 5,
+    "seed": 20261129,
+    "settings": {
+      "control": [
+        null,
+        0.1
+      ],
+      "residual": [
+        512,
+        0.03162277660168379
+      ]
+    },
+    "summary": [
+      {
+        "control": {
+          "max": 0.6073598021104993,
+          "mean": 0.6004717686450133,
+          "min": 0.5859638316395304
+        },
+        "difference": {
+          "max": 0.052208848075591785,
+          "mean": 0.03836726073995032,
+          "min": 0.01578365014772487
+        },
+        "fraction": 0.25,
+        "residual": {
+          "max": 0.6508159314565791,
+          "mean": 0.6388390293849635,
+          "min": 0.6149065914385206
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 168.0
+      },
+      {
+        "control": {
+          "max": 0.6124120277117256,
+          "mean": 0.6036701795787944,
+          "min": 0.5885932094903611
+        },
+        "difference": {
+          "max": 0.06935963651596788,
+          "mean": 0.06016455473049078,
+          "min": 0.0421017585499055
+        },
+        "fraction": 0.5,
+        "residual": {
+          "max": 0.6794310927067555,
+          "mean": 0.6638347343092852,
+          "min": 0.6483762726271985
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 336.0
+      },
+      {
+        "control": {
+          "max": 0.6259811714556512,
+          "mean": 0.6176148149650001,
+          "min": 0.6076143542159348
+        },
+        "difference": {
+          "max": 0.08326536184489275,
+          "mean": 0.0728721176114124,
+          "min": 0.06047942079130508
+        },
+        "fraction": 0.75,
+        "residual": {
+          "max": 0.699567496251374,
+          "mean": 0.6904869325764127,
+          "min": 0.6844627001524526
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 504.0
+      },
+      {
+        "control": {
+          "max": 0.6235490455327799,
+          "mean": 0.6235490455327799,
+          "min": 0.6235490455327799
+        },
+        "difference": {
+          "max": 0.0808720956303608,
+          "mean": 0.0808720956303608,
+          "min": 0.0808720956303608
+        },
+        "fraction": 1.0,
+        "residual": {
+          "max": 0.7044211411631407,
+          "mean": 0.7044211411631407,
+          "min": 0.7044211411631407
+        },
+        "subsamples": 1,
+        "training_problems_per_fold": 671.2
+      }
+    ]
+  },
+  "pca_search": "full",
+  "seconds": 12041.5
+}

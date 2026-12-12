@@ -1,0 +1,128 @@
+{
+ "qwen3-4b-nonthinking-pooled": {
+  "all-subjects": {
+   "k": 512,
+   "c": 0.03162277660168379,
+   "sha256": "64a03a7f987fb3a8ff4861033b5ec9f39585311c6f4da31a3f3c3e8d432a9896"
+  },
+  "held-out-algebra": {
+   "k": 512,
+   "c": 0.01,
+   "sha256": "9094f84ebb9765d6cd6d6a6c397a2d1e2afac44ffce2c90f13426e69b11e38ba"
+  },
+  "held-out-counting_and_probability": {
+   "k": 512,
+   "c": 0.01,
+   "sha256": "83bee66232d749c4c134e078163592ff81e16e6d615abefd8ab22d7f56466a7b"
+  },
+  "held-out-geometry": {
+   "k": 1024,
+   "c": 0.01,
+   "sha256": "4c6b434afe79536b50cca639c3705fa2661f6eb9aab37a68653c8036dcd1744a"
+  },
+  "held-out-intermediate_algebra": {
+   "k": 512,
+   "c": 0.03162277660168379,
+   "sha256": "71f741ce665301f0b800e365ee359452dafdf89cab9d88c3451624ee8f0cbe61"
+  },
+  "held-out-number_theory": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "b015b8ab83baf7a7bba4c9300093b072f958d3d61cad4f91bbfcfc0e5e835636"
+  },
+  "held-out-prealgebra": {
+   "k": 256,
+   "c": 0.01,
+   "sha256": "d7542843db56d8ab44239847ed590dd4f875bbc8e00f6f9cf2515a9abfcdaf8a"
+  },
+  "held-out-precalculus": {
+   "k": 512,
+   "c": 0.01,
+   "sha256": "2e96d2f4242e34383de0ba23ffa158d35a0fc1e3a29804a7413293d44a3c1d73"
+  }
+ },
+ "qwen3-1.7b-nonthinking-pooled": {
+  "all-subjects": {
+   "k": 1024,
+   "c": 0.01,
+   "sha256": "5e2a8363f181717d3ce2f566423a3bffe677d5e8fdb75b3ca945e74d0c228537"
+  },
+  "held-out-algebra": {
+   "k": 512,
+   "c": 0.03162277660168379,
+   "sha256": "4ec20e12d16aa049609798a7d9044864e4f8aa0b6c2776a639117246dabb84ee"
+  },
+  "held-out-counting_and_probability": {
+   "k": 512,
+   "c": 0.1,
+   "sha256": "b0094d7b79e9557e8ff1b17c22ea975cb1f99cab1a1784458bb9118a2bd4e2a7"
+  },
+  "held-out-geometry": {
+   "k": 512,
+   "c": 0.01,
+   "sha256": "450b8c5bcc04777578783d6ad5678bdf7a4b61bee0a8b023a0cab82fbf6f4dd7"
+  },
+  "held-out-intermediate_algebra": {
+   "k": 1024,
+   "c": 0.01,
+   "sha256": "74e52719141ea1b2fc0384796ef6a37f26b3decc4c7542d4ead8cd422499b07c"
+  },
+  "held-out-number_theory": {
+   "k": 512,
+   "c": 0.03162277660168379,
+   "sha256": "92b128edbedeb472b862d1b8607f8507566f5cb2bcfd8cdd293a801fa5c5547e"
+  },
+  "held-out-prealgebra": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "80a25f6588f200698027b9768450b3f4b70b2063cb1b82a1aa567d2750a83aa3"
+  },
+  "held-out-precalculus": {
+   "k": 512,
+   "c": 0.01,
+   "sha256": "3bbb234cfe73932a6372f6fdde9a519b546b71dced879d4e30147ae827c18848"
+  }
+ },
+ "qwen3-4b-nonthinking": {
+  "all-subjects": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "ceaf7bf6f6a8fa784a21f5e22bd7a9253005076730aa1e9896058796edf725aa"
+  },
+  "held-out-algebra": {
+   "k": 1024,
+   "c": 0.03162277660168379,
+   "sha256": "7d9c2314b0f2fab3149fa39a4e1669fa33644b3fb03449717da4e753f6e1a83b"
+  },
+  "held-out-counting_and_probability": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "58f9716db5b543794a1b62cd62607a327d61eb13ced2b6ef89bd43826e656900"
+  },
+  "held-out-geometry": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "3dca6d74b4f56854cc007bfc38692350c4694665098c3d99ae88932d5bae62ec"
+  },
+  "held-out-intermediate_algebra": {
+   "k": 1024,
+   "c": 0.0031622776601683794,
+   "sha256": "2e2b2c7687359abd4c58df8cf4d62dd080a878110aabda7e8bbc7d6cf07feb9b"
+  },
+  "held-out-number_theory": {
+   "k": 1024,
+   "c": 316.22776601683796,
+   "sha256": "3a3672af1cc43ee5122ba3f8075688735d6157053db7868d8a74b5270de26573"
+  },
+  "held-out-prealgebra": {
+   "k": 1024,
+   "c": 316.22776601683796,
+   "sha256": "141784095abc83fceb05659c517537137cc3240b2179fbc22251fc6dd6931278"
+  },
+  "held-out-precalculus": {
+   "k": 512,
+   "c": 0.001,
+   "sha256": "4a5efca5b5819f62cc0da64ab3cab9c5a961da5dc4d87b8c291d6e959f3511aa"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "ablation": {
+    "dls-analysis-ablation-4b-1": 2464.0,
+    "dls-analysis-ablation-4b-2": 2942.0,
+    "dls-analysis-ablation-4b-3": 2911.0,
+    "dls-analysis-ablation-4b-4": 3394.0,
+    "dls-analysis-ablation-4b-5": 2858.0,
+    "dls-analysis-ablation-4b-dry": 1346.0
+  },
+  "local_text_controls": {
+    "base-text-build": 566.2,
+    "evaluate-qwen3-1.7b-nonthinking-pooled": 90.6,
+    "evaluate-qwen3-4b-nonthinking-pooled": 63.0,
+    "fit-1.7b": 3390.3,
+    "fit-4b": 3183.2
+  },
+  "matched": {
+    "dls-analysis-matched-4b-1": 2493.0,
+    "dls-analysis-matched-4b-2": 1961.0,
+    "dls-analysis-matched-4b-3": 1820.0,
+    "dls-analysis-matched-4b-4": 1711.0,
+    "dls-analysis-matched-4b-dry": 1269.0,
+    "dls-analysis-matched-4b-dry-score": 159.0,
+    "dls-analysis-matched-4b-score": 1545.0
+  }
+}

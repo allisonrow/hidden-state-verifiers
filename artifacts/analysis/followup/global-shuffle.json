@@ -1,0 +1,38 @@
+{
+  "configuration": "qwen3-4b-nonthinking-pooled",
+  "dry_run": false,
+  "frozen_fit_sha256": "64a03a7f987fb3a8ff4861033b5ec9f39585311c6f4da31a3f3c3e8d432a9896",
+  "repeats": [
+    {
+      "control": 0.5082589949051614,
+      "difference": 0.0016886694505490185,
+      "residual": 0.5099476643557104,
+      "seed": 20261129
+    },
+    {
+      "control": 0.498152354865849,
+      "difference": 0.013482383611287008,
+      "residual": 0.511634738477136,
+      "seed": 20261130
+    },
+    {
+      "control": 0.49595152575709056,
+      "difference": -0.006213514980839829,
+      "residual": 0.48973801077625073,
+      "seed": 20261131
+    },
+    {
+      "control": 0.48927026404244217,
+      "difference": -5.920282048027525e-05,
+      "residual": 0.4892110612219619,
+      "seed": 20261132
+    },
+    {
+      "control": 0.5008510199319928,
+      "difference": -0.0057029804258867944,
+      "residual": 0.495148039506106,
+      "seed": 20261133
+    }
+  ],
+  "solver": "sklearn"
+}

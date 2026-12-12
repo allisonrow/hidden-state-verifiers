@@ -1,0 +1,7 @@
+# Analysis dependencies beyond pyproject.toml, as installed for the Kaggle
+# analysis sessions. MiniLM runs through Transformers directly (mean pooling and
+# L2 normalization, as its model card specifies), so sentence-transformers is
+# not needed.
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2

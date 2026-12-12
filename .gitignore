@@ -1,0 +1,35 @@
+# Environments, caches, and build files
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.cache/
+
+# Local tools (rclone, Kaggle CLI, Modal SDK)
+.tools/
+
+# Outputs rebuilt by the commands in docs/reproduce.md
+results/
+artifacts/bundle/
+
+# Large or private run data that is not part of the repository
+artifacts/main/main-*/
+artifacts/stage1/
+artifacts/stage2/
+artifacts/kaggle/
+artifacts/audit/*
+!artifacts/audit/main-train-labels/
+!artifacts/audit/main-eval-labels/
+artifacts/audit/main-*-labels/*
+!artifacts/audit/main-*-labels/verdicts/
+artifacts/analysis/labels/
+artifacts/analysis/sealed/
+artifacts/analysis/features/
+artifacts/analysis/math-fits/
+artifacts/analysis/rehearsal/
+artifacts/analysis/followup/text-control/base-text/
+artifacts/analysis/followup/text-control/logprob-stats/
+artifacts/analysis/followup/text-control/*/*.pkl
+artifacts/analysis/followup/matched/*/*.npz

@@ -1,0 +1,55 @@
+schema_version: 1
+run_id: stage1-qwen3-4b-thinking-vllm-v1
+purpose: engineering_smoke_test_not_hypothesis_test
+
+# Engineering test of the separate-pass method before any vLLM Stage 2 run:
+# vLLM generation, then one hooked full-sequence pass per solution. It uses
+# the hardest case: Qwen3-4B, thinking, and the Stage 2 cap of 8,192 tokens.
+
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  max_new_tokens: 8192
+  samples_per_problem: 2
+  seed_base: 35200
+
+capture:
+  method: separate_pass
+  generator: vllm
+  vllm:
+    gpu_memory_utilization: 0.88
+    tensor_parallel_size: 1
+    chunk_problems: 25
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: true
+  # vLLM and the state pass use different kernels, so this reports the size
+  # of the difference rather than requiring equality.
+  check_state_logprobs: true
+  record_state_digests: true
+  verify_with_replay: false
+
+problem_ids:
+  - math:algebra:train:01578:927490738d8f
+  - math:algebra:train:00951:191ac8ab46ba
+  - zebra:lgp-test-2x2-1
+  - zebra:lgp-test-6x6-35

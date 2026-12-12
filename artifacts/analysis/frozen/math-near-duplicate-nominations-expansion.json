@@ -1,0 +1,110 @@
+{
+  "all_pairs_by_cosine_tenth": {
+    "0.0": 721018,
+    "0.1": 1967,
+    "0.2": 183,
+    "0.3": 35,
+    "0.4": 18,
+    "0.5": 4,
+    "0.6": 4,
+    "0.7": 3,
+    "0.8": 6,
+    "0.9": 2
+  },
+  "already_reviewed_pairs_left_out": 3,
+  "pairs": [
+    {
+      "cosine": 0.9447,
+      "test_id": "math:geometry:test:00467:5e685d82abb4",
+      "train_id": "math:prealgebra:train:00804:1d67ba7cf9d1"
+    },
+    {
+      "cosine": 0.9339,
+      "test_id": "math:algebra:test:00213:cbfa715271ac",
+      "train_id": "math:algebra:train:00552:0cfaeee2b9df"
+    },
+    {
+      "cosine": 0.8779,
+      "test_id": "math:prealgebra:test:00003:03e264fab399",
+      "train_id": "math:prealgebra:train:00040:2932e8e6ccd2"
+    },
+    {
+      "cosine": 0.8692,
+      "test_id": "math:precalculus:test:00211:53b330f26307",
+      "train_id": "math:precalculus:train:00360:3829e6ec0eb7"
+    },
+    {
+      "cosine": 0.8472,
+      "test_id": "math:algebra:test:00038:a363a4301d01",
+      "train_id": "math:algebra:train:00291:0402d759edc7"
+    },
+    {
+      "cosine": 0.8051,
+      "test_id": "math:precalculus:test:00056:1f61e89717e3",
+      "train_id": "math:precalculus:train:00360:3829e6ec0eb7"
+    },
+    {
+      "cosine": 0.8028,
+      "test_id": "math:intermediate_algebra:test:00452:e7464b6a0a48",
+      "train_id": "math:intermediate_algebra:train:00439:cd2b2002aa5f"
+    },
+    {
+      "cosine": 0.7895,
+      "test_id": "math:counting_and_probability:test:00412:7f27e343328f",
+      "train_id": "math:counting_and_probability:train:00716:7c7a6fffd9fc"
+    },
+    {
+      "cosine": 0.7619,
+      "test_id": "math:algebra:test:00130:fe1d0d07e6fc",
+      "train_id": "math:algebra:train:01240:9632e19c166b"
+    },
+    {
+      "cosine": 0.6663,
+      "test_id": "math:number_theory:test:00475:62b39d8a040d",
+      "train_id": "math:number_theory:train:00768:8010825e0790"
+    },
+    {
+      "cosine": 0.6169,
+      "test_id": "math:geometry:test:00006:de922fcdbabf",
+      "train_id": "math:geometry:train:00697:39989714af3f"
+    },
+    {
+      "cosine": 0.6067,
+      "test_id": "math:algebra:test:00723:b9d4cd5c4241",
+      "train_id": "math:algebra:train:00118:393338df83b2"
+    },
+    {
+      "cosine": 0.5791,
+      "test_id": "math:counting_and_probability:test:00012:df62c6ebb082",
+      "train_id": "math:counting_and_probability:train:00171:4651f80b300c"
+    },
+    {
+      "cosine": 0.5553,
+      "test_id": "math:geometry:test:00026:ce1e53a804db",
+      "train_id": "math:precalculus:train:00692:1212dfca48b5"
+    },
+    {
+      "cosine": 0.5122,
+      "test_id": "math:precalculus:test:00545:3cf247b6586e",
+      "train_id": "math:precalculus:train:00479:576dda00c7d4"
+    },
+    {
+      "cosine": 0.5083,
+      "test_id": "math:precalculus:test:00483:dcf977966344",
+      "train_id": "math:precalculus:train:00479:576dda00c7d4"
+    }
+  ],
+  "problem_lists_sha256": {
+    "artifacts/main/frozen-matharena/problem-list.jsonl": "d40178127b18c98c6918532d8ce319cbc6378026102f80411aee93b1771d0621",
+    "artifacts/main/frozen/problem-list.jsonl": "0f2ba297d04a5bdaa487f8f4609e9a8c720f95d8b2c8464687889b0d3e9f14cc",
+    "artifacts/modal/math-expansion-v1/math-test-1/problem-list.jsonl": "5f876b3609e572800e1baf3be21a06a6638a781096c76c021818a799395508ff",
+    "artifacts/modal/math-expansion-v1/math-test-2/problem-list.jsonl": "22db1890ca57ca6532fe15f5eb70a94ce6c05cc4eb7cf8beaa2f83452ce28aa8",
+    "artifacts/modal/math-expansion-v1/math-test-3/problem-list.jsonl": "5cfd62c687aa7a58780e513320dc5480343e7671d25e8f6a7bd3bc6e8ffb374d",
+    "artifacts/modal/math-expansion-v1/math-train-1/problem-list.jsonl": "a955209ce6e713726037b7d24a03abc183c22db95a057d23a787d3e5a84a44a7",
+    "artifacts/modal/math-expansion-v1/math-train-2/problem-list.jsonl": "da576f02c05b709ebd5ffccb5bb545c6cdf3d52122fe72286991d103f94f2368",
+    "artifacts/modal/math-expansion-v1/math-train-3/problem-list.jsonl": "4c024b184a1738b797354e69a3f977481b5a8aa792316abd0baaf43c5554b9bb"
+  },
+  "rule": "cosine of normalized word 3-5-gram counts >= 0.5",
+  "test_problems": 861,
+  "train_problems": 840
+}

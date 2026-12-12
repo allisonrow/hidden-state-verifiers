@@ -1,0 +1,1150 @@
+{
+  "equal_thinking_budget": {
+    "logic": {
+      "budget_t4_seconds_per_problem": 149.58012705483708,
+      "peak_state_pass_gpu_bytes": 8874827776,
+      "problems": 70,
+      "rules": [
+        {
+          "accuracy": 0.4,
+          "candidates": 7,
+          "generated_tokens_per_problem": 12458.057142857142,
+          "rule": "majority",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 142.0252054935014,
+          "thinking_minus_rule": {
+            "estimate": 0.45714285714285713,
+            "high": 0.5775209226372721,
+            "low": 0.3380281690140845,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.22857142857142856,
+          "candidates": 7,
+          "generated_tokens_per_problem": 12458.057142857142,
+          "rule": "logprob",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 142.0252054935014,
+          "thinking_minus_rule": {
+            "estimate": 0.6285714285714286,
+            "high": 0.7391304347826086,
+            "low": 0.5072463768115942,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.3,
+          "candidates": 7,
+          "generated_tokens_per_problem": 12458.057142857142,
+          "rule": "control",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 142.0252054935014,
+          "thinking_minus_rule": {
+            "estimate": 0.5571428571428572,
+            "high": 0.6714285714285714,
+            "low": 0.44285714285714284,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.42857142857142855,
+          "candidates": 7,
+          "generated_tokens_per_problem": 12458.057142857142,
+          "rule": "control_weighted",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 142.0252054935014,
+          "thinking_minus_rule": {
+            "estimate": 0.42857142857142855,
+            "high": 0.5441176470588235,
+            "low": 0.3142857142857143,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.2857142857142857,
+          "candidates": 6,
+          "generated_tokens_per_problem": 10777.785714285714,
+          "rule": "residual",
+          "state_seconds_per_problem": 8.910814638143156,
+          "t4_seconds_per_problem": 132.120794905433,
+          "thinking_minus_rule": {
+            "estimate": 0.5714285714285714,
+            "high": 0.6857142857142857,
+            "low": 0.45714285714285713,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.4,
+          "candidates": 6,
+          "generated_tokens_per_problem": 10777.785714285714,
+          "rule": "residual_weighted",
+          "state_seconds_per_problem": 8.910814638143156,
+          "t4_seconds_per_problem": 132.120794905433,
+          "thinking_minus_rule": {
+            "estimate": 0.45714285714285713,
+            "high": 0.5797101449275363,
+            "low": 0.34210526315789475,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        }
+      ],
+      "thinking_accuracy": 0.8571428571428571,
+      "thinking_generated_tokens_per_problem": 5301.642857142857
+    },
+    "math": {
+      "budget_t4_seconds_per_problem": 166.81001090212925,
+      "peak_state_pass_gpu_bytes": 8833134080,
+      "problems": 70,
+      "rules": [
+        {
+          "accuracy": 0.6714285714285715,
+          "candidates": 14,
+          "generated_tokens_per_problem": 16956.257142857143,
+          "rule": "majority",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 161.28241545262614,
+          "thinking_minus_rule": {
+            "estimate": 0.2,
+            "high": 0.3,
+            "low": 0.09999999999999999,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.6285714285714287,
+          "candidates": 14,
+          "generated_tokens_per_problem": 16956.257142857143,
+          "rule": "logprob",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 161.28241545262614,
+          "thinking_minus_rule": {
+            "estimate": 0.24285714285714288,
+            "high": 0.35714285714285715,
+            "low": 0.14285714285714285,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.7142857142857143,
+          "candidates": 14,
+          "generated_tokens_per_problem": 16956.257142857143,
+          "rule": "control",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 161.28241545262614,
+          "thinking_minus_rule": {
+            "estimate": 0.1571428571428571,
+            "high": 0.2714285714285714,
+            "low": 0.042857142857142864,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.7571428571428572,
+          "candidates": 14,
+          "generated_tokens_per_problem": 16956.257142857143,
+          "rule": "control_weighted",
+          "state_seconds_per_problem": 0,
+          "t4_seconds_per_problem": 161.28241545262614,
+          "thinking_minus_rule": {
+            "estimate": 0.1142857142857143,
+            "high": 0.22857142857142856,
+            "low": 0.014285714285714278,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.7000000000000001,
+          "candidates": 13,
+          "generated_tokens_per_problem": 15775.971428571429,
+          "rule": "residual",
+          "state_seconds_per_problem": 10.897836472156268,
+          "t4_seconds_per_problem": 161.1220265714706,
+          "thinking_minus_rule": {
+            "estimate": 0.17142857142857146,
+            "high": 0.2857142857142857,
+            "low": 0.05714285714285715,
+            "practical_improvement": true,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          }
+        },
+        {
+          "accuracy": 0.7571428571428572,
+          "candidates": 13,
+          "generated_tokens_per_problem": 15775.971428571429,
+          "rule": "residual_weighted",
+          "state_seconds_per_problem": 10.897836472156268,
+          "t4_seconds_per_problem": 161.1220265714706,
+          "thinking_minus_rule": {
+            "estimate": 0.1142857142857143,
+            "high": 0.2285714285714286,
+            "low": 0.0,
+            "practical_improvement": false,
+            "problems": 70,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": false
+          }
+        }
+      ],
+      "thinking_accuracy": 0.8714285714285713,
+      "thinking_generated_tokens_per_problem": 6305.342857142857
+    }
+  },
+  "inputs": {
+    "eval-labels.json": "cf92492512eb94aeac8cdf13ed05fb67d429a1cff3ab3e1f53278763ed00d574",
+    "predictions.jsonl": "fe620c6a3437516120b5f1b0aa0443862248087c6f449067734ff63848341f18",
+    "summary.json": "2e0af2b40db6ab918cb22f0fbe85314f474a004a7d4f426779477c8a3a93cb78"
+  },
+  "precision": [
+    {
+      "analysis": "math_held_out",
+      "arm": "qwen3-4b-nonthinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.6647774327122153,
+            "counting_and_probability": 0.5036139455782312,
+            "geometry": 0.5814914645103324,
+            "intermediate_algebra": 0.6406684981684981,
+            "number_theory": 0.5965434419381788,
+            "prealgebra": 0.5941666666666667,
+            "precalculus": 0.5970413165266106
+          },
+          "problems": 367,
+          "problems_per_stratum": {
+            "algebra": 23,
+            "counting_and_probability": 56,
+            "geometry": 53,
+            "intermediate_algebra": 65,
+            "number_theory": 57,
+            "prealgebra": 45,
+            "precalculus": 68
+          },
+          "value": 0.5969003951572477
+        },
+        "difference": {
+          "estimate": 0.06384072860902715,
+          "high": 0.09017831653426511,
+          "low": 0.03742553790472846,
+          "practical_improvement": true,
+          "problems": 367,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 367,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.6736024844720496,
+            "counting_and_probability": 0.5921449829931973,
+            "geometry": 0.6959681042228212,
+            "intermediate_algebra": 0.7352197802197802,
+            "number_theory": 0.6634085213032581,
+            "prealgebra": 0.6396164021164021,
+            "precalculus": 0.6252275910364145
+          },
+          "problems": 367,
+          "problems_per_stratum": {
+            "algebra": 23,
+            "counting_and_probability": 56,
+            "geometry": 53,
+            "intermediate_algebra": 65,
+            "number_theory": 57,
+            "prealgebra": 45,
+            "precalculus": 68
+          },
+          "value": 0.6607411237662747
+        },
+        "verdict": "beats"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.6706349206349206,
+            "counting_and_probability": 0.566765873015873,
+            "geometry": 0.5896949404761904,
+            "intermediate_algebra": 0.5424812030075188,
+            "number_theory": 0.49521221532091103,
+            "prealgebra": 0.547936507936508,
+            "precalculus": 0.5653571428571429
+          },
+          "problems": 122,
+          "problems_per_stratum": {
+            "algebra": 6,
+            "counting_and_probability": 18,
+            "geometry": 16,
+            "intermediate_algebra": 19,
+            "number_theory": 23,
+            "prealgebra": 15,
+            "precalculus": 25
+          },
+          "value": 0.5682975433212949
+        },
+        "difference": {
+          "estimate": 0.06099712791295009,
+          "high": 0.11383349011006638,
+          "low": 0.00700200819076678,
+          "practical_improvement": false,
+          "problems": 122,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 122,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.6555555555555556,
+            "counting_and_probability": 0.6052579365079365,
+            "geometry": 0.6783854166666666,
+            "intermediate_algebra": 0.6539786967418547,
+            "number_theory": 0.5988612836438922,
+            "prealgebra": 0.6048809523809524,
+            "precalculus": 0.6081428571428571
+          },
+          "problems": 122,
+          "problems_per_stratum": {
+            "algebra": 6,
+            "counting_and_probability": 18,
+            "geometry": 16,
+            "intermediate_algebra": 19,
+            "number_theory": 23,
+            "prealgebra": 15,
+            "precalculus": 25
+          },
+          "value": 0.629294671234245
+        },
+        "verdict": "inconclusive"
+      },
+      "projected_half_width": 0.053,
+      "projected_mixed": 168,
+      "projection_subset": null
+    },
+    {
+      "analysis": "logic_transfer",
+      "arm": "qwen3-4b-nonthinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "None": 0.556619937694704
+          },
+          "problems": 214,
+          "problems_per_stratum": {
+            "None": 214
+          },
+          "value": 0.556619937694704
+        },
+        "difference": {
+          "estimate": 0.06584890965732086,
+          "high": 0.10443285175147171,
+          "low": 0.026807499354755467,
+          "practical_improvement": true,
+          "problems": 214,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 214,
+        "residual": {
+          "per_stratum": {
+            "None": 0.6224688473520248
+          },
+          "problems": 214,
+          "problems_per_stratum": {
+            "None": 214
+          },
+          "value": 0.6224688473520248
+        },
+        "verdict": "beats"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "None": 0.5466053748231967
+          },
+          "problems": 101,
+          "problems_per_stratum": {
+            "None": 101
+          },
+          "value": 0.5466053748231967
+        },
+        "difference": {
+          "estimate": 0.08642739273927394,
+          "high": 0.13250854715672675,
+          "low": 0.041603645833333334,
+          "practical_improvement": true,
+          "problems": 101,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 101,
+        "residual": {
+          "per_stratum": {
+            "None": 0.6330327675624705
+          },
+          "problems": 101,
+          "problems_per_stratum": {
+            "None": 101
+          },
+          "value": 0.6330327675624705
+        },
+        "verdict": "beats"
+      },
+      "projected_half_width": 0.069,
+      "projected_mixed": 98,
+      "projection_subset": "2–4 houses"
+    },
+    {
+      "analysis": "math_held_out",
+      "arm": "qwen3-1.7b-nonthinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.643430735930736,
+            "counting_and_probability": 0.5734882842025699,
+            "geometry": 0.5568359375,
+            "intermediate_algebra": 0.650559163059163,
+            "number_theory": 0.6111998746867168,
+            "prealgebra": 0.5450292397660818,
+            "precalculus": 0.624938725490196
+          },
+          "problems": 449,
+          "problems_per_stratum": {
+            "algebra": 55,
+            "counting_and_probability": 63,
+            "geometry": 64,
+            "intermediate_algebra": 66,
+            "number_theory": 76,
+            "prealgebra": 57,
+            "precalculus": 68
+          },
+          "value": 0.6007831372336376
+        },
+        "difference": {
+          "estimate": 0.06301151713414728,
+          "high": 0.09080925443482697,
+          "low": 0.03541929077736675,
+          "practical_improvement": true,
+          "problems": 449,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 449,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.7108116883116882,
+            "counting_and_probability": 0.5871598639455783,
+            "geometry": 0.6719494047619048,
+            "intermediate_algebra": 0.7006042568542569,
+            "number_theory": 0.6277098997493734,
+            "prealgebra": 0.6435568086883876,
+            "precalculus": 0.7047706582633054
+          },
+          "problems": 449,
+          "problems_per_stratum": {
+            "algebra": 55,
+            "counting_and_probability": 63,
+            "geometry": 64,
+            "intermediate_algebra": 66,
+            "number_theory": 76,
+            "prealgebra": 57,
+            "precalculus": 68
+          },
+          "value": 0.663794654367785
+        },
+        "verdict": "beats"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.575079365079365,
+            "counting_and_probability": 0.46510989010989007,
+            "geometry": 0.5138020833333334,
+            "intermediate_algebra": 0.5569047619047619,
+            "number_theory": 0.4622180451127819,
+            "prealgebra": 0.5301020408163265,
+            "precalculus": 0.6235780423280424
+          },
+          "problems": 110,
+          "problems_per_stratum": {
+            "algebra": 15,
+            "counting_and_probability": 13,
+            "geometry": 16,
+            "intermediate_algebra": 15,
+            "number_theory": 19,
+            "prealgebra": 14,
+            "precalculus": 18
+          },
+          "value": 0.5323991755263574
+        },
+        "difference": {
+          "estimate": 0.0865262834939258,
+          "high": 0.1466072008531981,
+          "low": 0.02620208223051688,
+          "practical_improvement": true,
+          "problems": 110,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 110,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.6351190476190476,
+            "counting_and_probability": 0.5023809523809524,
+            "geometry": 0.7163318452380952,
+            "intermediate_algebra": 0.6342857142857141,
+            "number_theory": 0.5786340852130326,
+            "prealgebra": 0.6042517006802722,
+            "precalculus": 0.6614748677248676
+          },
+          "problems": 110,
+          "problems_per_stratum": {
+            "algebra": 15,
+            "counting_and_probability": 13,
+            "geometry": 16,
+            "intermediate_algebra": 15,
+            "number_theory": 19,
+            "prealgebra": 14,
+            "precalculus": 18
+          },
+          "value": 0.6189254590202832
+        },
+        "verdict": "beats"
+      },
+      "projected_half_width": 0.061,
+      "projected_mixed": 126,
+      "projection_subset": null
+    },
+    {
+      "analysis": "logic_transfer",
+      "arm": "qwen3-1.7b-nonthinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "None": 0.5220588235294118
+          },
+          "problems": 17,
+          "problems_per_stratum": {
+            "None": 17
+          },
+          "value": 0.5220588235294118
+        },
+        "difference": {
+          "estimate": -0.09950980392156861,
+          "high": 0.017156862745098044,
+          "low": -0.25245098039215685,
+          "practical_improvement": false,
+          "problems": 17,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": false
+        },
+        "missing_strata": [],
+        "mixed_problems": 17,
+        "residual": {
+          "per_stratum": {
+            "None": 0.42254901960784313
+          },
+          "problems": 17,
+          "problems_per_stratum": {
+            "None": 17
+          },
+          "value": 0.42254901960784313
+        },
+        "verdict": "inconclusive"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "None": 0.4458683473389356
+          },
+          "problems": 17,
+          "problems_per_stratum": {
+            "None": 17
+          },
+          "value": 0.4458683473389356
+        },
+        "difference": {
+          "estimate": 0.05812324929971989,
+          "high": 0.3375350140056023,
+          "low": -0.22834383753501392,
+          "practical_improvement": false,
+          "problems": 17,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": false
+        },
+        "missing_strata": [],
+        "mixed_problems": 17,
+        "residual": {
+          "per_stratum": {
+            "None": 0.5039915966386554
+          },
+          "problems": 17,
+          "problems_per_stratum": {
+            "None": 17
+          },
+          "value": 0.5039915966386554
+        },
+        "verdict": "inconclusive"
+      },
+      "projected_half_width": 0.111,
+      "projected_mixed": 38,
+      "projection_subset": null
+    },
+    {
+      "analysis": "math_held_out",
+      "arm": "qwen3-1.7b-thinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.16666666666666666,
+            "counting_and_probability": 0.5638095238095238,
+            "geometry": 0.74,
+            "intermediate_algebra": 0.5714285714285714,
+            "number_theory": 0.2857142857142857,
+            "prealgebra": 0.39375,
+            "precalculus": 0.6444444444444445
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "algebra": 1,
+            "counting_and_probability": 5,
+            "geometry": 5,
+            "intermediate_algebra": 7,
+            "number_theory": 1,
+            "prealgebra": 2,
+            "precalculus": 3
+          },
+          "value": 0.48083049886621315
+        },
+        "difference": {
+          "estimate": 0.09895691609977326,
+          "high": 0.14029705215419497,
+          "low": 0.06204081632653063,
+          "practical_improvement": true,
+          "problems": 24,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 24,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.5,
+            "counting_and_probability": 0.79,
+            "geometry": 0.72,
+            "intermediate_algebra": 0.6261904761904761,
+            "number_theory": 0.42857142857142855,
+            "prealgebra": 0.32708333333333334,
+            "precalculus": 0.6666666666666666
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "algebra": 1,
+            "counting_and_probability": 5,
+            "geometry": 5,
+            "intermediate_algebra": 7,
+            "number_theory": 1,
+            "prealgebra": 2,
+            "precalculus": 3
+          },
+          "value": 0.5797874149659863
+        },
+        "verdict": "beats"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "algebra": 0.16666666666666666,
+            "counting_and_probability": 0.5638095238095238,
+            "geometry": 0.74,
+            "intermediate_algebra": 0.5714285714285714,
+            "number_theory": 0.2857142857142857,
+            "prealgebra": 0.39375,
+            "precalculus": 0.6444444444444445
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "algebra": 1,
+            "counting_and_probability": 5,
+            "geometry": 5,
+            "intermediate_algebra": 7,
+            "number_theory": 1,
+            "prealgebra": 2,
+            "precalculus": 3
+          },
+          "value": 0.48083049886621315
+        },
+        "difference": {
+          "estimate": 0.09895691609977326,
+          "high": 0.14029705215419497,
+          "low": 0.06204081632653063,
+          "practical_improvement": true,
+          "problems": 24,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": true
+        },
+        "missing_strata": [],
+        "mixed_problems": 24,
+        "residual": {
+          "per_stratum": {
+            "algebra": 0.5,
+            "counting_and_probability": 0.79,
+            "geometry": 0.72,
+            "intermediate_algebra": 0.6261904761904761,
+            "number_theory": 0.42857142857142855,
+            "prealgebra": 0.32708333333333334,
+            "precalculus": 0.6666666666666666
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "algebra": 1,
+            "counting_and_probability": 5,
+            "geometry": 5,
+            "intermediate_algebra": 7,
+            "number_theory": 1,
+            "prealgebra": 2,
+            "precalculus": 3
+          },
+          "value": 0.5797874149659863
+        },
+        "verdict": "beats"
+      },
+      "projected_half_width": 0.15,
+      "projected_mixed": 21,
+      "projection_subset": null
+    },
+    {
+      "analysis": "logic_transfer",
+      "arm": "qwen3-1.7b-thinking",
+      "final": {
+        "control": {
+          "per_stratum": {
+            "None": 0.8360367063492063
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "None": 24
+          },
+          "value": 0.8360367063492063
+        },
+        "difference": {
+          "estimate": 0.005555555555555554,
+          "high": 0.013888888888888886,
+          "low": 0.0,
+          "practical_improvement": false,
+          "problems": 24,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": false
+        },
+        "missing_strata": [],
+        "mixed_problems": 24,
+        "residual": {
+          "per_stratum": {
+            "None": 0.8415922619047619
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "None": 24
+          },
+          "value": 0.8415922619047619
+        },
+        "verdict": "inconclusive"
+      },
+      "original": {
+        "control": {
+          "per_stratum": {
+            "None": 0.8360367063492063
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "None": 24
+          },
+          "value": 0.8360367063492063
+        },
+        "difference": {
+          "estimate": 0.005555555555555554,
+          "high": 0.013888888888888886,
+          "low": 0.0,
+          "practical_improvement": false,
+          "problems": 24,
+          "resamples": 10000,
+          "seed": 20261129,
+          "statistical_improvement": false
+        },
+        "missing_strata": [],
+        "mixed_problems": 24,
+        "residual": {
+          "per_stratum": {
+            "None": 0.8415922619047619
+          },
+          "problems": 24,
+          "problems_per_stratum": {
+            "None": 24
+          },
+          "value": 0.8415922619047619
+        },
+        "verdict": "inconclusive"
+      },
+      "projected_half_width": 0.15,
+      "projected_mixed": 21,
+      "projection_subset": null
+    }
+  ],
+  "resources": {
+    "aggregate_frozen_verifier_cpu_seconds_per_solution": 0.0015406848014392445,
+    "archive_bytes_per_solution_all_three_families": 4423940.75,
+    "pooled_text_build_wall_seconds_per_solution_including_io": 0.05083031593720226,
+    "runs": [
+      {
+        "compressed_archive_bytes_all_three_families": 9909627280,
+        "minilm_cpu_wall_seconds": 133.87598920801247,
+        "run": "main-qwen3-4b-nonthinking-math-test-v1",
+        "solutions": 2240,
+        "text_build_wall_seconds_including_io": 138.07446291600354,
+        "text_feature_rows": 2240
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 7432220460,
+        "minilm_cpu_wall_seconds": 69.9459505409468,
+        "run": "main-qwen3-4b-nonthinking-math-test-1-extension-v1",
+        "solutions": 1680,
+        "text_build_wall_seconds_including_io": 72.45200220798142,
+        "text_feature_rows": 1680
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 7432220460,
+        "minilm_cpu_wall_seconds": 83.27431283297483,
+        "run": "main-qwen3-4b-nonthinking-math-test-2-extension-v1",
+        "solutions": 1680,
+        "text_build_wall_seconds_including_io": 86.39532491698628,
+        "text_feature_rows": 1680
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 5698035686,
+        "minilm_cpu_wall_seconds": 62.7998769999831,
+        "run": "main-qwen3-4b-nonthinking-math-test-3-extension-v1",
+        "solutions": 1288,
+        "text_build_wall_seconds_including_io": 65.47181608300889,
+        "text_feature_rows": 1288
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 8493966240,
+        "minilm_cpu_wall_seconds": 80.86707174999174,
+        "run": "main-qwen3-4b-nonthinking-logic-v1",
+        "solutions": 1920,
+        "text_build_wall_seconds_including_io": 84.3213245000079,
+        "text_feature_rows": 1920
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 7078305200,
+        "minilm_cpu_wall_seconds": 63.664304042002186,
+        "run": "main-qwen3-4b-nonthinking-logic-extension-v1",
+        "solutions": 1600,
+        "text_build_wall_seconds_including_io": 66.62474333302816,
+        "text_feature_rows": 1600
+      },
+      {
+        "compressed_archive_bytes_all_three_families": 4954813640,
+        "minilm_cpu_wall_seconds": 69.17107845796272,
+        "run": "main-qwen3-4b-nonthinking-panel-extension-v1",
+        "solutions": 1120,
+        "text_build_wall_seconds_including_io": 72.63220816705143,
+        "text_feature_rows": 1120
+      }
+    ]
+  },
+  "selection_diagnostic": {
+    "qwen3-1.7b-nonthinking": {
+      "all_correct": 198,
+      "all_wrong": 214,
+      "mixed_bins": [
+        {
+          "accuracy": {
+            "control": 0.2976190476190476,
+            "majority": 0.03571428571428571,
+            "residual": 0.369047619047619
+          },
+          "correct_count_range": [
+            1,
+            1
+          ],
+          "majority_only_correct": 2,
+          "per_subject": {
+            "algebra": 4,
+            "counting_and_probability": 12,
+            "geometry": 9,
+            "intermediate_algebra": 12,
+            "number_theory": 9,
+            "prealgebra": 8,
+            "precalculus": 12
+          },
+          "problems": 66,
+          "ranking": {
+            "control": 0.675453514739229,
+            "residual": 0.6561791383219955
+          },
+          "residual_minus_majority": {
+            "estimate": 0.33333333333333337,
+            "high": 0.4543650793650794,
+            "low": 0.2123015873015873,
+            "practical_improvement": true,
+            "problems": 66,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          },
+          "residual_only_correct": 22
+        },
+        {
+          "accuracy": {
+            "control": 0.38864562816630904,
+            "majority": 0.5046719812362725,
+            "residual": 0.4305564654647466
+          },
+          "correct_count_range": [
+            2,
+            3
+          ],
+          "majority_only_correct": 39,
+          "per_subject": {
+            "algebra": 15,
+            "counting_and_probability": 16,
+            "geometry": 17,
+            "intermediate_algebra": 23,
+            "number_theory": 20,
+            "prealgebra": 9,
+            "precalculus": 29
+          },
+          "problems": 129,
+          "ranking": {
+            "control": 0.5843518559347777,
+            "residual": 0.6271366939662756
+          },
+          "residual_minus_majority": {
+            "estimate": -0.07411551577152599,
+            "high": 0.04663535179189114,
+            "low": -0.1925648288425815,
+            "practical_improvement": false,
+            "problems": 129,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": false
+          },
+          "residual_only_correct": 26
+        },
+        {
+          "accuracy": {
+            "control": 0.7362833737009998,
+            "majority": 0.9916694810311831,
+            "residual": 0.7740558411149181
+          },
+          "correct_count_range": [
+            4,
+            7
+          ],
+          "majority_only_correct": 58,
+          "per_subject": {
+            "algebra": 36,
+            "counting_and_probability": 35,
+            "geometry": 38,
+            "intermediate_algebra": 31,
+            "number_theory": 47,
+            "prealgebra": 40,
+            "precalculus": 27
+          },
+          "problems": 254,
+          "ranking": {
+            "control": 0.5963082901160346,
+            "residual": 0.6914039393742027
+          },
+          "residual_minus_majority": {
+            "estimate": -0.21761363991626506,
+            "high": -0.16465562105045273,
+            "low": -0.27088771364084735,
+            "practical_improvement": false,
+            "problems": 254,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": false
+          },
+          "residual_only_correct": 2
+        }
+      ]
+    },
+    "qwen3-4b-nonthinking": {
+      "all_correct": 370,
+      "all_wrong": 124,
+      "mixed_bins": [
+        {
+          "accuracy": {
+            "control": 0.12301587301587302,
+            "majority": 0.048469387755102046,
+            "residual": 0.17450010307153163
+          },
+          "correct_count_range": [
+            1,
+            1
+          ],
+          "majority_only_correct": 2,
+          "per_subject": {
+            "algebra": 4,
+            "counting_and_probability": 8,
+            "geometry": 11,
+            "intermediate_algebra": 14,
+            "number_theory": 7,
+            "prealgebra": 3,
+            "precalculus": 9
+          },
+          "problems": 56,
+          "ranking": {
+            "control": 0.5447735371204759,
+            "residual": 0.5698935418323173
+          },
+          "residual_minus_majority": {
+            "estimate": 0.1260307153164296,
+            "high": 0.23827883426097712,
+            "low": 0.023191094619666047,
+            "practical_improvement": true,
+            "problems": 56,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": true
+          },
+          "residual_only_correct": 11
+        },
+        {
+          "accuracy": {
+            "control": 0.40972222222222227,
+            "majority": 0.46797052154195,
+            "residual": 0.4312641723356009
+          },
+          "correct_count_range": [
+            2,
+            3
+          ],
+          "majority_only_correct": 26,
+          "per_subject": {
+            "algebra": 9,
+            "counting_and_probability": 16,
+            "geometry": 9,
+            "intermediate_algebra": 18,
+            "number_theory": 14,
+            "prealgebra": 6,
+            "precalculus": 18
+          },
+          "problems": 90,
+          "ranking": {
+            "control": 0.557381424792139,
+            "residual": 0.6435515873015872
+          },
+          "residual_minus_majority": {
+            "estimate": -0.03670634920634921,
+            "high": 0.11054421768707483,
+            "low": -0.1862280328798186,
+            "practical_improvement": false,
+            "problems": 90,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": false
+          },
+          "residual_only_correct": 19
+        },
+        {
+          "accuracy": {
+            "control": 0.7772929644880865,
+            "majority": 0.9764368422905009,
+            "residual": 0.8072473427656354
+          },
+          "correct_count_range": [
+            4,
+            7
+          ],
+          "majority_only_correct": 41,
+          "per_subject": {
+            "algebra": 10,
+            "counting_and_probability": 32,
+            "geometry": 33,
+            "intermediate_algebra": 33,
+            "number_theory": 36,
+            "prealgebra": 36,
+            "precalculus": 41
+          },
+          "problems": 221,
+          "ranking": {
+            "control": 0.6277311986632544,
+            "residual": 0.6976369085066276
+          },
+          "residual_minus_majority": {
+            "estimate": -0.16918949952486534,
+            "high": -0.1179716645989512,
+            "low": -0.22493865044169917,
+            "practical_improvement": false,
+            "problems": 221,
+            "resamples": 10000,
+            "seed": 20261129,
+            "statistical_improvement": false
+          },
+          "residual_only_correct": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dls-project"
+version = "1.0.0"
+description = "Best-of-N answer selection with verifiers trained on Qwen3 hidden states"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "datasets==4.8.5",
+  "math-verify[antlr4_13_2]==0.9.0",
+  "numpy>=2.0,<3",
+  "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+# Verifier analysis, text features, evaluation, and figures (CPU).
+analysis = [
+  "torch==2.15.0",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "matplotlib==3.11.2",
+  "transformers==5.22.1",
+  "safetensors==0.8.0",
+]
+dev = ["pytest==9.2.0"]
+
+# GPU sessions install vLLM 0.29.0 and requirements-gpu.txt on top of the
+# platform's CUDA-matched PyTorch build (torch 2.13.0 on Kaggle and Modal).
+
+[project.scripts]
+dls-project = "dls_project.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "analysis/tests", "modal_runner/tests"]
+addopts = "-ra"

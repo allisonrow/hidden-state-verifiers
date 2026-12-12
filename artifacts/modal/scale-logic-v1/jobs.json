@@ -1,0 +1,17 @@
+[
+  {
+    "job": "small-math-train",
+    "problems": 630,
+    "run_id": "main-qwen3-1.7b-nonthinking-math-train-extension-v1"
+  },
+  {
+    "job": "small-math-test",
+    "problems": 651,
+    "run_id": "main-qwen3-1.7b-nonthinking-math-test-extension-v1"
+  },
+  {
+    "job": "large-logic",
+    "problems": 200,
+    "run_id": "main-qwen3-4b-nonthinking-logic-extension-v1"
+  }
+]

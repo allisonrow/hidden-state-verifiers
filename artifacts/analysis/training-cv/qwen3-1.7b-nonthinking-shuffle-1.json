@@ -1,0 +1,34 @@
+{
+  "configuration": "qwen3-1.7b-nonthinking",
+  "data": {
+    "control_columns": 4866,
+    "correct": 754,
+    "folds_file": "folds-math.json",
+    "fold_assignments_sha256": "49ced1a4cbff996d6b690bbaa4a77349cd325f3b265738cecfd3fb213de4a2ce",
+    "label_shards_sha256": "c5dbcdc78937022730bbe8d56d83a669117c90270051eed34e21856cf1d89331",
+    "mixed_problems": 104,
+    "problem_ids_sha256": "41b25429063c9d156d477d3a3ab741ba49dcdb2f773b4328355d686772c77dfb",
+    "problems": 209,
+    "residual_columns": 229376,
+    "runs": [
+      "main-qwen3-1.7b-nonthinking-math-v1"
+    ],
+    "solutions": 1672
+  },
+  "pca_search": "full",
+  "seconds": 482.1,
+  "shuffled": {
+    "control": {
+      "c": 0.0001,
+      "k": null,
+      "score": 0.5289451380299595
+    },
+    "repeat": 1,
+    "residual": {
+      "c": 0.0001,
+      "k": 64,
+      "score": 0.531128397065897
+    },
+    "seconds": 482.1
+  }
+}

@@ -1,0 +1,179 @@
+{
+ "status": "Exploratory, post hoc (approved December 10, 2026). Training folds only: out-of-fold within-problem ranking score on the frozen pooled Qwen3-4B MATH folds; no evaluation label read.",
+ "frozen_check": {
+  "all_variant_cv": 0.7044211411631408,
+  "frozen_tuning_cv": 0.7044211411631408,
+  "difference": 0.0,
+  "all_variant_c": 0.03162277660168379,
+  "used_frozen_fold_caches": true
+ },
+ "frozen_control_cv": 0.6235490455327799,
+ "rows": [
+  {
+   "variant": "all",
+   "columns": 368640,
+   "pca_k": 512,
+   "c": 0.03162277660168379,
+   "cv": 0.7044211411631408,
+   "minus_frozen_control": 0.08087209563036091,
+   "minus_all": 0.0,
+   "extensions": [],
+   "seconds": 603.5
+  },
+  {
+   "variant": "top-4-layers",
+   "columns": 40960,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6713522619674528,
+   "minus_frozen_control": 0.04780321643467289,
+   "minus_all": -0.03306887919568802,
+   "extensions": [],
+   "seconds": 891.9
+  },
+  {
+   "variant": "layer-3",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6542154677880215,
+   "minus_frozen_control": 0.030666422255241632,
+   "minus_all": -0.050205673375119275,
+   "extensions": [],
+   "seconds": 790.7
+  },
+  {
+   "variant": "layer-7",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.0031622776601683794,
+   "cv": 0.6653793225706508,
+   "minus_frozen_control": 0.0418302770378709,
+   "minus_all": -0.03904181859249001,
+   "extensions": [],
+   "seconds": 773.4
+  },
+  {
+   "variant": "layer-11",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.03162277660168379,
+   "cv": 0.6630355962538642,
+   "minus_frozen_control": 0.03948655072108431,
+   "minus_all": -0.041385544909276595,
+   "extensions": [],
+   "seconds": 820.3
+  },
+  {
+   "variant": "layer-15",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6690583658087462,
+   "minus_frozen_control": 0.045509320275966325,
+   "minus_all": -0.03536277535439458,
+   "extensions": [],
+   "seconds": 822.0
+  },
+  {
+   "variant": "layer-19",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6870706120368129,
+   "minus_frozen_control": 0.06352156650403296,
+   "minus_all": -0.01735052912632795,
+   "extensions": [],
+   "seconds": 836.1
+  },
+  {
+   "variant": "layer-23",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6963927806616679,
+   "minus_frozen_control": 0.07284373512888798,
+   "minus_all": -0.008028360501472931,
+   "extensions": [],
+   "seconds": 888.0
+  },
+  {
+   "variant": "layer-27",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.0031622776601683794,
+   "cv": 0.693552124032637,
+   "minus_frozen_control": 0.0700030784998571,
+   "minus_all": -0.01086901713050381,
+   "extensions": [],
+   "seconds": 780.5
+  },
+  {
+   "variant": "layer-31",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6850910810942413,
+   "minus_frozen_control": 0.06154203556146143,
+   "minus_all": -0.01933006006889948,
+   "extensions": [],
+   "seconds": 752.8
+  },
+  {
+   "variant": "layer-35",
+   "columns": 10240,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.665207166288266,
+   "minus_frozen_control": 0.04165812075548614,
+   "minus_all": -0.03921397487487477,
+   "extensions": [],
+   "seconds": 747.6
+  },
+  {
+   "variant": "summary-0",
+   "columns": 92160,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6781213481358502,
+   "minus_frozen_control": 0.05457230260307033,
+   "minus_all": -0.026299793027290574,
+   "extensions": [],
+   "seconds": 1160.5
+  },
+  {
+   "variant": "summary-1",
+   "columns": 92160,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6767814212389199,
+   "minus_frozen_control": 0.053232375706140034,
+   "minus_all": -0.027639719924220874,
+   "extensions": [],
+   "seconds": 1062.0
+  },
+  {
+   "variant": "summary-2",
+   "columns": 92160,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.6819951518129356,
+   "minus_frozen_control": 0.058446106280155674,
+   "minus_all": -0.022425989350205233,
+   "extensions": [],
+   "seconds": 1410.4
+  },
+  {
+   "variant": "summary-3",
+   "columns": 92160,
+   "pca_k": 512,
+   "c": 0.01,
+   "cv": 0.671207176203262,
+   "minus_frozen_control": 0.04765813067048208,
+   "minus_all": -0.03321396495987883,
+   "extensions": [],
+   "seconds": 1115.6
+  }
+ ],
+ "session_seconds_in_fits": 13455.3
+}

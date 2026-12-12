@@ -1,0 +1,19 @@
+\begin{tabular}{lllll}
+\toprule
+Configuration & Hypothesis & Question & Verdict & Estimate [95\% CI] \\
+\midrule
+qwen3-4b-nonthinking & H1 & ranking on held-out MATH subjects & beats & +0.064 [+0.037, +0.090] \\
+qwen3-4b-nonthinking & H2 & ranking on ZebraLogic, MATH-trained & beats & +0.066 [+0.027, +0.104] \\
+qwen3-4b-nonthinking & H3 MATH & best-of-8 selection on MATH against all four baselines & refuted & weakest: vs majority -0.043 [-0.066, -0.021] \\
+qwen3-4b-nonthinking & H3 ZebraLogic & best-of-8 selection on ZebraLogic against all four baselines & refuted & weakest: vs majority -0.084 [-0.119, -0.050] \\
+qwen3-4b-nonthinking & MathArena (reported apart from H1) &  & beats & +0.183 [+0.059, +0.332] \\
+qwen3-1.7b-nonthinking & H1 & ranking on held-out MATH subjects & beats & +0.063 [+0.035, +0.091] \\
+qwen3-1.7b-nonthinking & H2 & ranking on ZebraLogic, MATH-trained & inconclusive & -0.100 [-0.252, +0.017] \\
+qwen3-1.7b-nonthinking & H3 MATH & best-of-8 selection on MATH against all four baselines & refuted & weakest: vs majority -0.057 [-0.085, -0.030] \\
+qwen3-1.7b-nonthinking & H3 ZebraLogic & best-of-8 selection on ZebraLogic against all four baselines & refuted & weakest: vs majority -0.019 [-0.038, -0.004] \\
+qwen3-1.7b-thinking & H1 & ranking on held-out MATH subjects & beats & +0.099 [+0.062, +0.140] \\
+qwen3-1.7b-thinking & H2 & ranking on ZebraLogic, MATH-trained & inconclusive & +0.006 [+0.000, +0.014] \\
+qwen3-1.7b-thinking & H3 MATH & best-of-8 selection on MATH against all four baselines & inconclusive & weakest: vs majority -0.029 [-0.100, +0.043] \\
+qwen3-1.7b-thinking & H3 ZebraLogic & best-of-8 selection on ZebraLogic against all four baselines & refuted & weakest: vs majority -0.014 [-0.069, +0.029] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,29 @@
+{
+  "files": {
+    "answer-key.jsonl": "cace06ac21a4b1787d249e9f4d7e5d618ecc1e9c5fab950d4545847e81f19f3d",
+    "assignments.jsonl": "29cae3593bea7754870e882115fb731922e01e68a060117176a8b8fa33ce2110",
+    "problem-list.jsonl": "fc4dd7327d8d47cdd89a2bcd382167bc9a0d14106fe1f288c458be3e2527d8d6"
+  },
+  "schema_version": 1,
+  "selection_seed": 20261124,
+  "set_counts": {
+    "qwen3-1.7b-nonthinking:math-train-extension": 630
+  },
+  "source_manifest_sha256": "6826aa810e6d4e4c9a5d1c837f7b64128de10769b672b7c1587e8e5999f0a821",
+  "sources": {
+    "math": {
+      "configs": [
+        "algebra",
+        "counting_and_probability",
+        "geometry",
+        "intermediate_algebra",
+        "number_theory",
+        "prealgebra",
+        "precalculus"
+      ],
+      "repo_id": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3"
+    }
+  },
+  "status": "frozen"
+}

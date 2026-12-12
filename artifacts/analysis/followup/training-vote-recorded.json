@@ -1,0 +1,12 @@
+{
+  "source": "Pre-freeze pooled training cross-validation, reported before the evaluation label audit",
+  "n": 8,
+  "qwen3-4b-nonthinking-pooled": {
+    "majority": 0.723,
+    "residual": 0.707
+  },
+  "qwen3-1.7b-nonthinking-pooled": {
+    "majority": 0.567,
+    "residual": 0.527
+  }
+}

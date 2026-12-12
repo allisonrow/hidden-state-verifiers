@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "excluded_from_training": [],
+  "nominations_sha256": "cd602837e2f3b46d931c204b839b55740539a675aed71f288765823e80990e2f",
+  "pairs": [
+    {
+      "cosine": 0.9447,
+      "test_id": "math:geometry:test:00467:5e685d82abb4",
+      "train_id": "math:prealgebra:train:00804:1d67ba7cf9d1",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.9339,
+      "test_id": "math:algebra:test:00213:cbfa715271ac",
+      "train_id": "math:algebra:train:00552:0cfaeee2b9df",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.8779,
+      "test_id": "math:prealgebra:test:00003:03e264fab399",
+      "train_id": "math:prealgebra:train:00040:2932e8e6ccd2",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.8692,
+      "test_id": "math:precalculus:test:00211:53b330f26307",
+      "train_id": "math:precalculus:train:00360:3829e6ec0eb7",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.8472,
+      "test_id": "math:algebra:test:00038:a363a4301d01",
+      "train_id": "math:algebra:train:00291:0402d759edc7",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.8051,
+      "test_id": "math:precalculus:test:00056:1f61e89717e3",
+      "train_id": "math:precalculus:train:00360:3829e6ec0eb7",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.8028,
+      "test_id": "math:intermediate_algebra:test:00452:e7464b6a0a48",
+      "train_id": "math:intermediate_algebra:train:00439:cd2b2002aa5f",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.7895,
+      "test_id": "math:counting_and_probability:test:00412:7f27e343328f",
+      "train_id": "math:counting_and_probability:train:00716:7c7a6fffd9fc",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.7619,
+      "test_id": "math:algebra:test:00130:fe1d0d07e6fc",
+      "train_id": "math:algebra:train:01240:9632e19c166b",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.6663,
+      "test_id": "math:number_theory:test:00475:62b39d8a040d",
+      "train_id": "math:number_theory:train:00768:8010825e0790",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.6169,
+      "test_id": "math:geometry:test:00006:de922fcdbabf",
+      "train_id": "math:geometry:train:00697:39989714af3f",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.6067,
+      "test_id": "math:algebra:test:00723:b9d4cd5c4241",
+      "train_id": "math:algebra:train:00118:393338df83b2",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.5791,
+      "test_id": "math:counting_and_probability:test:00012:df62c6ebb082",
+      "train_id": "math:counting_and_probability:train:00171:4651f80b300c",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.5553,
+      "test_id": "math:geometry:test:00026:ce1e53a804db",
+      "train_id": "math:precalculus:train:00692:1212dfca48b5",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.5122,
+      "test_id": "math:precalculus:test:00545:3cf247b6586e",
+      "train_id": "math:precalculus:train:00479:576dda00c7d4",
+      "verdict": "distinct"
+    },
+    {
+      "cosine": 0.5083,
+      "test_id": "math:precalculus:test:00483:dcf977966344",
+      "train_id": "math:precalculus:train:00479:576dda00c7d4",
+      "verdict": "distinct"
+    }
+  ],
+  "rule": "a pair is a duplicate only when both ask the same question; shared setups, templates, or diagrams with a different question or different numbers are distinct"
+}

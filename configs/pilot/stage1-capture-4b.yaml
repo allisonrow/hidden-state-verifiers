@@ -1,0 +1,46 @@
+schema_version: 1
+run_id: stage1-qwen3-4b-nonthinking-capture-v1
+purpose: engineering_smoke_test_not_hypothesis_test
+
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: false
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+
+generation:
+  do_sample: true
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  max_new_tokens: 4096
+  samples_per_problem: 2
+  seed_base: 35200
+
+capture:
+  # States are recorded during generation; replay is used only to check them.
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: true
+  check_state_logprobs: true
+  record_state_digests: true
+  verify_with_replay: true
+
+# Keep the inputs and seeds aligned with the accepted 1.7B smoke so this gate
+# changes model size only. These are engineering examples, not evaluation data.
+problem_ids:
+  - math:algebra:train:01578:927490738d8f
+  - math:algebra:train:00951:191ac8ab46ba
+  - zebra:lgp-test-2x2-1
+  - zebra:lgp-test-6x6-35

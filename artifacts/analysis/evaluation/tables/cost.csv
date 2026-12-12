@@ -1,0 +1,5 @@
+Configuration,Domain,Generation s/problem (8),State pass s/problem (8),State share,Control prefix,Residual@8,Control@prefix,Majority@prefix,Residual@8 - control@prefix,Thinking accuracy,Thinking s/problem
+qwen3-4b-nonthinking,math,99.2,7.1,0.071,8,0.686,0.629,0.700,"+0.057 [-0.014, +0.129]",0.871,166.8
+qwen3-4b-nonthinking,logic,158.8,11.6,0.073,8,0.300,0.300,0.429,"+0.000 [-0.081, +0.085]",0.857,149.6
+qwen3-1.7b-nonthinking,math,36.8,2.3,0.063,8,0.571,0.529,0.657,"+0.043 [-0.057, +0.143]",,
+qwen3-1.7b-nonthinking,logic,2.7,1.2,0.444,11,0.014,0.014,0.014,"+0.000 [+0.000, +0.000]",,

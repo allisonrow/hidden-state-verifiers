@@ -1,0 +1,2016 @@
+{
+ "kaggle/accounts/account-2/dry-run-main-s7-01.log": {
+  "lines": 32,
+  "first": "2026-12-01T22:10:52",
+  "last": "2026-12-01T22:37:58",
+  "elapsed_seconds_from_stamps": 1626.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/accounts/account-2/dry-run-main-s7-02.log": {
+  "lines": 31,
+  "first": "2026-12-01T22:38:23",
+  "last": "2026-12-01T22:58:57",
+  "elapsed_seconds_from_stamps": 1234.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/accounts/account-2/logs/dls-vllm-wheels-0-29-0.log": {
+  "lines": 7,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/accounts/account-2/logs/dry-run-main-s7.log": {
+  "lines": 32,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1159,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/accounts/account-2/main-s7-session-01-cancelled-v4.log": {
+  "lines": 6,
+  "first": "2026-12-02T09:11:59",
+  "last": "2026-12-02T09:12:20",
+  "elapsed_seconds_from_stamps": 21.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/accounts/account-2/main-s7-session-01-cancelled.log": {
+  "lines": 6,
+  "first": "2026-12-01T23:10:00",
+  "last": "2026-12-01T23:10:25",
+  "elapsed_seconds_from_stamps": 25.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/accounts/account-2/output/dry-run-main-s7/dls-main-study.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/accounts/account-2/session-end/dry-run-main-s7/dls-main-study.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/analysis/logs/bench-batched-4b-pooled.log": {
+  "lines": 30,
+  "first": "2026-12-04T22:22:46",
+  "last": "2026-12-04T22:57:04",
+  "elapsed_seconds_from_stamps": 2058.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/cv-4b-pooled.log": {
+  "lines": 155,
+  "first": "2026-12-03T20:49:21",
+  "last": "2026-12-04T07:49:24",
+  "elapsed_seconds_from_stamps": 39603.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/cv-thinking-v1-stale-config.log": {
+  "lines": 72,
+  "first": "2026-12-03T16:25:21",
+  "last": "2026-12-03T16:45:24",
+  "elapsed_seconds_from_stamps": 1203.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/cv-thinking.log": {
+  "lines": 67,
+  "first": "2026-12-03T16:54:58",
+  "last": "2026-12-03T20:34:58",
+  "elapsed_seconds_from_stamps": 13200.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/finish-17b-pooled.log": {
+  "lines": 48,
+  "first": "2026-12-04T19:17:21",
+  "last": "2026-12-04T21:25:31",
+  "elapsed_seconds_from_stamps": 7690.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/finish-4b-pooled.log": {
+  "lines": 57,
+  "first": "2026-12-04T07:45:22",
+  "last": "2026-12-04T11:18:33",
+  "elapsed_seconds_from_stamps": 12791.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/gpu-pca-smoke-4b-pooled.log": {
+  "lines": 30,
+  "first": "2026-12-04T23:20:16",
+  "last": "2026-12-04T23:29:33",
+  "elapsed_seconds_from_stamps": 557.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-17b-original.log": {
+  "lines": 205,
+  "first": "2026-12-04T22:23:38",
+  "last": "2026-12-05T00:08:16",
+  "elapsed_seconds_from_stamps": 6278.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-17b-pooled-alg.log": {
+  "lines": 37,
+  "first": "2026-12-04T22:25:21",
+  "last": "2026-12-05T00:05:21",
+  "elapsed_seconds_from_stamps": 6000.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-17b-pooled-cnt.log": {
+  "lines": 37,
+  "first": "2026-12-04T22:26:21",
+  "last": "2026-12-05T00:06:21",
+  "elapsed_seconds_from_stamps": 6000.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-17b-pooled-geo.log": {
+  "lines": 32,
+  "first": "2026-12-04T23:01:45",
+  "last": "2026-12-05T00:11:45",
+  "elapsed_seconds_from_stamps": 4200.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-17b-pooled-ialg.log": {
+  "lines": 28,
+  "first": "2026-12-04T23:19:02",
+  "last": "2026-12-05T00:09:02",
+  "elapsed_seconds_from_stamps": 3000.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-original.log": {
+  "lines": 199,
+  "first": "2026-12-04T19:14:06",
+  "last": "2026-12-04T21:39:37",
+  "elapsed_seconds_from_stamps": 8731.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-alg.log": {
+  "lines": 63,
+  "first": "2026-12-04T15:54:57",
+  "last": "2026-12-04T18:45:17",
+  "elapsed_seconds_from_stamps": 10220.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-cnt.log": {
+  "lines": 61,
+  "first": "2026-12-04T15:56:01",
+  "last": "2026-12-04T18:28:56",
+  "elapsed_seconds_from_stamps": 9175.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-geo.log": {
+  "lines": 65,
+  "first": "2026-12-04T15:56:48",
+  "last": "2026-12-04T19:12:42",
+  "elapsed_seconds_from_stamps": 11754.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-ialg.log": {
+  "lines": 63,
+  "first": "2026-12-04T15:57:42",
+  "last": "2026-12-04T18:56:57",
+  "elapsed_seconds_from_stamps": 10755.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-nt.log": {
+  "lines": 62,
+  "first": "2026-12-04T18:46:15",
+  "last": "2026-12-04T21:27:37",
+  "elapsed_seconds_from_stamps": 9682.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-pcalc.log": {
+  "lines": 56,
+  "first": "2026-12-04T19:04:30",
+  "last": "2026-12-04T20:48:04",
+  "elapsed_seconds_from_stamps": 6214.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-4b-pooled-pre.log": {
+  "lines": 62,
+  "first": "2026-12-04T18:58:37",
+  "last": "2026-12-04T21:45:18",
+  "elapsed_seconds_from_stamps": 10001.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/holdout-thinking.log": {
+  "lines": 162,
+  "first": "2026-12-04T22:24:29",
+  "last": "2026-12-04T23:16:31",
+  "elapsed_seconds_from_stamps": 3122.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/prep-17b-pooled.log": {
+  "lines": 45,
+  "first": "2026-12-04T15:44:02",
+  "last": "2026-12-04T16:52:55",
+  "elapsed_seconds_from_stamps": 4133.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/prep-4b-pooled.log": {
+  "lines": 48,
+  "first": "2026-12-04T04:53:43",
+  "last": "2026-12-04T05:47:45",
+  "elapsed_seconds_from_stamps": 3242.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/shuffle-4b-pooled-0.log": {
+  "lines": 62,
+  "first": "2026-12-04T06:27:28",
+  "last": "2026-12-04T11:04:59",
+  "elapsed_seconds_from_stamps": 16651.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/shuffle-4b-pooled-1.log": {
+  "lines": 72,
+  "first": "2026-12-04T06:59:57",
+  "last": "2026-12-04T11:34:52",
+  "elapsed_seconds_from_stamps": 16495.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/shuffle-4b-pooled-2.log": {
+  "lines": 91,
+  "first": "2026-12-04T07:47:41",
+  "last": "2026-12-04T14:11:03",
+  "elapsed_seconds_from_stamps": 23002.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/shuffle-4b-pooled-3.log": {
+  "lines": 62,
+  "first": "2026-12-04T08:01:58",
+  "last": "2026-12-04T12:32:40",
+  "elapsed_seconds_from_stamps": 16242.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/shuffle-4b-pooled-4.log": {
+  "lines": 44,
+  "first": "2026-12-04T11:32:18",
+  "last": "2026-12-04T15:02:18",
+  "elapsed_seconds_from_stamps": 12600.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tpu-host-probe.log": {
+  "lines": 21,
+  "first": "2026-12-04T22:22:02",
+  "last": "2026-12-04T22:23:05",
+  "elapsed_seconds_from_stamps": 63.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/analysis/logs/tune-17b-pooled-a.log": {
+  "lines": 33,
+  "first": "2026-12-04T17:04:36",
+  "last": "2026-12-04T18:07:25",
+  "elapsed_seconds_from_stamps": 3769.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tune-17b-pooled-b.log": {
+  "lines": 32,
+  "first": "2026-12-04T18:09:01",
+  "last": "2026-12-04T19:02:21",
+  "elapsed_seconds_from_stamps": 3200.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tune-17b-pooled-c.log": {
+  "lines": 32,
+  "first": "2026-12-04T18:33:50",
+  "last": "2026-12-04T19:14:59",
+  "elapsed_seconds_from_stamps": 2469.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tune-4b-pooled-a.log": {
+  "lines": 34,
+  "first": "2026-12-04T06:11:50",
+  "last": "2026-12-04T07:22:19",
+  "elapsed_seconds_from_stamps": 4229.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tune-4b-pooled-b.log": {
+  "lines": 31,
+  "first": "2026-12-04T06:13:36",
+  "last": "2026-12-04T06:55:07",
+  "elapsed_seconds_from_stamps": 2491.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/logs/tune-4b-pooled-c.log": {
+  "lines": 33,
+  "first": "2026-12-04T06:28:41",
+  "last": "2026-12-04T07:24:21",
+  "elapsed_seconds_from_stamps": 3340.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/bench-batched-4b-pooled/dls-analysis-bench-batched-4b-pooled.log": {
+  "lines": 31,
+  "first": "2026-12-04T22:22:46",
+  "last": "2026-12-04T22:57:04",
+  "elapsed_seconds_from_stamps": 2058.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/finish-17b-pooled/dls-analysis-finish-17b-pooled.log": {
+  "lines": 49,
+  "first": "2026-12-04T19:17:21",
+  "last": "2026-12-04T21:25:31",
+  "elapsed_seconds_from_stamps": 7690.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/finish-4b-pooled/dls-analysis-finish-4b-pooled.log": {
+  "lines": 58,
+  "first": "2026-12-04T07:45:22",
+  "last": "2026-12-04T11:18:33",
+  "elapsed_seconds_from_stamps": 12791.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/gpu-validate-4b-pooled/dls-analysis-gpu-validate-4b-pooled.log": {
+  "lines": 28,
+  "first": "2026-12-04T23:07:47",
+  "last": "2026-12-04T23:17:19",
+  "elapsed_seconds_from_stamps": 572.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-original/dls-analysis-holdout-17b-original.log": {
+  "lines": 204,
+  "first": "2026-12-04T22:23:38",
+  "last": "2026-12-05T00:08:16",
+  "elapsed_seconds_from_stamps": 6278.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-alg/dls-analysis-holdout-17b-pooled-alg.log": {
+  "lines": 60,
+  "first": "2026-12-04T22:25:21",
+  "last": "2026-12-05T00:41:45",
+  "elapsed_seconds_from_stamps": 8184.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-cnt/dls-analysis-holdout-17b-pooled-cnt.log": {
+  "lines": 61,
+  "first": "2026-12-04T22:26:21",
+  "last": "2026-12-05T00:47:07",
+  "elapsed_seconds_from_stamps": 8446.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-geo/dls-analysis-holdout-17b-pooled-geo.log": {
+  "lines": 58,
+  "first": "2026-12-04T23:01:45",
+  "last": "2026-12-05T00:59:36",
+  "elapsed_seconds_from_stamps": 7071.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-ialg/dls-analysis-holdout-17b-pooled-ialg.log": {
+  "lines": 59,
+  "first": "2026-12-04T23:19:02",
+  "last": "2026-12-05T01:27:48",
+  "elapsed_seconds_from_stamps": 7726.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-nt/dls-analysis-holdout-17b-pooled-nt.log": {
+  "lines": 58,
+  "first": "2026-12-05T03:08:40",
+  "last": "2026-12-05T05:03:15",
+  "elapsed_seconds_from_stamps": 6875.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-pcalc/dls-analysis-holdout-17b-pooled-pcalc.log": {
+  "lines": 61,
+  "first": "2026-12-05T03:09:36",
+  "last": "2026-12-05T05:36:19",
+  "elapsed_seconds_from_stamps": 8803.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-17b-pooled-pre/dls-analysis-holdout-17b-pooled-pre.log": {
+  "lines": 60,
+  "first": "2026-12-05T03:09:03",
+  "last": "2026-12-05T05:28:38",
+  "elapsed_seconds_from_stamps": 8375.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-original/dls-analysis-holdout-4b-original.log": {
+  "lines": 198,
+  "first": "2026-12-04T19:14:06",
+  "last": "2026-12-04T21:39:37",
+  "elapsed_seconds_from_stamps": 8731.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-alg/dls-analysis-holdout-4b-pooled-alg.log": {
+  "lines": 64,
+  "first": "2026-12-04T15:54:57",
+  "last": "2026-12-04T18:45:17",
+  "elapsed_seconds_from_stamps": 10220.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-cnt/dls-analysis-holdout-4b-pooled-cnt.log": {
+  "lines": 62,
+  "first": "2026-12-04T15:56:01",
+  "last": "2026-12-04T18:28:56",
+  "elapsed_seconds_from_stamps": 9175.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-geo/dls-analysis-holdout-4b-pooled-geo.log": {
+  "lines": 66,
+  "first": "2026-12-04T15:56:48",
+  "last": "2026-12-04T19:12:42",
+  "elapsed_seconds_from_stamps": 11754.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-ialg/dls-analysis-holdout-4b-pooled-ialg.log": {
+  "lines": 64,
+  "first": "2026-12-04T15:57:42",
+  "last": "2026-12-04T18:56:57",
+  "elapsed_seconds_from_stamps": 10755.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-nt/dls-analysis-holdout-4b-pooled-nt.log": {
+  "lines": 63,
+  "first": "2026-12-04T18:46:15",
+  "last": "2026-12-04T21:27:37",
+  "elapsed_seconds_from_stamps": 9682.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-pcalc/dls-analysis-holdout-4b-pooled-pcalc.log": {
+  "lines": 57,
+  "first": "2026-12-04T19:04:30",
+  "last": "2026-12-04T20:48:04",
+  "elapsed_seconds_from_stamps": 6214.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-4b-pooled-pre/dls-analysis-holdout-4b-pooled-pre.log": {
+  "lines": 63,
+  "first": "2026-12-04T18:58:37",
+  "last": "2026-12-04T21:45:18",
+  "elapsed_seconds_from_stamps": 10001.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/holdout-thinking/dls-analysis-holdout-thinking.log": {
+  "lines": 161,
+  "first": "2026-12-04T22:24:29",
+  "last": "2026-12-04T23:16:31",
+  "elapsed_seconds_from_stamps": 3122.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-17b-pooled-0-gpu/dls-analysis-shuffle-17b-pooled-0-gpu.log": {
+  "lines": 39,
+  "first": "2026-12-05T03:44:53",
+  "last": "2026-12-05T04:24:21",
+  "elapsed_seconds_from_stamps": 2368.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-17b-pooled-1-gpu/dls-analysis-shuffle-17b-pooled-1-gpu.log": {
+  "lines": 41,
+  "first": "2026-12-05T03:46:54",
+  "last": "2026-12-05T04:22:30",
+  "elapsed_seconds_from_stamps": 2136.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-17b-pooled-2-gpu/dls-analysis-shuffle-17b-pooled-2-gpu.log": {
+  "lines": 39,
+  "first": "2026-12-05T07:46:03",
+  "last": "2026-12-05T08:22:24",
+  "elapsed_seconds_from_stamps": 2181.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-17b-pooled-3-gpu/dls-analysis-shuffle-17b-pooled-3-gpu.log": {
+  "lines": 39,
+  "first": "2026-12-05T04:28:08",
+  "last": "2026-12-05T05:01:47",
+  "elapsed_seconds_from_stamps": 2019.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-17b-pooled-4-gpu/dls-analysis-shuffle-17b-pooled-4-gpu.log": {
+  "lines": 39,
+  "first": "2026-12-05T08:59:53",
+  "last": "2026-12-05T09:36:07",
+  "elapsed_seconds_from_stamps": 2174.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-4b-pooled-0/dls-analysis-shuffle-4b-pooled-0.log": {
+  "lines": 63,
+  "first": "2026-12-04T06:27:28",
+  "last": "2026-12-04T11:04:59",
+  "elapsed_seconds_from_stamps": 16651.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-4b-pooled-1/dls-analysis-shuffle-4b-pooled-1.log": {
+  "lines": 73,
+  "first": "2026-12-04T06:59:57",
+  "last": "2026-12-04T11:34:52",
+  "elapsed_seconds_from_stamps": 16495.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-4b-pooled-2/dls-analysis-shuffle-4b-pooled-2.log": {
+  "lines": 92,
+  "first": "2026-12-04T07:47:41",
+  "last": "2026-12-04T14:11:03",
+  "elapsed_seconds_from_stamps": 23002.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-4b-pooled-3/dls-analysis-shuffle-4b-pooled-3.log": {
+  "lines": 63,
+  "first": "2026-12-04T08:01:58",
+  "last": "2026-12-04T12:32:40",
+  "elapsed_seconds_from_stamps": 16242.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/shuffle-4b-pooled-4/dls-analysis-shuffle-4b-pooled-4.log": {
+  "lines": 58,
+  "first": "2026-12-04T11:32:18",
+  "last": "2026-12-04T15:17:21",
+  "elapsed_seconds_from_stamps": 13503.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/tune-4b-pooled-a/dls-analysis-tune-4b-pooled-a.log": {
+  "lines": 35,
+  "first": "2026-12-04T06:11:50",
+  "last": "2026-12-04T07:22:19",
+  "elapsed_seconds_from_stamps": 4229.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/tune-4b-pooled-b/dls-analysis-tune-4b-pooled-b.log": {
+  "lines": 32,
+  "first": "2026-12-04T06:13:36",
+  "last": "2026-12-04T06:55:07",
+  "elapsed_seconds_from_stamps": 2491.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/analysis/output/tune-4b-pooled-c/dls-analysis-tune-4b-pooled-c.log": {
+  "lines": 34,
+  "first": "2026-12-04T06:28:41",
+  "last": "2026-12-04T07:24:21",
+  "elapsed_seconds_from_stamps": 3340.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/dry-run-main-01.log": {
+  "lines": 2,
+  "first": "2026-11-24T11:31:16",
+  "last": "2026-11-24T11:31:16",
+  "elapsed_seconds_from_stamps": 0.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-02.log": {
+  "lines": 14,
+  "first": "2026-11-24T11:32:42",
+  "last": "2026-11-24T11:40:53",
+  "elapsed_seconds_from_stamps": 491.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-03.log": {
+  "lines": 14,
+  "first": "2026-11-24T11:42:24",
+  "last": "2026-11-24T11:50:36",
+  "elapsed_seconds_from_stamps": 492.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-04.log": {
+  "lines": 15,
+  "first": "2026-11-24T13:13:31",
+  "last": "2026-11-24T13:21:49",
+  "elapsed_seconds_from_stamps": 498.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-05.log": {
+  "lines": 15,
+  "first": "2026-11-24T13:23:23",
+  "last": "2026-11-24T13:31:36",
+  "elapsed_seconds_from_stamps": 493.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-06.log": {
+  "lines": 15,
+  "first": "2026-11-24T13:38:44",
+  "last": "2026-11-24T13:46:59",
+  "elapsed_seconds_from_stamps": 495.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-07.log": {
+  "lines": 22,
+  "first": "2026-11-24T17:06:33",
+  "last": "2026-11-24T17:19:40",
+  "elapsed_seconds_from_stamps": 787.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-08.log": {
+  "lines": 25,
+  "first": "2026-11-24T17:41:04",
+  "last": "2026-11-24T17:56:55",
+  "elapsed_seconds_from_stamps": 951.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s2-01.log": {
+  "lines": 39,
+  "first": "2026-11-25T08:18:48",
+  "last": "2026-11-25T08:41:17",
+  "elapsed_seconds_from_stamps": 1349.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-s2-02.log": {
+  "lines": 39,
+  "first": "2026-11-25T08:51:41",
+  "last": "2026-11-25T09:12:07",
+  "elapsed_seconds_from_stamps": 1226.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s3-01.log": {
+  "lines": 24,
+  "first": "2026-11-26T07:11:48",
+  "last": "2026-11-26T07:29:00",
+  "elapsed_seconds_from_stamps": 1032.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s4-01.log": {
+  "lines": 45,
+  "first": "2026-11-29T10:33:33",
+  "last": "2026-11-29T10:56:29",
+  "elapsed_seconds_from_stamps": 1376.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-main-s4-02.log": {
+  "lines": 45,
+  "first": "2026-11-29T10:58:28",
+  "last": "2026-11-29T11:21:30",
+  "elapsed_seconds_from_stamps": 1382.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s4-03.log": {
+  "lines": 46,
+  "first": "2026-11-29T12:27:55",
+  "last": "2026-11-29T12:50:53",
+  "elapsed_seconds_from_stamps": 1378.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s4-04.log": {
+  "lines": 46,
+  "first": "2026-11-29T12:54:48",
+  "last": "2026-11-29T13:19:50",
+  "elapsed_seconds_from_stamps": 1502.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s4-05.log": {
+  "lines": 46,
+  "first": "2026-11-29T13:20:09",
+  "last": "2026-11-29T13:41:15",
+  "elapsed_seconds_from_stamps": 1266.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s5-01.log": {
+  "lines": 55,
+  "first": "2026-11-30T05:05:08",
+  "last": "2026-11-30T07:33:22",
+  "elapsed_seconds_from_stamps": 8894.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-main-s6-01.log": {
+  "lines": 43,
+  "first": "2026-11-30T23:07:13",
+  "last": "2026-11-30T23:35:22",
+  "elapsed_seconds_from_stamps": 1689.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-screens-2.log": {
+  "lines": 15,
+  "first": "2026-11-23T11:26:26",
+  "last": "2026-11-23T11:39:48",
+  "elapsed_seconds_from_stamps": 802.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-screens-3.log": {
+  "lines": 14,
+  "first": "2026-11-23T12:12:51",
+  "last": "2026-11-23T12:21:09",
+  "elapsed_seconds_from_stamps": 498.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-screens-4.log": {
+  "lines": 14,
+  "first": "2026-11-23T12:33:16",
+  "last": "2026-11-23T12:39:30",
+  "elapsed_seconds_from_stamps": 374.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-screens-5.log": {
+  "lines": 14,
+  "first": "2026-11-23T13:56:48",
+  "last": "2026-11-23T14:27:39",
+  "elapsed_seconds_from_stamps": 1851.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-screens.log": {
+  "lines": 13,
+  "first": "2026-11-23T11:09:33",
+  "last": "2026-11-23T11:17:49",
+  "elapsed_seconds_from_stamps": 496.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/dry-run-session-02.log": {
+  "lines": 4,
+  "first": "2026-11-23T15:41:13",
+  "last": "2026-11-23T15:41:15",
+  "elapsed_seconds_from_stamps": 2.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-session-02b.log": {
+  "lines": 16,
+  "first": "2026-11-23T16:41:01",
+  "last": "2026-11-23T16:47:14",
+  "elapsed_seconds_from_stamps": 373.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run-session-03.log": {
+  "lines": 16,
+  "first": "2026-11-23T22:58:51",
+  "last": "2026-11-23T23:07:07",
+  "elapsed_seconds_from_stamps": 496.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-run.log": {
+  "lines": 11,
+  "first": "2026-11-23T09:28:06",
+  "last": "2026-11-23T09:35:16",
+  "elapsed_seconds_from_stamps": 430.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-then-session1.log": {
+  "lines": 1,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/dry-then-session2.log": {
+  "lines": 1,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/logs/dls-analysis-followup-4b-dry-fit-1.log": {
+  "lines": 44,
+  "first": "2026-12-06T18:22:23",
+  "last": "2026-12-06T19:24:06",
+  "elapsed_seconds_from_stamps": 3703.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-dry-fit-2.log": {
+  "lines": 43,
+  "first": "2026-12-06T18:22:15",
+  "last": "2026-12-06T19:13:07",
+  "elapsed_seconds_from_stamps": 3052.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-dry-shuffle.log": {
+  "lines": 25,
+  "first": "2026-12-06T18:22:25",
+  "last": "2026-12-06T18:31:25",
+  "elapsed_seconds_from_stamps": 540.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-global-shuffle.log": {
+  "lines": 30,
+  "first": "2026-12-06T19:29:14",
+  "last": "2026-12-06T19:47:29",
+  "elapsed_seconds_from_stamps": 1095.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-cpu-1.log": {
+  "lines": 91,
+  "first": "2026-12-07T00:11:17",
+  "last": "2026-12-07T04:20:08",
+  "elapsed_seconds_from_stamps": 14931.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-cpu-2.log": {
+  "lines": 125,
+  "first": "2026-12-07T00:11:20",
+  "last": "2026-12-07T06:31:19",
+  "elapsed_seconds_from_stamps": 22799.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-cpu-3.log": {
+  "lines": 120,
+  "first": "2026-12-07T00:11:24",
+  "last": "2026-12-07T05:37:46",
+  "elapsed_seconds_from_stamps": 19582.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-cpu-4.log": {
+  "lines": 135,
+  "first": "2026-12-07T00:11:26",
+  "last": "2026-12-07T06:47:30",
+  "elapsed_seconds_from_stamps": 23764.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-cpu-5.log": {
+  "lines": 75,
+  "first": "2026-12-07T00:11:30",
+  "last": "2026-12-07T03:11:58",
+  "elapsed_seconds_from_stamps": 10828.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-gpu-1.log": {
+  "lines": 0,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/logs/dls-analysis-followup-4b-ordered-gpu-2.log": {
+  "lines": 0,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/logs/dls-analysis-followup-4b-scores.log": {
+  "lines": 36,
+  "first": "2026-12-07T06:48:16",
+  "last": "2026-12-07T07:16:27",
+  "elapsed_seconds_from_stamps": 1691.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-dry-stage2-qwen3-4b-nonthinking-vllm-v1.log": {
+  "lines": 15,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 376,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dls-vllm-throughput-probe.log": {
+  "lines": 415,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dls-vllm-wheels-0-29-0.log": {
+  "lines": 7,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/logs/dry-run-main-s2-01.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1151,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s2.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 957,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s3.log": {
+  "lines": 32,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 866,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s4-01.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1218,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s4-02.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1237,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s4-03.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1205,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s4-04.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1367,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s4.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1111,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main-s6.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1506,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/dry-run-main.log": {
+  "lines": 0,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/logs/dry-run-pilot-screens.log": {
+  "lines": 8,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 259,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dry-run-pilot-session-02-check.log": {
+  "lines": 15,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 338,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dry-run-pilot-session-02.log": {
+  "lines": 15,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 346,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/dry-run-pilot-session-03-check.log": {
+  "lines": 15,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 438,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/failed-dry-run-1/dls-analysis-followup-4b-dry-fit-1.log": {
+  "lines": 45,
+  "first": "2026-12-06T18:15:12",
+  "last": "2026-12-06T18:16:52",
+  "elapsed_seconds_from_stamps": 100.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/failed-dry-run-1/dls-analysis-followup-4b-dry-fit-2.log": {
+  "lines": 45,
+  "first": "2026-12-06T18:15:30",
+  "last": "2026-12-06T18:16:55",
+  "elapsed_seconds_from_stamps": 85.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/failed-dry-run-1/dls-analysis-followup-4b-dry-shuffle.log": {
+  "lines": 45,
+  "first": "2026-12-06T18:15:19",
+  "last": "2026-12-06T18:17:06",
+  "elapsed_seconds_from_stamps": 107.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/logs/main-s2-session-01.log": {
+  "lines": 4100,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 34718,
+  "session_done_seconds": 34719,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/main-s3-session-01.log": {
+  "lines": 527,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 7648,
+  "session_done_seconds": 7650,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/main-s4-session-01.log": {
+  "lines": 509,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 42081,
+  "session_done_seconds": 42082,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/main-s5-session-01.log": {
+  "lines": 582,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 1385,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/main-s6-session-01.log": {
+  "lines": 705,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 21585,
+  "session_done_seconds": 21585,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/main-session-01.log": {
+  "lines": 3384,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 41281,
+  "session_done_seconds": 41281,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "device 0",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/pilot-screens-session-01.log": {
+  "lines": 1186,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 2295,
+  "session_done_seconds": 2296,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "device 0",
+   "device=device",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/pilot-session-02-session-01.log": {
+  "lines": 1914,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 5876,
+  "session_done_seconds": 5876,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/logs/pilot-session-03-session-01.log": {
+  "lines": 1964,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 13684,
+  "session_done_seconds": 13684,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/main-s2-session-01.log": {
+  "lines": 15,
+  "first": "2026-11-25T09:16:13",
+  "last": "2026-11-25T20:07:26",
+  "elapsed_seconds_from_stamps": 39073.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/main-s3-session-01.log": {
+  "lines": 9,
+  "first": "2026-11-26T07:29:38",
+  "last": "2026-11-26T09:39:43",
+  "elapsed_seconds_from_stamps": 7805.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/main-s4-session-01-cancelled.log": {
+  "lines": 16,
+  "first": "2026-11-29T11:29:56",
+  "last": "2026-11-29T12:18:36",
+  "elapsed_seconds_from_stamps": 2920.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/main-s4-session-01.log": {
+  "lines": 23,
+  "first": "2026-11-29T13:41:33",
+  "last": "2026-11-30T02:31:02",
+  "elapsed_seconds_from_stamps": 46169.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/main-s5-session-01.log": {
+  "lines": 29,
+  "first": "2026-11-30T09:57:00",
+  "last": "2026-11-30T23:02:37",
+  "elapsed_seconds_from_stamps": 47137.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/main-s6-session-01.log": {
+  "lines": 16,
+  "first": "2026-12-01T01:00:07",
+  "last": "2026-12-01T07:08:39",
+  "elapsed_seconds_from_stamps": 22112.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/main-session-01.log": {
+  "lines": 11,
+  "first": "2026-11-24T18:09:59",
+  "last": "2026-11-25T06:12:18",
+  "elapsed_seconds_from_stamps": 43339.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/output/dls-gpu-queue-probe/dls-gpu-queue-probe.log": {
+  "lines": 13,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "Tesla T4"
+  ]
+ },
+ "kaggle/output/dry-run-main/dls-main-study.log": {
+  "lines": 30,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-main-s2-01/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-main-s4-01/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-main-s4-02/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-main-s4-03/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-main-s4-04/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/dry-run-pilot-screens/dls-dry-pilot-screens.log": {
+  "lines": 16,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/output/dry-run-pilot-session-02-check/dls-dry-pilot-session-02-check.log": {
+  "lines": 16,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/output/dry-run-pilot-session-03-check/dls-dry-pilot-session-03-check.log": {
+  "lines": 16,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/output/dry-run-stage2-qwen3-4b-nonthinking-vllm-v1/dls-dry-stage2-qwen3-4b-nonthinking-vllm-v1.log": {
+  "lines": 16,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does"
+  ]
+ },
+ "kaggle/output/pilot-screens/session-01/dls-pilot-screens.log": {
+  "lines": 502,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 2296,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "device 0",
+   "device=device",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/pilot-session-02/session-01/dls-pilot-session-02.log": {
+  "lines": 697,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 5876,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/output/pilot-session-03/session-01/dls-pilot-session-03.log": {
+  "lines": 710,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 13684,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-01-driver.log": {
+  "lines": 8,
+  "first": "2026-11-23T14:27:45",
+  "last": "2026-11-23T15:09:36",
+  "elapsed_seconds_from_stamps": 2511.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "kaggle/session-02-driver.log": {
+  "lines": 11,
+  "first": "2026-11-23T16:47:15",
+  "last": "2026-11-23T18:32:46",
+  "elapsed_seconds_from_stamps": 6331.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/session-03-driver.log": {
+  "lines": 11,
+  "first": "2026-11-23T23:07:13",
+  "last": "2026-11-24T04:25:10",
+  "elapsed_seconds_from_stamps": 19077.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "kaggle/session-end/dry-run-main-s2/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/dry-run-main-s3/dls-main-study.log": {
+  "lines": 33,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/dry-run-main-s4/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/dry-run-main-s5/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/dry-run-main-s6/dls-main-study.log": {
+  "lines": 34,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-s2-session-01/dls-main-study.log": {
+  "lines": 2630,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 34719,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-s3-session-01/dls-main-study.log": {
+  "lines": 222,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 7650,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-s4-session-01/dls-main-study.log": {
+  "lines": 280,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 42082,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-s5-session-01/dls-main-study.log": {
+  "lines": 382,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 42199,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-s6-session-01/dls-main-study.log": {
+  "lines": 366,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 21585,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/session-end/main-session-01/dls-main-study.log": {
+  "lines": 1977,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": 41281,
+  "hardware_mentions": [
+   "Tesla T4 x2",
+   "device 0",
+   "solver does",
+   "tpu"
+  ]
+ },
+ "kaggle/vllm-probe/dls-vllm-throughput-probe.log": {
+  "lines": 130,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "solver does",
+   "tpu"
+  ]
+ },
+ "colab/logs/stage1-batched-smoke.log": {
+  "lines": 59,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "accelerator=T4:",
+   "accelerator=accelerator,"
+  ]
+ },
+ "colab/logs/stage2-qwen3-1.7b-nonthinking-v1.log": {
+  "lines": 14,
+  "first": "2026-11-22T15:28:34",
+  "last": "2026-11-22T18:21:00",
+  "elapsed_seconds_from_stamps": 10346.0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "colab/logs/stage2-qwen3-4b-nonthinking-v1.log": {
+  "lines": 58,
+  "first": "2026-11-22T21:21:36",
+  "last": "2026-11-22T21:22:48",
+  "elapsed_seconds_from_stamps": 72.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "accelerator=T4:",
+   "accelerator=accelerator,"
+  ]
+ },
+ "analysis/training-cv/rerun-2026-12-03-stopped-edge-rule.log": {
+  "lines": 5,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "analysis/training-cv/run-2026-12-03-mac-pooled-1.7b.log": {
+  "lines": 3,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "analysis/training-cv/run-2026-12-03-mac.log": {
+  "lines": 44,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "analysis/training-cv/text-features-1.7b-extension.log": {
+  "lines": 5,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "analysis/evaluation-run.log": {
+  "lines": 217,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/benchmark-math-train-1-l4-16k.log": {
+  "lines": 794,
+  "first": "2026-12-02T22:31:12",
+  "last": "2026-12-02T23:24:26",
+  "elapsed_seconds_from_stamps": 3194.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/benchmark-math-train-2-a100-16k.log": {
+  "lines": 661,
+  "first": "2026-12-02T22:53:41",
+  "last": "2026-12-02T23:07:46",
+  "elapsed_seconds_from_stamps": 845.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/dry-run-launch-20261202-1853.log": {
+  "lines": 136,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/dry-run-math-train-1-16k.log": {
+  "lines": 80,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/dry-run-math-train-2-16k.log": {
+  "lines": 80,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/dry-run-matharena-attempt-2.log": {
+  "lines": 4,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/dry-run-matharena-attempt-3.log": {
+  "lines": 80,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/dry-run-matharena.log": {
+  "lines": 938,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/dry-run-scale-logic-20261203-1426.log": {
+  "lines": 246,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/dry-run-small-panel-20261203-1031.log": {
+  "lines": 205,
+  "first": null,
+  "last": null,
+  "elapsed_seconds_from_stamps": 0,
+  "session_done_seconds": null,
+  "hardware_mentions": []
+ },
+ "modal/launch-20261202-1903.log": {
+  "lines": 4901,
+  "first": "2026-12-03T01:03:31",
+  "last": "2026-12-03T05:28:24",
+  "elapsed_seconds_from_stamps": 15893.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/launch-scale-logic-20261203-1428.log": {
+  "lines": 5012,
+  "first": "2026-12-03T20:28:51",
+  "last": "2026-12-03T21:46:38",
+  "elapsed_seconds_from_stamps": 4667.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ },
+ "modal/launch-small-panel-20261203-1032.log": {
+  "lines": 551,
+  "first": "2026-12-03T16:32:56",
+  "last": "2026-12-03T17:02:33",
+  "elapsed_seconds_from_stamps": 1777.0,
+  "session_done_seconds": null,
+  "hardware_mentions": [
+   "tpu"
+  ]
+ }
+}

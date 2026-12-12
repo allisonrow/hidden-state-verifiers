@@ -1,0 +1,314 @@
+{
+  "all-subjects": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6155799946802328,
+        "0.03|31": 0.6314768815765696,
+        "0.03|7": 0.6083699281740769,
+        "0.1|15": 0.6198749051206468,
+        "0.1|31": 0.6308651827276004,
+        "0.1|7": 0.6151910920065419,
+        "0.3|15": 0.6090355072372671,
+        "0.3|31": 0.6289646377394902,
+        "0.3|7": 0.6077142424885515
+      },
+      "leaves": 31,
+      "lr": 0.03,
+      "score": 0.6314768815765696,
+      "seconds": 150.4
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.01,
+      "cv": 0.6356733679656655,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 295.4,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 364,
+    "training_problems": 839,
+    "training_solutions": 6712
+  },
+  "held-out-algebra": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6117174297995245,
+        "0.03|31": 0.6055697217483,
+        "0.03|7": 0.6077616291736633,
+        "0.1|15": 0.6235367521515863,
+        "0.1|31": 0.6162002422750157,
+        "0.1|7": 0.620651211064204,
+        "0.3|15": 0.6011469752937647,
+        "0.3|31": 0.6260863809572053,
+        "0.3|7": 0.596670308331574
+      },
+      "leaves": 31,
+      "lr": 0.3,
+      "score": 0.6260863809572053,
+      "seconds": 178.2
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.03162277660168379,
+      "cv": 0.6418582828858961,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 299.8,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 332,
+    "training_problems": 719,
+    "training_solutions": 5752
+  },
+  "held-out-counting_and_probability": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6266050254766106,
+        "0.03|31": 0.608510357903661,
+        "0.03|7": 0.6227685995038857,
+        "0.1|15": 0.6373330904030305,
+        "0.1|31": 0.616147761847979,
+        "0.1|7": 0.6146157652817611,
+        "0.3|15": 0.6332330513392729,
+        "0.3|31": 0.6221277635639799,
+        "0.3|7": 0.6194552407455393
+      },
+      "leaves": 15,
+      "lr": 0.1,
+      "score": 0.6373330904030305,
+      "seconds": 235.0
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.01,
+      "cv": 0.6561419269769139,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 249.8,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 306,
+    "training_problems": 719,
+    "training_solutions": 5752
+  },
+  "held-out-geometry": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.5868222213012083,
+        "0.03|31": 0.6066240334836778,
+        "0.03|7": 0.5912811125057892,
+        "0.1|15": 0.6034700148042013,
+        "0.1|31": 0.6032223361976864,
+        "0.1|7": 0.5803015266133531,
+        "0.3|15": 0.6116021051306612,
+        "0.3|31": 0.6125206211163915,
+        "0.3|7": 0.6110812470724916
+      },
+      "leaves": 31,
+      "lr": 0.3,
+      "score": 0.6125206211163915,
+      "seconds": 216.9
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.0031622776601683794,
+      "cv": 0.6362524494582684,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 305.7,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 313,
+    "training_problems": 720,
+    "training_solutions": 5760
+  },
+  "held-out-intermediate_algebra": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6037256989559934,
+        "0.03|31": 0.5975672250300245,
+        "0.03|7": 0.6169427362959072,
+        "0.1|15": 0.6008296528897442,
+        "0.1|31": 0.6092606773013324,
+        "0.1|7": 0.6048114191728304,
+        "0.3|15": 0.6151730483284347,
+        "0.3|31": 0.5934518292631487,
+        "0.3|7": 0.6183948896617666
+      },
+      "leaves": 7,
+      "lr": 0.3,
+      "score": 0.6183948896617666,
+      "seconds": 144.2
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.1,
+      "cv": 0.6244183479071521,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 310.7,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 289,
+    "training_problems": 719,
+    "training_solutions": 5752
+  },
+  "held-out-number_theory": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.621899987724975,
+        "0.03|31": 0.6049036248460848,
+        "0.03|7": 0.6320586110319091,
+        "0.1|15": 0.611086369525153,
+        "0.1|31": 0.6049498152064392,
+        "0.1|7": 0.6207770721186352,
+        "0.3|15": 0.6129455364327797,
+        "0.3|31": 0.5891949229072708,
+        "0.3|7": 0.6040579782928129
+      },
+      "leaves": 7,
+      "lr": 0.03,
+      "score": 0.6320586110319091,
+      "seconds": 143.3
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.03162277660168379,
+      "cv": 0.6438010496178284,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 205.6,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 300,
+    "training_problems": 719,
+    "training_solutions": 5752
+  },
+  "held-out-prealgebra": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6326555310222748,
+        "0.03|31": 0.6201481234136376,
+        "0.03|7": 0.6282436370261707,
+        "0.1|15": 0.617232472538824,
+        "0.1|31": 0.6287595920013122,
+        "0.1|7": 0.6218037488462818,
+        "0.3|15": 0.6080952524328697,
+        "0.3|31": 0.6151677521343787,
+        "0.3|7": 0.6010044632376418
+      },
+      "leaves": 15,
+      "lr": 0.03,
+      "score": 0.6326555310222748,
+      "seconds": 71.5
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.03162277660168379,
+      "cv": 0.6496806998541753,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 161.9,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 338,
+    "training_problems": 719,
+    "training_solutions": 5752
+  },
+  "held-out-precalculus": {
+    "boosted": {
+      "grid_scores": {
+        "0.03|15": 0.6011929604705499,
+        "0.03|31": 0.6055463047098998,
+        "0.03|7": 0.6040772265664666,
+        "0.1|15": 0.6026031776925698,
+        "0.1|31": 0.6161037870741614,
+        "0.1|7": 0.5956428549241682,
+        "0.3|15": 0.6023726542041626,
+        "0.3|31": 0.6110115130762553,
+        "0.3|7": 0.5790057475650148
+      },
+      "leaves": 31,
+      "lr": 0.1,
+      "score": 0.6161037870741614,
+      "seconds": 72.7
+    },
+    "inputs": {
+      "folds": "e4435819e9f3487203588764eeaa564a1b69314703c55b2d520576726ad1733e",
+      "text": {
+        "main-qwen3-4b-nonthinking-math-train-1-extension-v1": "da449f221e6c87cba3c5c72b5b31975de597b8ac51db648f4733e22f6b34c893",
+        "main-qwen3-4b-nonthinking-math-train-2-extension-v1": "ec359ac2f2069174844412a5ef1fc7929298bf2799f6034e3207b033f77f0622",
+        "main-qwen3-4b-nonthinking-math-train-3-extension-v1": "282eaaf51bc89840fc4d8acfadf5e12d294c80973ce459fcdad1027f4680e150",
+        "main-qwen3-4b-nonthinking-math-train-v1": "1aae3a298a77dc0be6e2c7fe082521f171670397b64810e950a0a81ab026ba00"
+      }
+    },
+    "logprob": {
+      "c": 0.03162277660168379,
+      "cv": 0.6537532949722035,
+      "excluded_points": [],
+      "extensions": [],
+      "seconds": 135.2,
+      "solver": "batched"
+    },
+    "mixed_training_problems": 306,
+    "training_problems": 719,
+    "training_solutions": 5752
+  }
+}

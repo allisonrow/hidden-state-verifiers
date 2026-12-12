@@ -1,0 +1,32 @@
+[
+  {
+    "job": "math-train-1",
+    "problems": 210,
+    "run_id": "main-qwen3-4b-nonthinking-math-train-1-extension-v1"
+  },
+  {
+    "job": "math-train-2",
+    "problems": 210,
+    "run_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1"
+  },
+  {
+    "job": "math-train-3",
+    "problems": 210,
+    "run_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1"
+  },
+  {
+    "job": "math-test-1",
+    "problems": 210,
+    "run_id": "main-qwen3-4b-nonthinking-math-test-1-extension-v1"
+  },
+  {
+    "job": "math-test-2",
+    "problems": 210,
+    "run_id": "main-qwen3-4b-nonthinking-math-test-2-extension-v1"
+  },
+  {
+    "job": "math-test-3",
+    "problems": 161,
+    "run_id": "main-qwen3-4b-nonthinking-math-test-3-extension-v1"
+  }
+]

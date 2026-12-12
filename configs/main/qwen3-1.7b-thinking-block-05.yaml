@@ -1,0 +1,53 @@
+schema_version: 1
+run_id: main-qwen3-1.7b-thinking-block-05-v1
+purpose: main_study_verifier_data
+note: 'Fixed block 5 of 10: one training and one test MATH problem per subject and seven shared-panel
+  4-house puzzles, N = 8. Blocks run in order and only whole blocks are analyzed.'
+frozen_inputs_dir: artifacts/main/frozen
+model:
+  model_id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 28
+  expected_hidden_size: 2048
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  max_new_tokens: 16384
+  samples_per_problem: 8
+  seed_base: 43000
+capture:
+  method: separate_pass
+  generator: vllm
+  vllm:
+    gpu_memory_utilization: 0.92
+    tensor_parallel_size: 1
+    first_chunk_problems: 2
+  signal_names:
+  - block_output
+  - attention_output
+  - mlp_output
+  summary_names:
+  - reasoning_endpoint
+  - answer_endpoint
+  - reasoning_mean
+  - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: false
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+session_planning:
+  state_pass_seconds_per_solution: 4.0
+problem_ids: main_assignment
+assignment:
+  sets:
+  - qwen3-1.7b-thinking:math-train
+  - qwen3-1.7b-thinking:math-test
+  - qwen3-1.7b-thinking:logic-4h
+  blocks:
+  - 5

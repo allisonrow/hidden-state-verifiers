@@ -1,0 +1,26 @@
+schema_version: 1
+seed: 35200
+
+sources:
+  math:
+    repo_id: EleutherAI/hendrycks_math
+    revision: 21a5633873b6a120296cce3e2df9d5550074f4a3
+    split: train
+    configs:
+      - algebra
+      - counting_and_probability
+      - geometry
+      - intermediate_algebra
+      - number_theory
+      - precalculus
+      - prealgebra
+  zebra:
+    repo_id: WildEval/ZebraLogic
+    revision: 0a473f5a0054835754ed156d5a79c6ce27178bb1
+    config: grid_mode
+    split: test
+
+selection:
+  math_total: 50
+  zebra_per_size: 2
+

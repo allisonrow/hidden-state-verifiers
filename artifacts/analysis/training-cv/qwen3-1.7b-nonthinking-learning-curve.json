@@ -1,0 +1,616 @@
+{
+  "configuration": "qwen3-1.7b-nonthinking",
+  "data": {
+    "control_columns": 4866,
+    "correct": 754,
+    "folds_file": "folds-math.json",
+    "fold_assignments_sha256": "49ced1a4cbff996d6b690bbaa4a77349cd325f3b265738cecfd3fb213de4a2ce",
+    "label_shards_sha256": "c5dbcdc78937022730bbe8d56d83a669117c90270051eed34e21856cf1d89331",
+    "mixed_problems": 104,
+    "problem_ids_sha256": "41b25429063c9d156d477d3a3ab741ba49dcdb2f773b4328355d686772c77dfb",
+    "problems": 209,
+    "residual_columns": 229376,
+    "runs": [
+      "main-qwen3-1.7b-nonthinking-math-v1"
+    ],
+    "solutions": 1672
+  },
+  "learning_curve": {
+    "fractions": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "nested": false,
+    "points": [
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 334
+          },
+          {
+            "fold": 1,
+            "k": 333
+          },
+          {
+            "fold": 2,
+            "k": 335
+          },
+          {
+            "fold": 3,
+            "k": 333
+          },
+          {
+            "fold": 4,
+            "k": 335
+          }
+        ],
+        "control": 0.4958638253281111,
+        "difference": 0.04506819899677034,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.5409320243248814,
+        "skipped": [],
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 335
+          },
+          {
+            "fold": 1,
+            "k": 331
+          },
+          {
+            "fold": 2,
+            "k": 333
+          },
+          {
+            "fold": 3,
+            "k": 333
+          },
+          {
+            "fold": 4,
+            "k": 335
+          }
+        ],
+        "control": 0.5475760045179687,
+        "difference": -0.006448219439290859,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.5411277850786779,
+        "skipped": [],
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 335
+          },
+          {
+            "fold": 1,
+            "k": 333
+          },
+          {
+            "fold": 2,
+            "k": 333
+          },
+          {
+            "fold": 3,
+            "k": 331
+          },
+          {
+            "fold": 4,
+            "k": 334
+          }
+        ],
+        "control": 0.5182378203806774,
+        "difference": 0.03544775991204574,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.5536855802927232,
+        "skipped": [],
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 334
+          },
+          {
+            "fold": 1,
+            "k": 335
+          },
+          {
+            "fold": 2,
+            "k": 333
+          },
+          {
+            "fold": 3,
+            "k": 335
+          },
+          {
+            "fold": 4,
+            "k": 332
+          }
+        ],
+        "control": 0.5402764357005428,
+        "difference": 0.06700547138047142,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.6072819070810143,
+        "skipped": [],
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 335
+          },
+          {
+            "fold": 1,
+            "k": 334
+          },
+          {
+            "fold": 2,
+            "k": 333
+          },
+          {
+            "fold": 3,
+            "k": 334
+          },
+          {
+            "fold": 4,
+            "k": 331
+          }
+        ],
+        "control": 0.5371708582422867,
+        "difference": 3.1715969216028483e-05,
+        "fraction": 0.25,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.5372025742115027,
+        "skipped": [],
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 671
+          },
+          {
+            "fold": 1,
+            "k": 668
+          },
+          {
+            "fold": 2,
+            "k": 666
+          },
+          {
+            "fold": 3,
+            "k": 667
+          },
+          {
+            "fold": 4,
+            "k": 670
+          }
+        ],
+        "control": 0.5822288037689823,
+        "difference": 0.007973184223184271,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.5902019879921666,
+        "skipped": [],
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 671
+          },
+          {
+            "fold": 1,
+            "k": 671
+          },
+          {
+            "fold": 2,
+            "k": 669
+          },
+          {
+            "fold": 3,
+            "k": 668
+          },
+          {
+            "fold": 4,
+            "k": 667
+          }
+        ],
+        "control": 0.5385504706933277,
+        "difference": 0.036261305658627174,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.5748117763519549,
+        "skipped": [],
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 670
+          },
+          {
+            "fold": 1,
+            "k": 665
+          },
+          {
+            "fold": 2,
+            "k": 668
+          },
+          {
+            "fold": 3,
+            "k": 667
+          },
+          {
+            "fold": 4,
+            "k": 669
+          }
+        ],
+        "control": 0.5289337035319177,
+        "difference": 0.03665149582560312,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.5655851993575208,
+        "skipped": [],
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 671
+          },
+          {
+            "fold": 1,
+            "k": 669
+          },
+          {
+            "fold": 2,
+            "k": 669
+          },
+          {
+            "fold": 3,
+            "k": 668
+          },
+          {
+            "fold": 4,
+            "k": 667
+          }
+        ],
+        "control": 0.5434216205421561,
+        "difference": 0.04471205464509054,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.5881336751872467,
+        "skipped": [],
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 671
+          },
+          {
+            "fold": 1,
+            "k": 669
+          },
+          {
+            "fold": 2,
+            "k": 671
+          },
+          {
+            "fold": 3,
+            "k": 668
+          },
+          {
+            "fold": 4,
+            "k": 668
+          }
+        ],
+        "control": 0.5621953699409057,
+        "difference": 0.021615882464096847,
+        "fraction": 0.5,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.5838112524050025,
+        "skipped": [],
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 1006
+          },
+          {
+            "fold": 1,
+            "k": 1004
+          },
+          {
+            "fold": 2,
+            "k": 1003
+          },
+          {
+            "fold": 3,
+            "k": 1002
+          },
+          {
+            "fold": 4,
+            "k": 1001
+          }
+        ],
+        "control": 0.5614175341853912,
+        "difference": 0.02772988172541757,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.5891474159108088,
+        "skipped": [],
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 1006
+          },
+          {
+            "fold": 1,
+            "k": 1003
+          },
+          {
+            "fold": 2,
+            "k": 1003
+          },
+          {
+            "fold": 3,
+            "k": 1002
+          },
+          {
+            "fold": 4,
+            "k": 1002
+          }
+        ],
+        "control": 0.5650481429945715,
+        "difference": 0.03229936482168627,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 1,
+        "residual": 0.5973475078162578,
+        "skipped": [],
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 1006
+          },
+          {
+            "fold": 1,
+            "k": 1001
+          },
+          {
+            "fold": 2,
+            "k": 1006
+          },
+          {
+            "fold": 3,
+            "k": 1002
+          },
+          {
+            "fold": 4,
+            "k": 1001
+          }
+        ],
+        "control": 0.5614087945784373,
+        "difference": 0.020358474197759935,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 2,
+        "residual": 0.5817672687761972,
+        "skipped": [],
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 1007
+          },
+          {
+            "fold": 1,
+            "k": 1001
+          },
+          {
+            "fold": 2,
+            "k": 1002
+          },
+          {
+            "fold": 3,
+            "k": 1003
+          },
+          {
+            "fold": 4,
+            "k": 1001
+          }
+        ],
+        "control": 0.5645269124063768,
+        "difference": 0.026305798203119624,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 3,
+        "residual": 0.5908327106094964,
+        "skipped": [],
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "capped_pca": [
+          {
+            "fold": 0,
+            "k": 1006
+          },
+          {
+            "fold": 1,
+            "k": 1002
+          },
+          {
+            "fold": 2,
+            "k": 1002
+          },
+          {
+            "fold": 3,
+            "k": 1002
+          },
+          {
+            "fold": 4,
+            "k": 1003
+          }
+        ],
+        "control": 0.555087911427197,
+        "difference": 0.03718911049268203,
+        "fraction": 0.75,
+        "nested_settings": [],
+        "repeat": 4,
+        "residual": 0.5922770219198791,
+        "skipped": [],
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "capped_pca": [],
+        "control": 0.5626061958874459,
+        "difference": 0.04214799998282148,
+        "fraction": 1.0,
+        "nested_settings": [],
+        "repeat": 0,
+        "residual": 0.6047541958702674,
+        "skipped": [],
+        "training_problems_per_fold": 167.2
+      }
+    ],
+    "repeats": 5,
+    "seed": 20261129,
+    "settings": {
+      "control": [
+        null,
+        0.00031622776601683794
+      ],
+      "residual": [
+        1024,
+        31.622776601683793
+      ]
+    },
+    "summary": [
+      {
+        "control": {
+          "max": 0.5475760045179687,
+          "mean": 0.5278249888339174,
+          "min": 0.4958638253281111
+        },
+        "difference": {
+          "max": 0.06700547138047142,
+          "mean": 0.028220985363842533,
+          "min": -0.006448219439290859
+        },
+        "fraction": 0.25,
+        "residual": {
+          "max": 0.6072819070810143,
+          "mean": 0.5560459741977599,
+          "min": 0.5372025742115027
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 42.0
+      },
+      {
+        "control": {
+          "max": 0.5822288037689823,
+          "mean": 0.5510659936954578,
+          "min": 0.5289337035319177
+        },
+        "difference": {
+          "max": 0.04471205464509054,
+          "mean": 0.02944278456332039,
+          "min": 0.007973184223184271
+        },
+        "fraction": 0.5,
+        "residual": {
+          "max": 0.5902019879921666,
+          "mean": 0.5805087782587782,
+          "min": 0.5655851993575208
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 84.0
+      },
+      {
+        "control": {
+          "max": 0.5650481429945715,
+          "mean": 0.5614978591183949,
+          "min": 0.555087911427197
+        },
+        "difference": {
+          "max": 0.03718911049268203,
+          "mean": 0.028776525888133085,
+          "min": 0.020358474197759935
+        },
+        "fraction": 0.75,
+        "residual": {
+          "max": 0.5973475078162578,
+          "mean": 0.5902743850065278,
+          "min": 0.5817672687761972
+        },
+        "subsamples": 5,
+        "training_problems_per_fold": 126.0
+      },
+      {
+        "control": {
+          "max": 0.5626061958874459,
+          "mean": 0.5626061958874459,
+          "min": 0.5626061958874459
+        },
+        "difference": {
+          "max": 0.04214799998282148,
+          "mean": 0.04214799998282148,
+          "min": 0.04214799998282148
+        },
+        "fraction": 1.0,
+        "residual": {
+          "max": 0.6047541958702674,
+          "mean": 0.6047541958702674,
+          "min": 0.6047541958702674
+        },
+        "subsamples": 1,
+        "training_problems_per_fold": 167.2
+      }
+    ]
+  },
+  "pca_search": "full",
+  "seconds": 209.4
+}

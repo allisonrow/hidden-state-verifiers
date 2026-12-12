@@ -1,0 +1,1363 @@
+{
+ "main/main-qwen3-1.7b-nonthinking-logic-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 2080,
+    "generated_tokens": 256328,
+    "generation_seconds": 396.52229972401767,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 3778445312,
+    "prompt_tokens": 829336,
+    "solutions": 2080,
+    "state_pass_seconds": 228.90498517398373,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 2.497074941997198,
+    "file": "main/main-qwen3-1.7b-nonthinking-logic-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 1064,
+    "gpu": "Tesla T4",
+    "wall_seconds": 117.50180790299964
+   },
+   {
+    "engine_seconds": 192.8896225610024,
+    "file": "main/main-qwen3-1.7b-nonthinking-logic-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 127369,
+    "gpu": "Tesla T4",
+    "wall_seconds": 252.98580718000085
+   },
+   {
+    "engine_seconds": 201.13560222101842,
+    "file": "main/main-qwen3-1.7b-nonthinking-logic-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 127895,
+    "gpu": "Tesla T4",
+    "wall_seconds": 318.3233585709986
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-nonthinking-math-test-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 5208,
+    "generated_tokens": 5634267,
+    "generation_seconds": 1220.6196978841347,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4032382464,
+    "prompt_tokens": 823376,
+    "solutions": 5208,
+    "state_pass_seconds": 475.0159072250017,
+    "thinking": 0,
+    "truncated": 36
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-1.7b-nonthinking-math-train-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 5040,
+    "generated_tokens": 6321773,
+    "generation_seconds": 1489.805556474975,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4032525824,
+    "prompt_tokens": 872928,
+    "solutions": 5040,
+    "state_pass_seconds": 520.1143647459794,
+    "thinking": 0,
+    "truncated": 70
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-1.7b-nonthinking-math-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 3360,
+    "generated_tokens": 4025222,
+    "generation_seconds": 17433.624447709928,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4031798784,
+    "prompt_tokens": 581520,
+    "solutions": 3360,
+    "state_pass_seconds": 1031.947983757996,
+    "thinking": 0,
+    "truncated": 36
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 122.61821658699671,
+    "file": "main/main-qwen3-1.7b-nonthinking-math-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 22368,
+    "gpu": "Tesla T4",
+    "wall_seconds": 305.5252086119999
+   },
+   {
+    "engine_seconds": 7837.800234158938,
+    "file": "main/main-qwen3-1.7b-nonthinking-math-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1920064,
+    "gpu": "Tesla T4",
+    "wall_seconds": 7924.407833263001
+   },
+   {
+    "engine_seconds": 9473.205996964012,
+    "file": "main/main-qwen3-1.7b-nonthinking-math-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 2082790,
+    "gpu": "Tesla T4",
+    "wall_seconds": 9672.79060632
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-nonthinking-panel-extension-9-64-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 7840,
+    "generated_tokens": 4911349,
+    "generation_seconds": 786.7352219600064,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4032222720,
+    "prompt_tokens": 2827776,
+    "solutions": 7840,
+    "state_pass_seconds": 382.3993229700096,
+    "thinking": 0,
+    "truncated": 29
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-1.7b-thinking-block-00-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1142260,
+    "generation_seconds": 17014.857752660006,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4440714240,
+    "prompt_tokens": 42976,
+    "solutions": 168,
+    "state_pass_seconds": 350.20867074000085,
+    "thinking": 168,
+    "truncated": 9
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 306.08653741500007,
+    "file": "main/main-qwen3-1.7b-thinking-block-00-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 40997,
+    "gpu": "Tesla T4",
+    "wall_seconds": 469.907950285
+   },
+   {
+    "engine_seconds": 1916.1748116361655,
+    "file": "main/main-qwen3-1.7b-thinking-block-00-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 121237,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.126365177995
+   },
+   {
+    "engine_seconds": 4194.0743896459235,
+    "file": "main/main-qwen3-1.7b-thinking-block-00-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 307609,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.187802777
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-01-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1211317,
+    "generation_seconds": 21595.39896129748,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4434936832,
+    "prompt_tokens": 47352,
+    "solutions": 168,
+    "state_pass_seconds": 397.93254863599986,
+    "thinking": 168,
+    "truncated": 22
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 12332.159753925886,
+    "file": "main/main-qwen3-1.7b-thinking-block-01-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 717387,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.126365177995
+   },
+   {
+    "engine_seconds": 9263.23920737241,
+    "file": "main/main-qwen3-1.7b-thinking-block-01-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 493930,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.187802777
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-02-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1344000,
+    "generation_seconds": 26563.781923233943,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4461043712,
+    "prompt_tokens": 60856,
+    "solutions": 168,
+    "state_pass_seconds": 482.024604427,
+    "thinking": 168,
+    "truncated": 21
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 12846.37493499804,
+    "file": "main/main-qwen3-1.7b-thinking-block-02-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 663180,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.126365177995
+   },
+   {
+    "engine_seconds": 13717.406988236055,
+    "file": "main/main-qwen3-1.7b-thinking-block-02-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 680820,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.187802777
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-03-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 991585,
+    "generation_seconds": 15920.38918149444,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4411472896,
+    "prompt_tokens": 43104,
+    "solutions": 168,
+    "state_pass_seconds": 323.9961616520002,
+    "thinking": 168,
+    "truncated": 6
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 7773.915981079497,
+    "file": "main/main-qwen3-1.7b-thinking-block-03-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 498824,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.126365177995
+   },
+   {
+    "engine_seconds": 8146.473200413768,
+    "file": "main/main-qwen3-1.7b-thinking-block-03-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 492761,
+    "gpu": "Tesla T4",
+    "wall_seconds": 41570.187802777
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-04-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1212172,
+    "generation_seconds": 21785.352796296826,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4451263488,
+    "prompt_tokens": 53272,
+    "solutions": 168,
+    "state_pass_seconds": 396.7083856340001,
+    "thinking": 168,
+    "truncated": 21
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 6961.895436013574,
+    "file": "main/main-qwen3-1.7b-thinking-block-04-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 392253,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.366575849
+   },
+   {
+    "engine_seconds": 5998.179233127012,
+    "file": "main/main-qwen3-1.7b-thinking-block-04-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 276330,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.37838559601
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-05-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1193415,
+    "generation_seconds": 22320.185313653372,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4412943360,
+    "prompt_tokens": 43584,
+    "solutions": 168,
+    "state_pass_seconds": 383.20193169300103,
+    "thinking": 168,
+    "truncated": 24
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 11640.893106667889,
+    "file": "main/main-qwen3-1.7b-thinking-block-05-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 618178,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.366575849
+   },
+   {
+    "engine_seconds": 10679.2922069862,
+    "file": "main/main-qwen3-1.7b-thinking-block-05-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 575237,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.37838559601
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-06-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1263198,
+    "generation_seconds": 22218.75389103448,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4444244480,
+    "prompt_tokens": 55040,
+    "solutions": 168,
+    "state_pass_seconds": 399.14710931200113,
+    "thinking": 168,
+    "truncated": 13
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 11320.58669427831,
+    "file": "main/main-qwen3-1.7b-thinking-block-06-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 680421,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.366575849
+   },
+   {
+    "engine_seconds": 10898.167196755987,
+    "file": "main/main-qwen3-1.7b-thinking-block-06-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 582777,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.37838559601
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-07-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 842837,
+    "generation_seconds": 11260.02952344616,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4442286592,
+    "prompt_tokens": 47576,
+    "solutions": 168,
+    "state_pass_seconds": 235.86729110800093,
+    "thinking": 168,
+    "truncated": 4
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 4261.950890769292,
+    "file": "main/main-qwen3-1.7b-thinking-block-07-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 371680,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.366575849
+   },
+   {
+    "engine_seconds": 6998.078632677067,
+    "file": "main/main-qwen3-1.7b-thinking-block-07-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 471157,
+    "gpu": "Tesla T4",
+    "wall_seconds": 40614.37838559601
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-08-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1179236,
+    "generation_seconds": 18778.04782525323,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4442276864,
+    "prompt_tokens": 49840,
+    "solutions": 168,
+    "state_pass_seconds": 359.6761030450041,
+    "thinking": 168,
+    "truncated": 17
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 7107.760821844613,
+    "file": "main/main-qwen3-1.7b-thinking-block-08-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 468683,
+    "gpu": "Tesla T4",
+    "wall_seconds": 19734.424001607003
+   },
+   {
+    "engine_seconds": 5436.875155513977,
+    "file": "main/main-qwen3-1.7b-thinking-block-08-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 369192,
+    "gpu": "Tesla T4",
+    "wall_seconds": 16900.345217772003
+   }
+  ]
+ },
+ "main/main-qwen3-1.7b-thinking-block-09-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 168,
+    "generated_tokens": 1311374,
+    "generation_seconds": 23803.57286837961,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4441591296,
+    "prompt_tokens": 49544,
+    "solutions": 168,
+    "state_pass_seconds": 412.16471686200384,
+    "thinking": 168,
+    "truncated": 19
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 12482.631325161241,
+    "file": "main/main-qwen3-1.7b-thinking-block-09-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 718561,
+    "gpu": "Tesla T4",
+    "wall_seconds": 19734.424001607003
+   },
+   {
+    "engine_seconds": 11320.941543217064,
+    "file": "main/main-qwen3-1.7b-thinking-block-09-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 592813,
+    "gpu": "Tesla T4",
+    "wall_seconds": 16900.345217772003
+   }
+  ]
+ },
+ "main/main-qwen3-4b-nonthinking-logic-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1600,
+    "generated_tokens": 2244605,
+    "generation_seconds": 696.0476274809985,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8872814080,
+    "prompt_tokens": 805032,
+    "solutions": 1600,
+    "state_pass_seconds": 200.84648601900068,
+    "thinking": 0,
+    "truncated": 33
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-logic-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 1920,
+    "generated_tokens": 2420332,
+    "generation_seconds": 23604.476336808264,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8883992064,
+    "prompt_tokens": 910104,
+    "solutions": 1920,
+    "state_pass_seconds": 1992.5345853230028,
+    "thinking": 0,
+    "truncated": 44
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 24.469367640958808,
+    "file": "main/main-qwen3-4b-nonthinking-logic-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 5344,
+    "gpu": "Tesla T4",
+    "wall_seconds": 150.94953833699765
+   },
+   {
+    "engine_seconds": 11197.191892201237,
+    "file": "main/main-qwen3-4b-nonthinking-logic-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1180651,
+    "gpu": "Tesla T4",
+    "wall_seconds": 11274.385344741
+   },
+   {
+    "engine_seconds": 12382.815076966039,
+    "file": "main/main-qwen3-4b-nonthinking-logic-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1234337,
+    "gpu": "Tesla T4",
+    "wall_seconds": 12520.660018902
+   }
+  ]
+ },
+ "main/main-qwen3-4b-nonthinking-math-test-1-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1680,
+    "generated_tokens": 2078433,
+    "generation_seconds": 1146.1766815401018,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9538329088,
+    "prompt_tokens": 259136,
+    "solutions": 1680,
+    "state_pass_seconds": 185.024544110016,
+    "thinking": 0,
+    "truncated": 32
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-test-2-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1680,
+    "generated_tokens": 2200138,
+    "generation_seconds": 1282.3310561101873,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9531059712,
+    "prompt_tokens": 267520,
+    "solutions": 1680,
+    "state_pass_seconds": 195.8574996350144,
+    "thinking": 0,
+    "truncated": 33
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-test-3-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1288,
+    "generated_tokens": 1820862,
+    "generation_seconds": 1297.338907448123,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9543297536,
+    "prompt_tokens": 197784,
+    "solutions": 1288,
+    "state_pass_seconds": 163.04540881900903,
+    "thinking": 0,
+    "truncated": 36
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-test-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 2240,
+    "generated_tokens": 2699984,
+    "generation_seconds": 25406.320070513386,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8857026560,
+    "prompt_tokens": 385000,
+    "solutions": 2240,
+    "state_pass_seconds": 1961.82406781602,
+    "thinking": 0,
+    "truncated": 58
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 510.8307949740083,
+    "file": "main/main-qwen3-4b-nonthinking-math-test-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 22006,
+    "gpu": "Tesla T4",
+    "wall_seconds": 639.5434290830017
+   },
+   {
+    "engine_seconds": 11411.183776680442,
+    "file": "main/main-qwen3-4b-nonthinking-math-test-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1276079,
+    "gpu": "Tesla T4",
+    "wall_seconds": 11489.485541941998
+   },
+   {
+    "engine_seconds": 13484.305498858934,
+    "file": "main/main-qwen3-4b-nonthinking-math-test-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1401899,
+    "gpu": "Tesla T4",
+    "wall_seconds": 13625.545078624002
+   }
+  ]
+ },
+ "main/main-qwen3-4b-nonthinking-math-train-1-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1360,
+    "generated_tokens": 2006062,
+    "generation_seconds": 1297.8041864030063,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9543846400,
+    "prompt_tokens": 240192,
+    "solutions": 1360,
+    "state_pass_seconds": 178.2260216950017,
+    "thinking": 0,
+    "truncated": 37
+   },
+   "NVIDIA L4": {
+    "captured_solutions": 320,
+    "generated_tokens": 513797,
+    "generation_seconds": 2490.9878624400303,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9518756352,
+    "prompt_tokens": 48632,
+    "solutions": 320,
+    "state_pass_seconds": 153.43568207599856,
+    "thinking": 0,
+    "truncated": 12
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-train-2-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1680,
+    "generated_tokens": 2721655,
+    "generation_seconds": 1967.3920584619857,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9536300544,
+    "prompt_tokens": 302648,
+    "solutions": 1680,
+    "state_pass_seconds": 246.8959727859744,
+    "thinking": 0,
+    "truncated": 59
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-train-3-extension-v1": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 1680,
+    "generated_tokens": 2507986,
+    "generation_seconds": 1661.452144807224,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9588864512,
+    "prompt_tokens": 281456,
+    "solutions": 1680,
+    "state_pass_seconds": 220.97357520398145,
+    "thinking": 0,
+    "truncated": 38
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-math-train-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 1680,
+    "generated_tokens": 2035936,
+    "generation_seconds": 18135.181987685035,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8856121344,
+    "prompt_tokens": 295456,
+    "solutions": 1680,
+    "state_pass_seconds": 1466.3829307240371,
+    "thinking": 0,
+    "truncated": 38
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 149.83611033200123,
+    "file": "main/main-qwen3-4b-nonthinking-math-train-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 15535,
+    "gpu": "Tesla T4",
+    "wall_seconds": 348.809872435
+   },
+   {
+    "engine_seconds": 6926.391135973014,
+    "file": "main/main-qwen3-4b-nonthinking-math-train-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 912458,
+    "gpu": "Tesla T4",
+    "wall_seconds": 7018.589880682
+   },
+   {
+    "engine_seconds": 11058.954741380021,
+    "file": "main/main-qwen3-4b-nonthinking-math-train-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 1107943,
+    "gpu": "Tesla T4",
+    "wall_seconds": 11267.377701054
+   }
+  ]
+ },
+ "main/main-qwen3-4b-nonthinking-matharena-v2": {
+  "by_gpu": {
+   "NVIDIA A100-SXM4-40GB": {
+    "captured_solutions": 560,
+    "generated_tokens": 2169896,
+    "generation_seconds": 2268.757927215984,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9520819712,
+    "prompt_tokens": 100176,
+    "solutions": 560,
+    "state_pass_seconds": 188.36684937699465,
+    "thinking": 0,
+    "truncated": 69
+   }
+  },
+  "generation_summaries": []
+ },
+ "main/main-qwen3-4b-nonthinking-panel-extension-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 1120,
+    "generated_tokens": 1684504,
+    "generation_seconds": 18155.051048209385,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8874827776,
+    "prompt_tokens": 403968,
+    "solutions": 1120,
+    "state_pass_seconds": 1179.9806717970168,
+    "thinking": 0,
+    "truncated": 48
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 139.39224537101836,
+    "file": "main/main-qwen3-4b-nonthinking-panel-extension-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 19712,
+    "gpu": "Tesla T4",
+    "wall_seconds": 273.9012060990026
+   },
+   {
+    "engine_seconds": 9102.540729843393,
+    "file": "main/main-qwen3-4b-nonthinking-panel-extension-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 840391,
+    "gpu": "Tesla T4",
+    "wall_seconds": 9188.487036511
+   },
+   {
+    "engine_seconds": 8913.118072994988,
+    "file": "main/main-qwen3-4b-nonthinking-panel-extension-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 824401,
+    "gpu": "Tesla T4",
+    "wall_seconds": 9054.555776009001
+   }
+  ]
+ },
+ "main/main-qwen3-4b-thinking-panel-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 812489,
+    "generation_seconds": 22147.309656987636,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "prompt_tokens": 49936,
+    "solutions": 140,
+    "thinking": 140,
+    "truncated": 12
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 12512.539768285016,
+    "file": "main/main-qwen3-4b-thinking-panel-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 436127,
+    "gpu": "Tesla T4",
+    "wall_seconds": 12658.249973728
+   },
+   {
+    "engine_seconds": 9634.769888702616,
+    "file": "main/main-qwen3-4b-thinking-panel-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 376362,
+    "gpu": "Tesla T4",
+    "wall_seconds": 9779.67855228
+   }
+  ]
+ },
+ "stage1/capture-1.7b": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 6650,
+    "generation_seconds": 341.44600006400015,
+    "missing_state_pass_seconds": 8,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 3130,
+    "solutions": 8,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/capture-1.7b-thinking": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 18804,
+    "generation_seconds": 991.111500733,
+    "missing_state_pass_seconds": 8,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 3098,
+    "solutions": 8,
+    "thinking": 8,
+    "truncated": 4
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/capture-4b": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 8615,
+    "generation_seconds": 600.4448334630001,
+    "missing_state_pass_seconds": 8,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "prompt_tokens": 3130,
+    "solutions": 8,
+    "thinking": 0,
+    "truncated": 1
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/capture-4b-thinking": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 17917,
+    "generation_seconds": 1229.8566522419987,
+    "missing_state_pass_seconds": 8,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "prompt_tokens": 3098,
+    "solutions": 8,
+    "thinking": 8,
+    "truncated": 4
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/smoke": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 6650,
+    "generation_seconds": 277.3279234009999,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 3130,
+    "solutions": 8,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/smoke-4b": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 8615,
+    "generation_seconds": 489.46367746000016,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "prompt_tokens": 3130,
+    "solutions": 8,
+    "thinking": 0,
+    "truncated": 1
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/smoke-4b-thinking": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 17917,
+    "generation_seconds": 1032.8847031279997,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "prompt_tokens": 3098,
+    "solutions": 8,
+    "thinking": 8,
+    "truncated": 4
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/smoke-corrected": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 6650,
+    "generation_seconds": 277.3279234009999,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 3130,
+    "solutions": 8,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage1/smoke-thinking": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 18804,
+    "generation_seconds": 786.097083596,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 3098,
+    "solutions": 8,
+    "thinking": 8,
+    "truncated": 4
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage2/stage2-qwen3-1.7b-nonthinking-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "generated_tokens": 183855,
+    "generation_seconds": 8391.604740544992,
+    "missing_state_pass_seconds": 400,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "prompt_tokens": 140432,
+    "solutions": 400,
+    "thinking": 0,
+    "truncated": 3
+   }
+  },
+  "generation_summaries": []
+ },
+ "stage2/stage2-qwen3-1.7b-thinking-expansion-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 80,
+    "generated_tokens": 380477,
+    "generation_seconds": 4775.781873888908,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4443410944,
+    "prompt_tokens": 25460,
+    "solutions": 80,
+    "state_pass_seconds": 103.69708138300484,
+    "thinking": 80,
+    "truncated": 3
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 161.76057677792778,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-expansion-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 16754,
+    "gpu": "Tesla T4",
+    "wall_seconds": 287.10397483700035
+   },
+   {
+    "engine_seconds": 1881.620794282073,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-expansion-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 174042,
+    "gpu": "Tesla T4",
+    "wall_seconds": 1939.0406833289999
+   },
+   {
+    "engine_seconds": 2732.400502828914,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-expansion-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 189681,
+    "gpu": "Tesla T4",
+    "wall_seconds": 2858.880585168001
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-1.7b-thinking-screen-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 100,
+    "generated_tokens": 525417,
+    "generation_seconds": 8749.575302234938,
+    "models": [
+     "Qwen/Qwen3-1.7B"
+    ],
+    "peak_state_pass_bytes": 4445713408,
+    "prompt_tokens": 33112,
+    "solutions": 100,
+    "state_pass_seconds": 167.36875138600226,
+    "thinking": 100,
+    "truncated": 3
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 971.7715305799989,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-screen-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 47677,
+    "gpu": "Tesla T4",
+    "wall_seconds": 1108.4428378
+   },
+   {
+    "engine_seconds": 3535.9354198369333,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-screen-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 226068,
+    "gpu": "Tesla T4",
+    "wall_seconds": 3602.398454327
+   },
+   {
+    "engine_seconds": 3983.9040837640714,
+    "file": "stage2/stage2-qwen3-1.7b-thinking-screen-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 201720,
+    "gpu": "Tesla T4",
+    "wall_seconds": 4104.407060148001
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-4b-nonthinking-expansion-4houses-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 20,
+    "generated_tokens": 32184,
+    "generation_seconds": 474.2418121630013,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8674918912,
+    "prompt_tokens": 11196,
+    "solutions": 20,
+    "state_pass_seconds": 22.64367389800009,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 81.24661947500044,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-4houses-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 7258,
+    "gpu": "Tesla T4",
+    "wall_seconds": 268.22847051
+   },
+   {
+    "engine_seconds": 225.5106685449989,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-4houses-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 16385,
+    "gpu": "Tesla T4",
+    "wall_seconds": 292.1037376549999
+   },
+   {
+    "engine_seconds": 167.48452414300198,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-4houses-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 8541,
+    "gpu": "Tesla T4",
+    "wall_seconds": 354.502956896
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-4b-nonthinking-expansion-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 80,
+    "generated_tokens": 74431,
+    "generation_seconds": 680.7370432419981,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8680325120,
+    "prompt_tokens": 21556,
+    "solutions": 80,
+    "state_pass_seconds": 50.94738061300018,
+    "thinking": 0,
+    "truncated": 1
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 39.76900885200064,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 3626,
+    "gpu": "Tesla T4",
+    "wall_seconds": 202.06624744700002
+   },
+   {
+    "engine_seconds": 342.5219991310016,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 39420,
+    "gpu": "Tesla T4",
+    "wall_seconds": 412.5851519160001
+   },
+   {
+    "engine_seconds": 298.44603525899606,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-expansion-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 31385,
+    "gpu": "Tesla T4",
+    "wall_seconds": 461.0889054060001
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-4b-nonthinking-screen-4houses-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 20,
+    "generated_tokens": 28662,
+    "generation_seconds": 433.19549861099745,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8672893952,
+    "prompt_tokens": 11032,
+    "solutions": 20,
+    "state_pass_seconds": 20.869201575999796,
+    "thinking": 0,
+    "truncated": 0
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 99.75443929200105,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-4houses-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 8304,
+    "gpu": "Tesla T4",
+    "wall_seconds": 230.56535727999994
+   },
+   {
+    "engine_seconds": 182.12828792199798,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-4houses-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 13014,
+    "gpu": "Tesla T4",
+    "wall_seconds": 264.338233276
+   },
+   {
+    "engine_seconds": 151.31277139699841,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-4houses-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 7344,
+    "gpu": "Tesla T4",
+    "wall_seconds": 282.1434123470001
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-4b-nonthinking-screen-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 80,
+    "generated_tokens": 88072,
+    "generation_seconds": 827.504771258006,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 8681733632,
+    "prompt_tokens": 22480,
+    "solutions": 80,
+    "state_pass_seconds": 51.472860412000045,
+    "thinking": 0,
+    "truncated": 6
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 274.87069758299936,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 15401,
+    "gpu": "Tesla T4",
+    "wall_seconds": 481.23035717100004
+   },
+   {
+    "engine_seconds": 150.9309924340048,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 29565,
+    "gpu": "Tesla T4",
+    "wall_seconds": 235.05780998600017
+   },
+   {
+    "engine_seconds": 401.70308124100154,
+    "file": "stage2/stage2-qwen3-4b-nonthinking-screen-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 43106,
+    "gpu": "Tesla T4",
+    "wall_seconds": 608.3177299759999
+   }
+  ]
+ },
+ "stage2/stage2-qwen3-4b-thinking-screen-v1": {
+  "by_gpu": {
+   "Tesla T4": {
+    "captured_solutions": 80,
+    "generated_tokens": 578946,
+    "generation_seconds": 16392.63506795508,
+    "models": [
+     "Qwen/Qwen3-4B"
+    ],
+    "peak_state_pass_bytes": 9591680000,
+    "prompt_tokens": 44568,
+    "solutions": 80,
+    "state_pass_seconds": 455.97228218099053,
+    "thinking": 80,
+    "truncated": 5
+   }
+  },
+  "generation_summaries": [
+   {
+    "engine_seconds": 1036.3798312309846,
+    "file": "stage2/stage2-qwen3-4b-thinking-screen-v1/model-run/generation-summaries/first-chunk.json",
+    "first_chunk_only": true,
+    "generated_tokens": 40740,
+    "gpu": "Tesla T4",
+    "wall_seconds": 1151.716940671
+   },
+   {
+    "engine_seconds": 8289.860726951065,
+    "file": "stage2/stage2-qwen3-4b-thinking-screen-v1/model-run/generation-summaries/group-0-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 280484,
+    "gpu": "Tesla T4",
+    "wall_seconds": 8367.937492837
+   },
+   {
+    "engine_seconds": 7066.39450977303,
+    "file": "stage2/stage2-qwen3-4b-thinking-screen-v1/model-run/generation-summaries/group-1-of-2.json",
+    "first_chunk_only": false,
+    "generated_tokens": 257722,
+    "gpu": "Tesla T4",
+    "wall_seconds": 7183.4100242879995
+   }
+  ]
+ }
+}

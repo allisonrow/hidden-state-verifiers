@@ -1,0 +1,73 @@
+schema_version: 1
+run_id: stage2-qwen3-1.7b-thinking-expansion-v1
+purpose: stage2_difficulty_and_resource_pilot_not_hypothesis_test
+
+model:
+  model_id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 28
+  expected_hidden_size: 2048
+
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  # Fixed for the pilot and the main study (docs/pilot.md).
+  max_new_tokens: 16384
+  samples_per_problem: 4
+  seed_base: 35200
+
+capture:
+  # Generate with vLLM, then read states in one hooked pass per solution.
+  method: separate_pass
+  generator: vllm
+  vllm:
+    # vLLM's own memory report showed 0.88 left memory unused on a T4.
+    gpu_memory_utilization: 0.92
+    tensor_parallel_size: 1
+    # The two problems expected to be shortest are generated and checked
+    # before the rest of the run starts.
+    first_chunk_problems: 2
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: false
+  # Reports how far the state-pass log probabilities are from vLLM's.
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+
+problem_ids: frozen_groups
+# Expansion of the mixed 1.7B thinking screen groups (docs/pilot.md, Stage 2
+# rule 3): MATH levels 4 and 5 and ZebraLogic with 3 and 4 houses. The
+# 2-house group was all correct (20 of 20), so rule 2 moves to 3 houses,
+# which is already screened, and 2 houses is not expanded. These are the
+# other five problems of each group, in frozen order.
+problem_groups:
+  - domain: math
+    level: 4
+    count: 5
+    skip: 5
+  - domain: math
+    level: 5
+    count: 5
+    skip: 5
+  - domain: zebra
+    houses: 3
+    per_attribute: 1
+    skip: 1
+  - domain: zebra
+    houses: 4
+    per_attribute: 1
+    skip: 1

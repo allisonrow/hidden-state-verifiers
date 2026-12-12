@@ -1,0 +1,22 @@
+{
+  "files": {
+    "answer-key.jsonl": "95312fad03d923a05da66006f766a71486ff51ea9bfd356ec7aab957f8935a52",
+    "assignments.jsonl": "153c5b8ed1703b51bf506553ad32f7f645effde200c3bec01b9deb98878e9079",
+    "problem-list.jsonl": "02416d4f57e05ead0653242e83adf1729d0322df2328426dde1959d7edff2b3b"
+  },
+  "schema_version": 1,
+  "selection_seed": 20261124,
+  "set_counts": {
+    "qwen3-4b-nonthinking:logic-extension": 200
+  },
+  "source_manifest_sha256": "6826aa810e6d4e4c9a5d1c837f7b64128de10769b672b7c1587e8e5999f0a821",
+  "sources": {
+    "zebra": {
+      "config": "grid_mode",
+      "repo_id": "WildEval/ZebraLogic",
+      "revision": "0a473f5a0054835754ed156d5a79c6ce27178bb1",
+      "split": "test"
+    }
+  },
+  "status": "frozen"
+}

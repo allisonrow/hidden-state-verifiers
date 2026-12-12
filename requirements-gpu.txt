@@ -1,0 +1,8 @@
+# Packages installed on the GPU workers (Kaggle T4 and Modal A100) together with
+# vllm==0.29.0. torch is not listed: each platform supplies a build matched to
+# its CUDA runtime.
+transformers==5.22.1
+huggingface-hub==1.33.0
+accelerate==1.15.0
+safetensors==0.8.0
+nvidia-ml-py==13.615.71

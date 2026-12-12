@@ -1,0 +1,40 @@
+schema_version: 1
+run_id: stage1-qwen3-1.7b-thinking-smoke-v1
+purpose: engineering_smoke_test_not_hypothesis_test
+
+model:
+  model_id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 28
+  expected_hidden_size: 2048
+
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  # Engineering cap only. Stage 2 begins thinking-mode cap testing at 8,192.
+  max_new_tokens: 4096
+  samples_per_problem: 2
+  seed_base: 35200
+
+replay:
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  logprob_chunk_tokens: 1
+
+problem_ids:
+  - math:algebra:train:01578:927490738d8f
+  - math:algebra:train:00951:191ac8ab46ba
+  - zebra:lgp-test-2x2-1
+  - zebra:lgp-test-6x6-35

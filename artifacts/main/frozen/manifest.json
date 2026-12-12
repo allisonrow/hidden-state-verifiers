@@ -1,0 +1,123 @@
+{
+  "eligible_math_level5": {
+    "algebra:test": 307,
+    "algebra:train": 433,
+    "counting_and_probability:test": 123,
+    "counting_and_probability:train": 275,
+    "geometry:test": 132,
+    "geometry:train": 419,
+    "intermediate_algebra:test": 280,
+    "intermediate_algebra:train": 427,
+    "number_theory:test": 154,
+    "number_theory:train": 312,
+    "prealgebra:test": 193,
+    "prealgebra:train": 250,
+    "precalculus:test": 135,
+    "precalculus:train": 174
+  },
+  "excluded": {
+    "pilot": 10,
+    "pilot_problem_list_sha256": "77ef6a6d94e59b3d9550e0d1cccf44fea1fdd4965371a5a3f0b2186a169100f3",
+    "reference does not parse": 1,
+    "text repeated within or across official splits": 3
+  },
+  "files": {
+    "answer-key.jsonl": "068368ab9bbc52478117d02e6d0e97860884ead2fcb8be24f1a00dcb05e131e5",
+    "assignments.jsonl": "70844fc5bfb178dcda0970f31c945f87cfbc5c6b73c9a7f348585b8f4c5eb8eb",
+    "problem-list.jsonl": "0f2ba297d04a5bdaa487f8f4609e9a8c720f95d8b2c8464687889b0d3e9f14cc",
+    "zebra-related-groups.json": "faaec10d00d977a5c723ca67c7cefc3fc1e2a199a341b10d55c17efa53a5840a"
+  },
+  "frozen_on": "2026-11-24",
+  "nesting_checks": {
+    "1.7B non-thinking MATH test is inside 4B": true,
+    "1.7B non-thinking MATH training is a prefix of 4B": true,
+    "1.7B thinking MATH test is the panel": true,
+    "4B non-thinking 2-house is inside 1.7B": true,
+    "four-house panel is shared by all four": true
+  },
+  "problem_ids_sha256": "772d18747f9d55805c83e42a3e2208985e8760d3df2351dcf4498fc94bc07f64",
+  "purpose": "main study problem manifest; MathArena is frozen separately before its session",
+  "schema_version": 1,
+  "selection_seed": 20261124,
+  "set_counts": {
+    "qwen3-1.7b-nonthinking:logic-2h": 190,
+    "qwen3-1.7b-nonthinking:logic-4h": 70,
+    "qwen3-1.7b-nonthinking:math-test": 210,
+    "qwen3-1.7b-nonthinking:math-train": 210,
+    "qwen3-1.7b-thinking:logic-4h": 70,
+    "qwen3-1.7b-thinking:math-test": 70,
+    "qwen3-1.7b-thinking:math-train": 70,
+    "qwen3-4b-nonthinking:logic-2h": 70,
+    "qwen3-4b-nonthinking:logic-3h": 70,
+    "qwen3-4b-nonthinking:logic-4h": 70,
+    "qwen3-4b-nonthinking:logic-5h": 30,
+    "qwen3-4b-nonthinking:math-test": 280,
+    "qwen3-4b-nonthinking:math-train": 210,
+    "qwen3-4b-thinking:panel-logic": 70,
+    "qwen3-4b-thinking:panel-math": 70
+  },
+  "shared_panel": 140,
+  "sources": {
+    "math": {
+      "configs": [
+        "algebra",
+        "counting_and_probability",
+        "geometry",
+        "intermediate_algebra",
+        "number_theory",
+        "prealgebra",
+        "precalculus"
+      ],
+      "repo_id": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3"
+    },
+    "zebra": {
+      "config": "grid_mode",
+      "repo_id": "WildEval/ZebraLogic",
+      "revision": "0a473f5a0054835754ed156d5a79c6ce27178bb1",
+      "split": "test"
+    }
+  },
+  "status": "frozen",
+  "thinking_blocks": {
+    "0": 21,
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "4": 21,
+    "5": 21,
+    "6": 21,
+    "7": 21,
+    "8": 21,
+    "9": 21
+  },
+  "unique_problems": {
+    "math_test": 280,
+    "math_train": 210,
+    "zebra": 360
+  },
+  "unused_zebra_by_houses": {
+    "2": 190,
+    "3": 190,
+    "4": 190,
+    "5": 190,
+    "6": 190
+  },
+  "zebra_related_groups": {
+    "exact_duplicate_pairs": 0,
+    "group_size_counts": {
+      "1": 792,
+      "2": 49,
+      "3": 20,
+      "4": 10,
+      "5": 2
+    },
+    "largest_group": 5,
+    "near_duplicate_pairs": [],
+    "near_duplicate_rule": "same size, cosine of normalized word 3-5-gram counts >= 0.9",
+    "puzzles": 1000,
+    "puzzles_in_repeated_groups": 208,
+    "repeated_groups": 81,
+    "schema_rule": "same house count and the same unordered attribute names with the same allowed value lists"
+  }
+}

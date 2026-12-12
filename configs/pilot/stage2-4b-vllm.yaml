@@ -1,0 +1,48 @@
+schema_version: 1
+run_id: stage2-qwen3-4b-nonthinking-vllm-v1
+purpose: stage2_difficulty_and_resource_pilot_not_hypothesis_test
+
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: false
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+
+generation:
+  do_sample: true
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  # Same cap as the smokes; truncation here is a pilot measurement, not a frozen setting.
+  max_new_tokens: 4096
+  samples_per_problem: 4
+  seed_base: 35200
+
+capture:
+  # Generate with vLLM, then read states in one hooked pass per solution.
+  method: separate_pass
+  generator: vllm
+  vllm:
+    gpu_memory_utilization: 0.88
+    tensor_parallel_size: 1
+    chunk_problems: 25
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: false
+  # Reports how far the state-pass log probabilities are from vLLM's.
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+
+problem_ids: all_frozen

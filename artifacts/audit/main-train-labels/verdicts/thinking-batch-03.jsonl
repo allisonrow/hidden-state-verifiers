@@ -1,0 +1,7 @@
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-01-v1_03_4c313d34c9fd01c7", "rule_label_correct": false}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-01-v1_04_5659058c7eac8d67", "rule_label_correct": false}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-01-v1_04_806424d94317858d", "rule_label_correct": false}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-02-v1_01_f3fc301bfb676a6e", "rule_label_correct": true}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-02-v1_05_48ff1265ea9cd9ed", "rule_label_correct": false}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-02-v1_05_b673e2b3a3972538", "rule_label_correct": false}
+{"agrees_with_automated_label": true, "case": "main-qwen3-1.7b-thinking-block-02-v1_07_49bd71c076b2a0b3", "rule_label_correct": true}

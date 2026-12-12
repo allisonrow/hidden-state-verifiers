@@ -1,0 +1,418 @@
+{
+  "evaluation_zebra_normalization": [
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:00:27f53b04a45a00ea"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:00:71b241d1b94a19f0"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:01:c6d73d71cf9c878b"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:02:55ea4597a02d2a53"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:03:43dc3071f6b19461"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:03:b1030081f327291e"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:04:6a32ef6d2e6ffcec"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:05:58a54fea7c043cc4"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:05:c89fb1dbf379d1a7"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:06:ab5545c422b41a41"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:06:d5d20ac8a5487bed"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:07:1184a00e7146d69a"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:07:7989901620857376"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-thinking-block-01-v1:01:703cd0890f8383fa"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-thinking-block-04-v1:01:2b1b03cce4ff8990"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-extension-v1:00:5a835711fc0881db"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-extension-v1:06:f3dbc0ea4ae1a6bc"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-extension-v1:07:c68044e283b47d8b"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:00:ccfcffa911ac5945"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:02:5f167abcb32a0ee4"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:02:cf0372a0305c9eb7"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:03:1e1bddfccfded2ac"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:04:14449f10bf3ce792"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:04:429f515db4aa273c"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:04:c0448dd70678d9b5"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:05:215ed88ca4c8a81a"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-v1:07:ad0c49030753248a"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-panel-extension-v1:10:6b2df4e0a7c4805f"
+    }
+  ],
+  "training_reference_and_choice_rules": [
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-v1:01:ea08ddc06267e815"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:00:c0c3079ce4ffeed3"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:01:22e0a6852a3cd149"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:01:ffe00efcbc9c8bea"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:02:c0f954ee565d0ec5"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:03:1222f9de57251183"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:03:9b6b2d23989a52f6"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:04:4f7187723d4a0e58"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:04:ed3242193fc22fa2"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:05:1d0a118c2f99c78c"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:05:6e14ada7299eaf5b"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-2-extension-v1:06:c2ecf0592f463769"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:00:18822bed16d94c65"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:00:289835c3a23fc78d"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:00:7099752e497bd659"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:00:8c824ee3f7a17e43"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:00:f9972ed7217ff15e"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:01:216d7e719f7d91b0"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:01:ae6e8592b3e7ce5a"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:02:b7931f4001066687"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:02:bc2cf2239cfc7240"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:02:ed358deaf11456db"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:03:81d20ea4abc6e809"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:03:9f3e8ea1709c048c"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:03:c4a5f1b5a1f65e5f"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:03:f04355a1151c707d"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:04:635e4c9b58832a66"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:04:71df420678119016"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:04:8841118867afc12b"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:05:08c508b40f2b4b9c"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:05:1b183b1a1ce03a9e"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:05:27f1a5d64a696c21"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:05:3da38f58db4e92f9"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:06:9fcc88b4dfcf9655"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:06:c543813a10925b68"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:06:e65585c9f288aaa1"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:06:ff36b5b93b52ee28"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:07:adbb8306e2badced"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:07:fae3a5ea70211066"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-3-extension-v1:07:ffca85757debba78"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:03:950241ab690b3f91"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:04:bbfbc565b2aedd7d"
+    }
+  ],
+  "training_respacing": [
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-v1:03:a70a8adc16de1be9"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-v1:04:7341eee7c8e32312"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-v1:05:6f2fba698d043fc8"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-v1:06:2c40beeac7446a9c"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:00:175147d2350f149b"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:01:d113472799f009c7"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:02:b904ab2d1d7a7635"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:03:c046352276f6d809"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:04:dbd4d86e806d2f24"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:05:458a25271f6f8cd8"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:06:ba7d098c314a3341"
+    },
+    {
+      "after": true,
+      "before": false,
+      "solution_id": "main-qwen3-4b-nonthinking-math-train-v1:07:f73193e7b05bd904"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+schema_version: 1
+run_id: stage2-qwen3-4b-nonthinking-v1
+purpose: stage2_difficulty_and_resource_pilot_not_hypothesis_test
+
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: false
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+
+generation:
+  do_sample: true
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  # Same cap as the smokes; truncation here is a pilot measurement, not a frozen setting.
+  max_new_tokens: 4096
+  samples_per_problem: 4
+  seed_base: 35200
+
+capture:
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  # Stage 1 proved hook equality and reconstruction on every model and mode.
+  check_reconstruction: false
+  # Checks that saved states reproduce generation probabilities.
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+
+problem_ids: all_frozen
+
+# Generated again without hooks on the same VM after the capture run. Same
+# seeds give the same tokens, so the timing difference is the capture
+# overhead. One MATH problem per level (distinct subjects) and one logic
+# puzzle per square size, chosen in frozen order.
+timing_subset_problem_ids:
+  - math:algebra:train:01477:724bf6caf3b1
+  - math:counting_and_probability:train:00237:d9c000cc182f
+  - math:geometry:train:00311:63bb3516978d
+  - math:intermediate_algebra:train:00463:14012d5c4aed
+  - math:number_theory:train:00090:c1b9ff481f85
+  - zebra:lgp-test-2x2-1
+  - zebra:lgp-test-3x3-1
+  - zebra:lgp-test-4x4-16
+  - zebra:lgp-test-5x5-19
+  - zebra:lgp-test-6x6-35

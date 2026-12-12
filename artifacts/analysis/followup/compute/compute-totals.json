@@ -1,0 +1,293 @@
+{
+ "main_kaggle_t4": {
+  "session_wall_h": 52.64333333333333,
+  "sessions": {
+   "main-session-01": 11.467,
+   "main-s2-session-01": 9.644,
+   "main-s3-session-01": 2.125,
+   "main-s4-session-01": 11.689,
+   "main-s5-session-01": 11.722,
+   "main-s6-session-01": 5.996
+  },
+  "gpus_per_session": 2,
+  "allocated_t4_gpu_h": 105.28666666666666,
+  "cancelled_s4_first_attempt_wall_h": 0.8111111111111111,
+  "per_solution": {
+   "generation_h": 90.7052377456631,
+   "state_pass_h": 3.222917429916964,
+   "generated_tokens": 25626189,
+   "solutions": 14220,
+   "runs": [
+    "main/main-qwen3-1.7b-nonthinking-logic-v1",
+    "main/main-qwen3-1.7b-nonthinking-math-v1",
+    "main/main-qwen3-1.7b-thinking-block-00-v1",
+    "main/main-qwen3-1.7b-thinking-block-01-v1",
+    "main/main-qwen3-1.7b-thinking-block-02-v1",
+    "main/main-qwen3-1.7b-thinking-block-03-v1",
+    "main/main-qwen3-1.7b-thinking-block-04-v1",
+    "main/main-qwen3-1.7b-thinking-block-05-v1",
+    "main/main-qwen3-1.7b-thinking-block-06-v1",
+    "main/main-qwen3-1.7b-thinking-block-07-v1",
+    "main/main-qwen3-1.7b-thinking-block-08-v1",
+    "main/main-qwen3-1.7b-thinking-block-09-v1",
+    "main/main-qwen3-4b-nonthinking-logic-v1",
+    "main/main-qwen3-4b-nonthinking-math-test-v1",
+    "main/main-qwen3-4b-nonthinking-math-train-v1",
+    "main/main-qwen3-4b-nonthinking-panel-extension-v1",
+    "main/main-qwen3-4b-thinking-panel-v1"
+   ]
+  }
+ },
+ "pilot_kaggle_t4": {
+  "session_wall_h": 6.071111111111111,
+  "sessions": {
+   "pilot-screens": 0.638,
+   "pilot-session-02": 1.632,
+   "pilot-session-03": 3.801
+  },
+  "gpus_per_session": 2,
+  "allocated_t4_gpu_h": 12.142222222222221,
+  "per_solution": {
+   "generation_h": 8.981575380375814,
+   "state_pass_h": 0.2424920087358327,
+   "generated_tokens": 1708189,
+   "solutions": 460,
+   "runs": [
+    "stage2/stage2-qwen3-1.7b-thinking-expansion-v1",
+    "stage2/stage2-qwen3-1.7b-thinking-screen-v1",
+    "stage2/stage2-qwen3-4b-nonthinking-expansion-4houses-v1",
+    "stage2/stage2-qwen3-4b-nonthinking-expansion-v1",
+    "stage2/stage2-qwen3-4b-nonthinking-screen-4houses-v1",
+    "stage2/stage2-qwen3-4b-nonthinking-screen-v1",
+    "stage2/stage2-qwen3-4b-thinking-screen-v1"
+   ]
+  }
+ },
+ "pilot_colab_t4": {
+  "stage2_1.7b_session_wall_h": 2.8738888888888887,
+  "per_solution_stage1": {
+   "generation_h": 1.673877860413333,
+   "state_pass_h": 0.0,
+   "generated_tokens": 110622,
+   "solutions": 72,
+   "runs": [
+    "stage1/capture-1.7b",
+    "stage1/capture-1.7b-thinking",
+    "stage1/capture-4b",
+    "stage1/capture-4b-thinking",
+    "stage1/smoke",
+    "stage1/smoke-4b",
+    "stage1/smoke-4b-thinking",
+    "stage1/smoke-corrected",
+    "stage1/smoke-thinking"
+   ]
+  },
+  "per_solution_stage2_1.7b": {
+   "generation_h": 2.3310013168180532,
+   "state_pass_h": 0.0,
+   "generated_tokens": 183855,
+   "solutions": 400,
+   "runs": [
+    "stage2/stage2-qwen3-1.7b-nonthinking-v1"
+   ]
+  }
+ },
+ "modal": {
+  "launches": {
+   "980cb3c2 (MathArena v2 + six 4B MATH expansion jobs)": {
+    "gpu": "A100-40GB",
+    "worker_s": 15893.0,
+    "gpu_work_s": 15294.8,
+    "usd_est": 12.17,
+    "log": "artifacts/modal/launch-20261202-1903.log"
+   },
+   "f925c296 (1.7B MATH train/test extension + 4B logic extension)": {
+    "gpu": "A100-40GB",
+    "worker_s": 4667.1,
+    "gpu_work_s": 4244.8,
+    "usd_est": 4.03,
+    "log": "artifacts/modal/launch-scale-logic-20261203-1428.log"
+   },
+   "909a69b3 (1.7B panel candidates 9-64)": {
+    "gpu": "A100-40GB",
+    "worker_s": 1777.3,
+    "gpu_work_s": 1644.0,
+    "usd_est": 1.53,
+    "log": "artifacts/modal/launch-small-panel-20261203-1032.log"
+   },
+   "benchmark L4 (40 problems, kept in math-train-1)": {
+    "gpu": "L4",
+    "worker_s": 3218.9,
+    "log": "artifacts/modal/benchmark-math-train-1-l4-16k.log",
+    "usd_est_note": "about $0.97 (status-archive-2026-12-03.md)"
+   },
+   "benchmark A100 (40 problems, kept in math-train-2)": {
+    "gpu": "A100-40GB",
+    "worker_s": 869.1,
+    "log": "artifacts/modal/benchmark-math-train-2-a100-16k.log",
+    "usd_est_note": "about $0.61 (status-archive-2026-12-03.md)"
+   }
+  },
+  "spent_before_first_launch_usd_est": 1.6,
+  "per_solution_a100": {
+   "generation_h": 4.19846140716298,
+   "state_pass_h": 0.8213238757183285,
+   "generated_tokens": 34617026,
+   "solutions": 29616,
+   "runs": [
+    "main/main-qwen3-1.7b-nonthinking-math-test-extension-v1",
+    "main/main-qwen3-1.7b-nonthinking-math-train-extension-v1",
+    "main/main-qwen3-1.7b-nonthinking-panel-extension-9-64-v1",
+    "main/main-qwen3-4b-nonthinking-logic-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-test-1-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-test-2-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-test-3-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-train-1-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-train-2-extension-v1",
+    "main/main-qwen3-4b-nonthinking-math-train-3-extension-v1",
+    "main/main-qwen3-4b-nonthinking-matharena-v2"
+   ]
+  },
+  "per_solution_l4": {
+   "generation_h": 0.6919410729000084,
+   "state_pass_h": 0.042621022798888485,
+   "generated_tokens": 513797,
+   "solutions": 320,
+   "runs": [
+    "main/main-qwen3-4b-nonthinking-math-train-1-extension-v1"
+   ]
+  },
+  "a100_worker_h": 6.44625,
+  "l4_worker_h": 0.8941388888888889,
+  "usd_est_total": 19.330000000000002
+ },
+ "colab_matharena_v1_excluded": {
+  "t4_session_s": [
+   961.7,
+   930.3
+  ],
+  "source": "artifacts/colab/matharena/driver.log SESSION_RESULT lines"
+ },
+ "verifier_kaggle_cpu": {
+  "session_wall_h": 91.885,
+  "sessions": {
+   "bench-batched-4b-pooled": 0.572,
+   "cv-4b-pooled": 11.001,
+   "cv-thinking-v1-stale-config": 0.334,
+   "cv-thinking": 3.667,
+   "finish-17b-pooled": 2.136,
+   "finish-4b-pooled": 3.553,
+   "holdout-17b-original": 1.744,
+   "holdout-17b-pooled-alg": 2.273,
+   "holdout-17b-pooled-cnt": 2.346,
+   "holdout-17b-pooled-geo": 1.964,
+   "holdout-17b-pooled-ialg": 2.146,
+   "holdout-4b-original": 2.425,
+   "holdout-4b-pooled-alg": 2.839,
+   "holdout-4b-pooled-cnt": 2.549,
+   "holdout-4b-pooled-geo": 3.265,
+   "holdout-4b-pooled-ialg": 2.987,
+   "holdout-4b-pooled-nt": 2.689,
+   "holdout-4b-pooled-pcalc": 1.726,
+   "holdout-4b-pooled-pre": 2.778,
+   "holdout-thinking": 0.867,
+   "prep-17b-pooled": 1.148,
+   "prep-4b-pooled": 0.901,
+   "shuffle-4b-pooled-0": 4.625,
+   "shuffle-4b-pooled-1": 4.582,
+   "shuffle-4b-pooled-2": 6.389,
+   "shuffle-4b-pooled-3": 4.512,
+   "shuffle-4b-pooled-4": 3.751,
+   "tpu-host-probe": 0.018,
+   "tune-17b-pooled-a": 1.047,
+   "tune-17b-pooled-b": 0.889,
+   "tune-17b-pooled-c": 0.686,
+   "tune-4b-pooled-a": 1.175,
+   "tune-4b-pooled-b": 0.692,
+   "tune-4b-pooled-c": 0.928,
+   "holdout-17b-pooled-nt": 1.91,
+   "holdout-17b-pooled-pcalc": 2.445,
+   "holdout-17b-pooled-pre": 2.326
+  }
+ },
+ "verifier_kaggle_t4": {
+  "session_wall_h": 3.335277777777778,
+  "sessions": {
+   "gpu-pca-smoke-4b-pooled": 0.155,
+   "gpu-validate-4b-pooled": 0.159,
+   "shuffle-17b-pooled-0-gpu": 0.658,
+   "shuffle-17b-pooled-1-gpu": 0.593,
+   "shuffle-17b-pooled-2-gpu": 0.606,
+   "shuffle-17b-pooled-3-gpu": 0.561,
+   "shuffle-17b-pooled-4-gpu": 0.604
+  },
+  "gpus_per_session": 2,
+  "allocated_t4_gpu_h": 6.670555555555556
+ },
+ "followup_kaggle_cpu": {
+  "session_wall_h": 28.329166666666666,
+  "sessions": {
+   "followup-4b-dry-fit-1": 1.029,
+   "followup-4b-dry-fit-2": 0.848,
+   "followup-4b-dry-shuffle": 0.15,
+   "followup-4b-global-shuffle": 0.304,
+   "followup-4b-ordered-cpu-1": 4.147,
+   "followup-4b-ordered-cpu-2": 6.333,
+   "followup-4b-ordered-cpu-3": 5.439,
+   "followup-4b-ordered-cpu-4": 6.601,
+   "followup-4b-ordered-cpu-5": 3.008,
+   "followup-4b-scores": 0.47
+  }
+ },
+ "dry_runs_kaggle_cpu": {
+  "session_wall_h": 9.300833333333333,
+  "sessions": {
+   "dry-run-main-s7-01": 0.452,
+   "dry-run-main-s7-02": 0.343,
+   "dry-run-main-01": 0.0,
+   "dry-run-main-02": 0.136,
+   "dry-run-main-03": 0.137,
+   "dry-run-main-04": 0.138,
+   "dry-run-main-05": 0.137,
+   "dry-run-main-06": 0.138,
+   "dry-run-main-07": 0.219,
+   "dry-run-main-08": 0.264,
+   "dry-run-main-s2-01": 0.375,
+   "dry-run-main-s2-02": 0.341,
+   "dry-run-main-s3-01": 0.287,
+   "dry-run-main-s4-01": 0.382,
+   "dry-run-main-s4-02": 0.384,
+   "dry-run-main-s4-03": 0.383,
+   "dry-run-main-s4-04": 0.417,
+   "dry-run-main-s4-05": 0.352,
+   "dry-run-main-s5-01": 2.471,
+   "dry-run-main-s6-01": 0.469,
+   "dry-run-screens-2": 0.223,
+   "dry-run-screens-3": 0.138,
+   "dry-run-screens-4": 0.104,
+   "dry-run-screens-5": 0.514,
+   "dry-run-screens": 0.138,
+   "dry-run-session-02": 0.001,
+   "dry-run-session-02b": 0.104,
+   "dry-run-session-03": 0.138,
+   "dry-run": 0.119
+  }
+ },
+ "mac": {
+  "evaluation_main_eval_h": 3.4166666666666665,
+  "training_cv_dec3_h": 2.28,
+  "pooled_1.7b_dec3_4_h": 3.91,
+  "superseded_cv_nov30_h_sum_of_logged_seconds": 1.66,
+  "text_feature_builds_h": 0.47826727619226617,
+  "ordered_text_build_h": 0.2,
+  "rehearsal_h": 0.03333333333333333,
+  "sources": [
+   "Checking Progress.md (evaluation 3 h 25 min)",
+   "artifacts/analysis/training-cv/*.log",
+   "artifacts/analysis/training-cv-superseded-2026-11-30/*.log",
+   "artifacts/analysis/features/text/*.json",
+   "artifacts/analysis/followup/ordered-text-build.log"
+  ],
+  "logged_total_h": 11.978267276192266
+ }
+}

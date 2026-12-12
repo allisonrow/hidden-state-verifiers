@@ -1,0 +1,53 @@
+schema_version: 1
+run_id: stage1-qwen3-4b-thinking-batched-v1
+purpose: engineering_smoke_test_not_hypothesis_test
+
+# Engineering test of batched sampling before any batched Stage 2 run. It uses
+# the hardest memory case: Qwen3-4B, thinking, four solutions generated
+# together, the Stage 2 cap of 8,192 tokens, and the on-disk state buffer.
+# Every exactness check is on, and the replay check uses the same batch shape.
+
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  thinking: true
+  torch_dtype: float16
+  expected_num_hidden_layers: 36
+  expected_hidden_size: 2560
+
+generation:
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  max_new_tokens: 8192
+  samples_per_problem: 4
+  seed_base: 35200
+
+capture:
+  signal_names:
+    - block_output
+    - attention_output
+    - mlp_output
+  summary_names:
+    - reasoning_endpoint
+    - answer_endpoint
+    - reasoning_mean
+    - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  # A problem's four solutions are generated together, each from a generator
+  # seeded with its own manifest seed.
+  batch_solutions: 4
+  # Four 8,192-token 4B buffers need about 19 GB, more than a GPU session's RAM.
+  state_buffer: disk
+  check_reconstruction: true
+  check_state_logprobs: true
+  record_state_digests: true
+  verify_with_replay: true
+
+problem_ids:
+  - math:algebra:train:01578:927490738d8f
+  - math:algebra:train:00951:191ac8ab46ba
+  - zebra:lgp-test-2x2-1
+  - zebra:lgp-test-6x6-35

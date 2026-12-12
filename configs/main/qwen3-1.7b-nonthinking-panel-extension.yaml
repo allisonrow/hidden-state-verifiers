@@ -1,0 +1,51 @@
+schema_version: 1
+run_id: main-qwen3-1.7b-nonthinking-panel-extension-v1
+purpose: main_study_verifier_data
+note: Optional. Candidates 9-16 on the shared panel; deferred first if compute is tight.
+frozen_inputs_dir: artifacts/main/frozen
+model:
+  model_id: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+  thinking: false
+  torch_dtype: float16
+  expected_num_hidden_layers: 28
+  expected_hidden_size: 2048
+generation:
+  do_sample: true
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  max_new_tokens: 8192
+  samples_per_problem: 8
+  seed_base: 42000
+  sample_index_start: 8
+capture:
+  method: separate_pass
+  generator: vllm
+  vllm:
+    gpu_memory_utilization: 0.92
+    tensor_parallel_size: 1
+    first_chunk_problems: 2
+  signal_names:
+  - block_output
+  - attention_output
+  - mlp_output
+  summary_names:
+  - reasoning_endpoint
+  - answer_endpoint
+  - reasoning_mean
+  - prompt_to_reasoning_delta
+  saved_dtype: float32
+  staging_tokens: 128
+  check_reconstruction: false
+  check_state_logprobs: true
+  record_state_digests: false
+  verify_with_replay: false
+session_planning:
+  state_pass_seconds_per_solution: 1.0
+problem_ids: main_assignment
+assignment:
+  sets:
+  - qwen3-1.7b-nonthinking:math-test
+  - qwen3-1.7b-nonthinking:logic-4h
+  shared_panel_only: true
