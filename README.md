@@ -4,13 +4,13 @@ This repository contains the code, configurations, and saved results for a study
 
 ## Main results
 
-Paired differences, hidden-state verifier minus control verifier, with 95% bootstrap intervals. A comparison *beats* its baseline when the whole interval lies above the practical threshold of 0.01 (one percentage point).
+Paired differences with 95% bootstrap intervals: the hidden-state verifier minus the control verifier for H1 and H2, and minus majority vote for H3. A difference is a *practical gain* when its whole interval lies above one percentage point (0.01), *falls short* when its whole interval lies below it, and is *inconclusive* otherwise; the code and the analysis plan call a practical gain *beats*. H3 needs a practical gain over all four selection baselines and is *refuted* if it falls short against any of them.
 
 | Configuration | H1: ranking, held-out MATH subjects | H2: ranking, ZebraLogic (MATH-trained) | H3: best-of-8 selection vs. majority vote, MATH |
 | --- | --- | --- | --- |
-| Qwen3-4B non-thinking | +0.064 [+0.037, +0.090], beats | +0.066 [+0.027, +0.104], beats | −0.043 [−0.066, −0.021], refuted |
-| Qwen3-1.7B non-thinking | +0.063 [+0.035, +0.091], beats | −0.100 [−0.252, +0.017], inconclusive | −0.057 [−0.085, −0.030], refuted |
-| Qwen3-1.7B thinking | +0.099 [+0.062, +0.140], beats | +0.006 [+0.000, +0.014], inconclusive | −0.029 [−0.100, +0.043], inconclusive |
+| Qwen3-4B non-thinking | +0.064 [+0.037, +0.090], practical gain | +0.066 [+0.027, +0.104], practical gain | −0.043 [−0.066, −0.021], refuted |
+| Qwen3-1.7B non-thinking | +0.063 [+0.035, +0.091], practical gain | −0.100 [−0.252, +0.017], inconclusive | −0.057 [−0.085, −0.030], refuted |
+| Qwen3-1.7B thinking (underpowered; no conclusion, see paper Appendix B.4) | +0.099 [+0.062, +0.140], practical gain | +0.006 [+0.000, +0.014], inconclusive | −0.029 [−0.100, +0.043], inconclusive |
 
 The hidden states improved how well the verifier ranked correct above incorrect candidates, but with eight candidates, plain majority vote still selected a correct answer more often than either verifier. All tables are in [`artifacts/analysis/evaluation/tables/tables.md`](artifacts/analysis/evaluation/tables/tables.md), and the analysis is specified in [`docs/analysis-plan.md`](docs/analysis-plan.md).
 
