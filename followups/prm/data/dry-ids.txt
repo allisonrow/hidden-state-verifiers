@@ -1,0 +1,6 @@
+main-qwen3-4b-nonthinking-math-test-1-extension-v1:00:4e1da8261d821496
+main-qwen3-4b-nonthinking-math-test-1-extension-v1:00:0216885a3ebd71b2
+main-qwen3-4b-nonthinking-logic-extension-v1:00:0033eb89885f4d31
+main-qwen3-1.7b-nonthinking-math-test-extension-v1:00:00a6630549480084
+main-qwen3-1.7b-nonthinking-logic-v1:00:00991a76880c5073
+main-qwen3-1.7b-nonthinking-math-test-extension-v1:00:0a117ee56dfeb2fb

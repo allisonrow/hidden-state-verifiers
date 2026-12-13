@@ -1,0 +1,26 @@
+{
+  "rows": 19376,
+  "sha256": "4b06694a4a20135a69e03c79784b622c761c650fb543df81a88138f2f62a9111",
+  "runs": [
+    "main-qwen3-4b-nonthinking-math-test-v1",
+    "main-qwen3-4b-nonthinking-math-test-1-extension-v1",
+    "main-qwen3-4b-nonthinking-math-test-2-extension-v1",
+    "main-qwen3-4b-nonthinking-math-test-3-extension-v1",
+    "main-qwen3-4b-nonthinking-logic-v1",
+    "main-qwen3-4b-nonthinking-logic-extension-v1",
+    "main-qwen3-1.7b-nonthinking-math-v1",
+    "main-qwen3-1.7b-nonthinking-math-test-extension-v1",
+    "main-qwen3-1.7b-nonthinking-logic-v1"
+  ],
+  "primary_n": 8,
+  "fields": [
+    "domain",
+    "generated_tokens",
+    "problem",
+    "problem_id",
+    "run_id",
+    "sample_index",
+    "solution",
+    "solution_id"
+  ]
+}

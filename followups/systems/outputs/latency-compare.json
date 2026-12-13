@@ -1,0 +1,141 @@
+{
+  "problems": 12,
+  "median": {
+    "thinking_s": 254.2,
+    "eight_s": 156.0,
+    "hidden_pass_s": 11.4,
+    "eight_plus_hidden_s": 166.8
+  },
+  "median_math": {
+    "thinking_s": 569.8,
+    "eight_plus_hidden_s": 103.9
+  },
+  "median_zebra": {
+    "thinking_s": 200.6,
+    "eight_plus_hidden_s": 189.6
+  },
+  "eight_plus_hidden_faster_on": 9,
+  "hidden_share_of_eight_plus_hidden_median_pct": 6.5,
+  "per_problem": [
+    {
+      "problem_id": "math:algebra:test:00685:413ebdb73389",
+      "domain": "math",
+      "thinking_s": 92.302,
+      "thinking_tokens": 2177,
+      "eight_s": 31.714,
+      "eight_tokens": 3823,
+      "hidden_pass_s": 3.08,
+      "eight_plus_hidden_s": 34.8
+    },
+    {
+      "problem_id": "math:counting_and_probability:test:00410:448956fe2c35",
+      "domain": "math",
+      "thinking_s": 531.991,
+      "thinking_tokens": 9119,
+      "eight_s": 49.068,
+      "eight_tokens": 6058,
+      "hidden_pass_s": 4.3,
+      "eight_plus_hidden_s": 53.36
+    },
+    {
+      "problem_id": "math:geometry:test:00130:dbe25f76577a",
+      "domain": "math",
+      "thinking_s": 938.133,
+      "thinking_tokens": 13737,
+      "eight_s": 892.999,
+      "eight_tokens": 41349,
+      "hidden_pass_s": 21.64,
+      "eight_plus_hidden_s": 914.64
+    },
+    {
+      "problem_id": "math:intermediate_algebra:test:00227:f75f60a4ace2",
+      "domain": "math",
+      "thinking_s": 1209.018,
+      "thinking_tokens": 16384,
+      "eight_s": 190.826,
+      "eight_tokens": 15386,
+      "hidden_pass_s": 11.41,
+      "eight_plus_hidden_s": 202.24
+    },
+    {
+      "problem_id": "math:number_theory:test:00079:5c8bcc461f35",
+      "domain": "math",
+      "thinking_s": 607.565,
+      "thinking_tokens": 10053,
+      "eight_s": 145.342,
+      "eight_tokens": 14221,
+      "hidden_pass_s": 9.06,
+      "eight_plus_hidden_s": 154.4
+    },
+    {
+      "problem_id": "math:prealgebra:test:00388:152adce398f9",
+      "domain": "math",
+      "thinking_s": 45.595,
+      "thinking_tokens": 1036,
+      "eight_s": 14.226,
+      "eight_tokens": 2224,
+      "hidden_pass_s": 2.13,
+      "eight_plus_hidden_s": 16.36
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x2-0",
+      "domain": "zebra",
+      "thinking_s": 84.808,
+      "thinking_tokens": 1895,
+      "eight_s": 101.792,
+      "eight_tokens": 9532,
+      "hidden_pass_s": 13.12,
+      "eight_plus_hidden_s": 114.91
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x3-30",
+      "domain": "zebra",
+      "thinking_s": 158.264,
+      "thinking_tokens": 3329,
+      "eight_s": 532.421,
+      "eight_tokens": 19042,
+      "hidden_pass_s": 13.5,
+      "eight_plus_hidden_s": 545.92
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x4-7",
+      "domain": "zebra",
+      "thinking_s": 242.873,
+      "thinking_tokens": 4767,
+      "eight_s": 188.597,
+      "eight_tokens": 14256,
+      "hidden_pass_s": 11.32,
+      "eight_plus_hidden_s": 199.92
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x5-35",
+      "domain": "zebra",
+      "thinking_s": 391.399,
+      "thinking_tokens": 6980,
+      "eight_s": 590.378,
+      "eight_tokens": 24264,
+      "hidden_pass_s": 15.12,
+      "eight_plus_hidden_s": 605.49
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x6-21",
+      "domain": "zebra",
+      "thinking_s": 265.514,
+      "thinking_tokens": 5073,
+      "eight_s": 166.629,
+      "eight_tokens": 13523,
+      "hidden_pass_s": 12.64,
+      "eight_plus_hidden_s": 179.27
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x2-17",
+      "domain": "zebra",
+      "thinking_s": 140.95,
+      "thinking_tokens": 3026,
+      "eight_s": 65.275,
+      "eight_tokens": 7091,
+      "hidden_pass_s": 6.08,
+      "eight_plus_hidden_s": 71.36
+    }
+  ]
+}

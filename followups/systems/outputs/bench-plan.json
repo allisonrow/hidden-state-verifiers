@@ -1,0 +1,16 @@
+{
+  "label": "bench-1",
+  "bundle_sha256": "5d68f0057711adcecd8bba3adbbf4c0086931d4dcb33f6da826874c4c942a429",
+  "dry_run": false,
+  "stages": [
+    "vllm",
+    "hidden"
+  ],
+  "deadline_seconds": 39600,
+  "install": "cached wheels",
+  "exit_codes": {
+    "vllm": 0,
+    "hidden": 1
+  },
+  "session_seconds": 12469
+}

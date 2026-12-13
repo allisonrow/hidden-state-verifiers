@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "scored_this_session": 19376,
+  "scored_total": 19376,
+  "of": 19376,
+  "stopped_for_deadline": false,
+  "model": "Qwen/Qwen2.5-Math-PRM-7B",
+  "revision": "0610740060112df12585d00a1c5f4624d2f59051",
+  "dtype": "float16",
+  "max_length": 4096,
+  "step_token_id": 151651,
+  "inputs_sha256": "4b06694a4a20135a69e03c79784b622c761c650fb543df81a88138f2f62a9111",
+  "code_sha256": "8bb3e2b11030e74e3f902254681f7ed3f6aa265c4aad42c867095bf799005907",
+  "tokens_this_session": 22485184,
+  "seconds": 20616,
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "cuda": "13.0",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ]
+}

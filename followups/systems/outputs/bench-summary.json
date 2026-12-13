@@ -1,0 +1,164 @@
+{
+  "problems": 12,
+  "per_problem": [
+    {
+      "problem_id": "math:algebra:test:00685:413ebdb73389",
+      "domain": "math",
+      "thinking_seconds": 92.302,
+      "thinking_tokens": 2177,
+      "eight_seconds": 31.714,
+      "eight_tokens": 3823,
+      "hidden_pass_seconds": 3.441,
+      "eight_plus_hidden_seconds": 35.155
+    },
+    {
+      "problem_id": "math:counting_and_probability:test:00410:448956fe2c35",
+      "domain": "math",
+      "thinking_seconds": 531.991,
+      "thinking_tokens": 9119,
+      "eight_seconds": 49.068,
+      "eight_tokens": 6058,
+      "hidden_pass_seconds": 5.783,
+      "eight_plus_hidden_seconds": 54.851
+    },
+    {
+      "problem_id": "math:geometry:test:00130:dbe25f76577a",
+      "domain": "math",
+      "thinking_seconds": 938.133,
+      "thinking_tokens": 13737,
+      "eight_seconds": 892.999,
+      "eight_tokens": 41349,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "math:intermediate_algebra:test:00227:f75f60a4ace2",
+      "domain": "math",
+      "thinking_seconds": 1209.018,
+      "thinking_tokens": 16384,
+      "eight_seconds": 190.826,
+      "eight_tokens": 15386,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "math:number_theory:test:00079:5c8bcc461f35",
+      "domain": "math",
+      "thinking_seconds": 607.565,
+      "thinking_tokens": 10053,
+      "eight_seconds": 145.342,
+      "eight_tokens": 14221,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "math:prealgebra:test:00388:152adce398f9",
+      "domain": "math",
+      "thinking_seconds": 45.595,
+      "thinking_tokens": 1036,
+      "eight_seconds": 14.226,
+      "eight_tokens": 2224,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x2-0",
+      "domain": "zebra",
+      "thinking_seconds": 84.808,
+      "thinking_tokens": 1895,
+      "eight_seconds": 101.792,
+      "eight_tokens": 9532,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x2-17",
+      "domain": "zebra",
+      "thinking_seconds": 140.95,
+      "thinking_tokens": 3026,
+      "eight_seconds": 65.275,
+      "eight_tokens": 7091,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x3-30",
+      "domain": "zebra",
+      "thinking_seconds": 158.264,
+      "thinking_tokens": 3329,
+      "eight_seconds": 532.421,
+      "eight_tokens": 19042,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x4-7",
+      "domain": "zebra",
+      "thinking_seconds": 242.873,
+      "thinking_tokens": 4767,
+      "eight_seconds": 188.597,
+      "eight_tokens": 14256,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x5-35",
+      "domain": "zebra",
+      "thinking_seconds": 391.399,
+      "thinking_tokens": 6980,
+      "eight_seconds": 590.378,
+      "eight_tokens": 24264,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    },
+    {
+      "problem_id": "zebra:lgp-test-4x6-21",
+      "domain": "zebra",
+      "thinking_seconds": 265.514,
+      "thinking_tokens": 5073,
+      "eight_seconds": 166.629,
+      "eight_tokens": 13523,
+      "hidden_pass_seconds": null,
+      "eight_plus_hidden_seconds": null
+    }
+  ],
+  "median_all": {
+    "thinking_seconds": 254.2,
+    "eight_seconds": 156.0,
+    "hidden_pass_seconds": 4.6,
+    "eight_plus_hidden_seconds": 45.0,
+    "thinking_tokens": 4920.0,
+    "eight_tokens": 13872.0
+  },
+  "median_math": {
+    "thinking_seconds": 569.8,
+    "eight_seconds": 97.2,
+    "hidden_pass_seconds": 4.6,
+    "eight_plus_hidden_seconds": 45.0,
+    "thinking_tokens": 9586.0,
+    "eight_tokens": 10139.5
+  },
+  "median_zebra": {
+    "thinking_seconds": 200.6,
+    "eight_seconds": 177.6,
+    "hidden_pass_seconds": null,
+    "eight_plus_hidden_seconds": null,
+    "thinking_tokens": 4048.0,
+    "eight_tokens": 13889.5
+  },
+  "tokens_per_second": {
+    "thinking_alone_c1": 16.5,
+    "thinking_all_c12": 34.6,
+    "nonthinking_eight_c8": 57.5,
+    "nonthinking_all_c96": 81.3
+  },
+  "cost_ratio_thinking_to_nonthinking": {
+    "thinking_c1_vs_nonthinking_c8": 3.48,
+    "thinking_c12_vs_nonthinking_c96": 2.35
+  },
+  "engine_start_seconds": [
+    160.12
+  ],
+  "hidden_peak_gpu_gib": 8.097823143005371,
+  "gpu": "Tesla T4, 15360 MiB, 1590 MHz, 580.178.04\nTesla T4, 15360 MiB, 1590 MHz, 580.178.04"
+}

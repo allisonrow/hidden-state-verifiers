@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-12 02:47:43 CST",
+  "environment": {
+    "max_length": 4096,
+    "python": "3.13.18",
+    "seconds": 9132,
+    "step_token_id": 151651,
+    "tokens_this_session": 7805,
+    "torch": "2.11.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "reference": [
+    {
+      "min_reward": 0.043043,
+      "solution_id": "main-qwen3-4b-nonthinking-math-test-1-extension-v1:00:4e1da8261d821496"
+    },
+    {
+      "min_reward": 0.809878,
+      "solution_id": "main-qwen3-4b-nonthinking-logic-extension-v1:00:0033eb89885f4d31"
+    },
+    {
+      "min_reward": 0.764892,
+      "solution_id": "main-qwen3-4b-nonthinking-math-test-1-extension-v1:00:0216885a3ebd71b2"
+    },
+    {
+      "min_reward": 0.152537,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-test-extension-v1:00:00a6630549480084"
+    },
+    {
+      "min_reward": 0.921358,
+      "solution_id": "main-qwen3-1.7b-nonthinking-math-test-extension-v1:00:0a117ee56dfeb2fb"
+    },
+    {
+      "min_reward": 0.858244,
+      "solution_id": "main-qwen3-1.7b-nonthinking-logic-v1:00:00991a76880c5073"
+    }
+  ],
+  "sha256": "fba69ede7a0364719747facbc1af38bbbf77b2369a7652ae331517b64795102c"
+}
